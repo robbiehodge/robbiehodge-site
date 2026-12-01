@@ -118,13 +118,13 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   .post-cta{padding:36px 28px;}
 }
 </style>
-<title>Live TV in Every Room, No Cable Box | Robbie Hodge</title><meta name="description" content="I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant."><meta property="og:title" content="Live TV in Every Room, No Cable Box"><meta property="og:description" content="I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant."><meta property="og:image" content="https://robbiehodge.com/og-image.jpg"><meta property="og:url" content="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><script type="application/ld+json">
+<title>I Built a Sports Bar Matrix Switcher With No Hardware | Robbie Hodge</title><meta name="description" content="Sports bars use a hardware matrix switcher to put any channel on any TV. My bots built one in software with Home Assistant, no cable box and no switcher."><meta property="og:title" content="I Built a Sports Bar Matrix Switcher With No Hardware"><meta property="og:description" content="Sports bars use a hardware matrix switcher to put any channel on any TV. My bots built one in software with Home Assistant, no cable box and no switcher."><meta property="og:image" content="https://robbiehodge.com/images/blog/live-tv-dashboard.png"><meta property="og:url" content="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="I Built a Sports Bar Matrix Switcher With No Hardware"><meta name="twitter:description" content="Sports bars use a hardware matrix switcher to put any channel on any TV. My bots built one in software with Home Assistant, no cable box and no switcher."><meta name="twitter:image" content="https://robbiehodge.com/images/blog/live-tv-dashboard.png"><link rel="canonical" href="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Live TV in Every Room, No Cable Box",
-  "description": "I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant.",
-  "image": "https://robbiehodge.com/og-image.jpg",
+  "headline": "I Built a Sports Bar Matrix Switcher With No Hardware",
+  "description": "Sports bars use a hardware matrix switcher to put any channel on any TV. My bots built one in software with Home Assistant, no cable box and no switcher.",
+  "image": "https://robbiehodge.com/images/blog/live-tv-dashboard.png",
   "datePublished": "2026-12-01",
   "dateModified": "2026-12-01",
   "keywords": "home automation, AI, Home Assistant, live TV, Sonos",
@@ -209,7 +209,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <div class="post-hero-grid"></div>
   <div class="post-hero-content">
     <div class="post-tag">AI &middot; Home Automation</div>
-    <h1 class="post-title">Live TV in Every Room, <em>No Cable Box</em></h1>
+    <h1 class="post-title">I Built a Sports Bar <em>Matrix Switcher</em> With No Hardware</h1>
     <div class="post-meta">
       <div class="post-meta-item"><div class="post-meta-label">Author</div><div class="post-meta-value">Robbie Hodge</div></div>
       <div class="post-meta-item"><div class="post-meta-label">Published</div><div class="post-meta-value">December 2026</div></div>
@@ -220,16 +220,18 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </section>
 
 <div class="post-body">
+  <figure class="post-figure reveal"><img src="/images/blog/live-tv-dashboard.png" alt="The Live TV dashboard in Home Assistant, with TVs and patio speakers as tap targets and a now-playing bar at the bottom" width="1424" height="1756" loading="eager"></figure>
   <h2 class="post-h2 reveal">No cable box, a lot of TVs</h2>
   <p class="reveal">I don't have a cable box. I have an antenna, a handful of TVs, a few Apple TVs, and Sonos speakers out by the pool.</p>
   <p class="reveal">For a long time, watching live TV meant picking a TV, finding the right app, and hoping. Watching the same game in two rooms meant doing it twice. And the two TVs never agreed on what had just happened.</p>
   <p class="reveal">I wanted my house to work like a sports bar. Pick a channel, pick the rooms, and every screen plays it.</p>
+  <p class="reveal">Bars do that with a matrix switcher, a rack box that routes any source to any TV over a lot of cable. I didn't want to buy one or run the cable. So I had my bots build one in software.</p>
   <h2 class="post-h2 reveal">Who built it</h2>
   <p class="reveal">Two of my AI bots did nearly all of it. One handles the hardware around the house. The other runs my home server and Home Assistant.</p>
   <p class="reveal">My job was describing what I wanted, saying yes or no at the steps that mattered, and testing it on real TVs. Usually late at night.</p>
   <p class="reveal">It started on November 18 with one TV and one checkbox. It grew from there.</p>
   <h2 class="post-h2 reveal">What it does now</h2>
-  <p class="reveal">Home Assistant has a Live TV dashboard. Rooms are checkboxes. Channels are buttons with logos. There's a search box for finding a channel, and a bar across the top that shows what's playing where, with Sync and Stop buttons.</p>
+  <p class="reveal">Home Assistant has a Live TV dashboard. It's the matrix switcher, minus the matrix. TVs and speakers are tap targets, so picking rooms is just checking boxes. Channels are buttons with logos. There's a search box for finding a channel, and a bar along the bottom that shows what's playing where, with Sync and Stop buttons.</p>
   <p class="reveal">I can also just say it. "Fox News on the office TV" works.</p>
   <p class="reveal">There's a picker on the Stream Deck at my desk that does the same thing, for when I don't want to pick up a phone.</p>
   <p class="reveal">If a TV is off, the system wakes it through its Apple TV first, waits until it's ready, and then tunes it. In testing, my office TV went from fully off to playing in about half a minute.</p>
@@ -250,7 +252,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <p class="reveal">And restarting the stream server drops every TV in the house for a few seconds. Fine on a Tuesday. Less fine during a two-minute drill.</p>
   <p class="reveal">The antenna side has been the steady one.</p>
   <h2 class="post-h2 reveal">Was it worth it</h2>
-  <p class="reveal">For a house with no cable box, yes. I can put one game on every screen in the house, or the news in the office and something else in the living room, from one page.</p>
+  <p class="reveal">For a house with no cable box and no switcher rack, yes. I can put one game on every screen in the house, or the news in the office and something else in the living room, from one page.</p>
   <p class="reveal">And I didn't write any of the code. I just kept saying what I wanted until it worked.</p>
 
   <div class="post-cta reveal">
@@ -287,7 +289,7 @@ const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersec
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-9CPX0MFSJN"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9CPX0MFSJN');gtag('event','page_view',{page_title:'Live TV Every Room No Cable Box',page_location:window.location.href});</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9CPX0MFSJN');gtag('event','page_view',{page_title:'Sports Bar Matrix Switcher',page_location:window.location.href});</script>
 
 <script src="/js/site.js" defer></script>
 <script src="/js/cal-popup.js"></script>
