@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<!-- Apollo -->
+<script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6aa9b9d62eccc80018d566b9"})},document.head.appendChild(o)}initApollo();</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C9A84C;--gold-light:#E8C97A;--gold-dim:#7A5E28;--gold-glow:rgba(201,168,76,0.12);--black:#060606;--dark:#0A0A08;--surface:#121210;--surface2:#181816;--border:rgba(201,168,76,0.1);--border-bright:rgba(201,168,76,0.28);--text:#F0EDE6;--text-muted:#B8B0A0;--text-mid:#D0C8B8;}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
+body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
+#cursor{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;transform:translate(-50%,-50%);transition:width .3s,height .3s;}
+#cursorRing{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .4s cubic-bezier(.23,1,.32,1),height .4s cubic-bezier(.23,1,.32,1),border-color .3s;}
+body:has(a:hover) #cursor,body:has(button:hover) #cursor{width:16px;height:16px;}
+body:has(a:hover) #cursorRing,body:has(button:hover) #cursorRing{width:64px;height:64px;border-color:rgba(201,168,76,.7);}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);text-decoration:none;}
+.nav-links{display:flex;gap:44px;list-style:none;}
+.nav-links a{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;transition:color .3s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border-bright);padding:10px 24px;text-decoration:none;transition:all .35s ease;position:relative;overflow:hidden;}
+.nav-cta::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .35s ease;z-index:-1;}
+.nav-cta:hover{color:var(--black);}
+.nav-cta:hover::before{transform:translateX(0);}
+#progressBar{position:fixed;top:0;left:0;z-index:200;height:2px;width:0%;background:linear-gradient(to right,var(--gold-dim),var(--gold));transition:width .1s linear;}
+
+/* HERO */
+.post-hero{display:flex;flex-direction:column;justify-content:flex-end;padding:150px 80px 64px;position:relative;overflow:hidden;border-bottom:1px solid var(--border);}
+.post-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--dark) 0%,var(--black) 70%);z-index:0;}
+.post-hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.03) 1px,transparent 1px);background-size:60px 60px;z-index:1;mask-image:linear-gradient(to bottom,transparent 0%,black 30%,black 70%,transparent 100%);}
+.post-hero-content{position:relative;z-index:2;max-width:760px;}
+.post-tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;}
+.post-tag::before{content:"";display:block;width:28px;height:1px;background:var(--gold);}
+.post-title{font-family:"Cormorant Garamond",serif;font-size:clamp(36px,5vw,72px);font-weight:300;line-height:1.0;letter-spacing:-.02em;color:var(--text);margin-bottom:28px;}
+.post-title em{font-style:italic;color:var(--gold);}
+.post-meta{display:flex;gap:40px;border-top:1px solid var(--border);padding-top:28px;flex-wrap:wrap;}
+.post-meta-item{}
+.post-meta-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;}
+.post-meta-value{font-size:13px;color:var(--text-mid);}
+
+/* BODY */
+.post-body{max-width:720px;margin:0 auto;padding:80px 40px 120px;}
+.post-body p{font-size:16px;line-height:1.95;color:#C8C0B0;margin-bottom:24px;}
+.post-body p strong{color:var(--text-mid);font-weight:400;}
+.post-body p em{color:var(--text-mid);font-style:italic;}
+.post-body a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,168,76,0.3);transition:border-color .3s;}
+.post-body a:hover{border-color:var(--gold);}
+
+h2.post-h2{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.01em;color:var(--text);margin:64px 0 20px;}
+h2.post-h2 em{font-style:italic;color:var(--gold);}
+h3.post-h3{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,30px);font-weight:400;color:var(--text);margin:44px 0 16px;line-height:1.2;}
+
+.post-pull{border-left:2px solid var(--gold);padding:28px 36px;margin:48px 0;background:var(--surface);}
+.post-pull p{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,28px);font-weight:300;font-style:italic;color:var(--text-mid);line-height:1.5;margin:0;}
+
+.post-callout{border:1px solid var(--border);padding:32px;margin:40px 0;background:var(--surface);position:relative;}
+.post-callout::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold-dim),var(--gold),var(--gold-dim));}
+.post-callout-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
+.post-callout p{font-size:14px;line-height:1.75;color:#C0B8A8;margin:0;}
+
+.post-steps{border:1px solid var(--border);margin:40px 0;}
+.post-step{padding:24px 32px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:24px;transition:background .3s,padding-left .3s;position:relative;}
+.post-step:last-child{border-bottom:none;}
+.post-step:hover{background:var(--surface2);padding-left:40px;}
+.post-step::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);transform:scaleY(0);transform-origin:bottom;transition:transform .4s ease;}
+.post-step:hover::before{transform:scaleY(1);}
+.post-step-num{font-family:"Cormorant Garamond",serif;font-size:13px;color:var(--gold-dim);min-width:28px;padding-top:2px;}
+.post-step-content h4{font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--text);margin-bottom:6px;}
+.post-step-content p{font-size:13px;color:#B8B0A0;line-height:1.65;margin:0;}
+
+.post-divider{display:flex;align-items:center;gap:20px;margin:56px 0;color:var(--gold-dim);font-size:8px;letter-spacing:.4em;}
+.post-divider::before,.post-divider::after{content:"";flex:1;height:1px;background:var(--border);}
+
+/* CTA */
+.post-cta{background:var(--surface);border:1px solid var(--border);padding:52px;text-align:center;margin-top:80px;position:relative;overflow:hidden;}
+.post-cta::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold-dim),var(--gold),var(--gold-dim));}
+.post-cta h3{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.5vw,36px);font-weight:300;color:var(--text);margin-bottom:12px;line-height:1.2;}
+.post-cta h3 em{font-style:italic;color:var(--gold);}
+.post-cta p{font-size:14px;color:#C0B8A8;margin-bottom:32px;line-height:1.7;}
+.btn-primary{background:var(--gold);color:var(--black);font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:16px 36px;text-decoration:none;font-weight:500;display:inline-block;transition:background .3s;border:none;font-family:"DM Sans",sans-serif;}
+.btn-primary:hover{background:var(--gold-light);}
+
+/* FOOTER */
+footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;background:var(--dark);}
+.footer-logo{font-family:"Cormorant Garamond",serif;font-size:16px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);}
+.footer-copy{font-size:11px;color:var(--text-muted);}
+.footer-links{display:flex;gap:32px;list-style:none;}
+.footer-links a{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;transition:color .3s;}
+.footer-links a:hover{color:var(--gold);}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:900px){
+  nav{padding:18px 24px;} .nav-links{display:none;}
+  .post-hero{padding:120px 28px 60px;}
+  .post-body{padding:60px 28px 80px;}
+  .post-meta{gap:24px;}
+  footer{flex-direction:column;gap:20px;text-align:center;padding:40px 28px;}
+  .footer-links{flex-wrap:wrap;justify-content:center;}
+  .post-cta{padding:36px 28px;}
+}
+</style>
+<title>Live TV in Every Room, No Cable Box | Robbie Hodge</title><meta name="description" content="I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant."><meta property="og:title" content="Live TV in Every Room, No Cable Box"><meta property="og:description" content="I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant."><meta property="og:image" content="https://robbiehodge.com/og-image.jpg"><meta property="og:url" content="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Live TV in Every Room, No Cable Box",
+  "description": "I wanted my house to work like a sports bar: pick a channel, pick the rooms, every screen plays it. My bots built it in Home Assistant.",
+  "image": "https://robbiehodge.com/og-image.jpg",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "keywords": "home automation, AI, Home Assistant, live TV, Sonos",
+  "author": {
+    "@type": "Person",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/"
+  }
+}
+</script><style>
+/* lists, code, figure (Tampermonkey post) */
+.post-body ul,.post-body ol{margin:0 0 24px 22px;color:#C8C0B0;font-size:16px;line-height:1.95;}
+.post-body li{margin-bottom:8px;padding-left:4px;}
+.post-body li::marker{color:var(--gold);}
+.post-body code{font-family:monospace;font-size:14px;color:var(--gold);background:rgba(201,168,76,.08);padding:2px 6px;border-radius:3px;}
+.post-body pre{background:rgba(201,168,76,.05);border:1px solid var(--border);padding:28px 32px;margin:40px 0;overflow-x:auto;}
+.post-body pre code{font-size:13px;line-height:1.7;background:none;padding:0;border-radius:0;}
+.post-figure{margin:0 0 56px;}
+.post-figure img{width:100%;height:auto;display:block;border:1px solid var(--border);}
+</style><style>
+/* furnace post: captions, tables */
+.post-figure figcaption{margin-top:12px;font-size:13px;line-height:1.6;color:var(--text-muted);font-style:italic}
+.post-table{margin:32px 0 40px;overflow-x:auto}
+.post-table table{width:100%;border-collapse:collapse;font-size:15px}
+.post-table th{text-align:left;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:400;padding:12px 16px;border-bottom:1px solid var(--border-bright, rgba(201,168,76,.4))}
+.post-table td{padding:12px 16px;border-bottom:1px solid var(--border);color:#C8C0B0}
+.post-table td:first-child{color:var(--gold);white-space:nowrap;width:120px}
+.post-table tr:hover td{background:rgba(201,168,76,.04)}
+.post-pull p{margin:0}
+</style>
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<div id="progressBar"></div>
+<div id="cursor"></div>
+<div id="cursorRing"></div>
+
+<nav id="nav" class="site-nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+  <ul class="nav-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#results">Results</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#how">How I Work</a></li>
+    <li><a href="/blog/" class="active">Blog</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/#contact" class="nav-cta">Work Together</a>
+    <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+  </div>
+</nav>
+<div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+  <a href="/#services">Services</a>
+  <a href="/#results">Results</a>
+  <a href="/#about">About</a>
+  <a href="/#how">How I Work</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#contact" class="drawer-cta">Work Together</a>
+</div>
+<a href="/#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
+  <div id="statusBar">
+    <span class="status-dot"></span>
+    <span class="status-avail">Available</span>
+    <span class="status-sep hide-mobile">&middot;</span>
+    <span class="hide-mobile">Charlotte, NC</span>
+    <span class="status-sep">&middot;</span>
+    <span id="cltClock"></span>
+  </div>
+</a>
+
+<section class="post-hero">
+  <div class="post-hero-bg"></div>
+  <div class="post-hero-grid"></div>
+  <div class="post-hero-content">
+    <div class="post-tag">AI &middot; Home Automation</div>
+    <h1 class="post-title">Live TV in Every Room, <em>No Cable Box</em></h1>
+    <div class="post-meta">
+      <div class="post-meta-item"><div class="post-meta-label">Author</div><div class="post-meta-value">Robbie Hodge</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Published</div><div class="post-meta-value">December 2026</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Read time</div><div class="post-meta-value">4 min read</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Topic</div><div class="post-meta-value">AI &middot; Home Automation</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="post-body">
+  <h2 class="post-h2 reveal">No cable box, a lot of TVs</h2>
+  <p class="reveal">I don't have a cable box. I have an antenna, a handful of TVs, a few Apple TVs, and Sonos speakers out by the pool.</p>
+  <p class="reveal">For a long time, watching live TV meant picking a TV, finding the right app, and hoping. Watching the same game in two rooms meant doing it twice. And the two TVs never agreed on what had just happened.</p>
+  <p class="reveal">I wanted my house to work like a sports bar. Pick a channel, pick the rooms, and every screen plays it.</p>
+  <h2 class="post-h2 reveal">Who built it</h2>
+  <p class="reveal">Two of my AI bots did nearly all of it. One handles the hardware around the house. The other runs my home server and Home Assistant.</p>
+  <p class="reveal">My job was describing what I wanted, saying yes or no at the steps that mattered, and testing it on real TVs. Usually late at night.</p>
+  <p class="reveal">It started on November 18 with one TV and one checkbox. It grew from there.</p>
+  <h2 class="post-h2 reveal">What it does now</h2>
+  <p class="reveal">Home Assistant has a Live TV dashboard. Rooms are checkboxes. Channels are buttons with logos. There's a search box for finding a channel, and a bar across the top that shows what's playing where, with Sync and Stop buttons.</p>
+  <p class="reveal">I can also just say it. "Fox News on the office TV" works.</p>
+  <p class="reveal">There's a picker on the Stream Deck at my desk that does the same thing, for when I don't want to pick up a phone.</p>
+  <p class="reveal">If a TV is off, the system wakes it through its Apple TV first, waits until it's ready, and then tunes it. In testing, my office TV went from fully off to playing in about half a minute.</p>
+  <h2 class="post-h2 reveal">How it works, roughly</h2>
+  <p class="reveal">Instead of every TV pulling its own copy of a channel, the streams go through one small proxy on my home server. One copy per channel, shared by every room watching it.</p>
+  <p class="reveal">Early on, the two TVs in my office drifted five or six seconds apart. Annoying when one of them cheers first. The fix was making every TV that joins start from the same point in the stream. Now they line up nearly perfectly.</p>
+  <p class="reveal">Antenna channels come straight from a tuner on my network and skip that shared stream, which once meant they froze on their own schedule.</p>
+  <p class="reveal">The TVs don't need an app for any of this. Most smart TVs will play a stream if you push it to them over the home network, a lot like casting a video. So the dashboard tells the TV "play this," and it does.</p>
+  <p class="reveal">There's also a watchdog. If a TV's stream stalls for about 20 seconds, it retunes that TV, up to three times in ten minutes. It's polite about it. If someone in that room switched to another app, it leaves them alone.</p>
+  <h2 class="post-h2 reveal">The snag: Sonos quit after 12 seconds</h2>
+  <p class="reveal">The part I wanted most was game audio on the outdoor speakers while the TV out there showed the picture. So the bots set up an audio-only version of the stream for the Sonos speakers.</p>
+  <p class="reveal">Sonos played it for about 12 seconds and stopped. Every time.</p>
+  <p class="reveal">The fix was to hand Sonos the exact same stream, labeled as internet radio. Apparently Sonos is fine with a radio station that never ends. It is less fine with whatever it thought this was before.</p>
+  <p class="reveal">The fix went in on a Sunday afternoon. I would not have figured it out on my own. I haven't run it through a real day outside yet, so ask me after the next game.</p>
+  <p class="reveal">A smaller one: the first time I tapped a channel on the Stream Deck picker, nothing happened. A bug meant the buttons never actually launched anything. That got found and fixed within the hour.</p>
+  <h2 class="post-h2 reveal">What's still rough</h2>
+  <p class="reveal">Some of my non-antenna channels still drop out now and then on the provider's end. The proxy just got smarter about reconnecting when that happens, but it's too new to call fixed.</p>
+  <p class="reveal">And restarting the stream server drops every TV in the house for a few seconds. Fine on a Tuesday. Less fine during a two-minute drill.</p>
+  <p class="reveal">The antenna side has been the steady one.</p>
+  <h2 class="post-h2 reveal">Was it worth it</h2>
+  <p class="reveal">For a house with no cable box, yes. I can put one game on every screen in the house, or the news in the office and something else in the living room, from one page.</p>
+  <p class="reveal">And I didn't write any of the code. I just kept saying what I wanted until it worked.</p>
+
+  <div class="post-cta reveal">
+    <h3>Got a problem only a blinking light can explain?</h3>
+    <p>I like the stubborn ones: old equipment, missing data, tools that don&#39;t talk to each other. If something in your business is blinking at you, let&#39;s talk.</p>
+    <a href="https://calendly.com/me-robbiehodge/30min" class="btn-primary" target="_blank" rel="noopener">Schedule a Conversation →</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Robbie Hodge</div>
+  <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+  <ul class="footer-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#results">Results</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#how">How I Work</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/fractional-cmo-charlotte/">Charlotte CMO</a></li>
+    <li><a href="/ecommerce-marketing-charlotte/">eCommerce Charlotte</a></li>
+    <li><a href="/b2b-marketing-consultant-charlotte/">B2B Charlotte</a></li>
+    <li><a href="mailto:me@robbiehodge.com">Email</a></li>
+    <li><a href="https://www.linkedin.com/in/robbie-hodge-4b671a9/" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+</footer>
+
+<script>
+const cursor=document.getElementById('cursor'),ring=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
+(function ar(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(ar);})();
+window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(s/h*100)+'%';});
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-9CPX0MFSJN"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9CPX0MFSJN');gtag('event','page_view',{page_title:'Live TV Every Room No Cable Box',page_location:window.location.href});</script>
+
+<script src="/js/site.js" defer></script>
+<script src="/js/cal-popup.js"></script>
+
+<!-- Overjaw lead widget -->
+<script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+</body></html>
