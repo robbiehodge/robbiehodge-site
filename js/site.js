@@ -1,11 +1,10 @@
 /* ==========================================================================
    robbiehodge.com v2.0 - Shared Interactive Layer
    Handles nav scroll state, mobile drawer, live Charlotte clock, scroll reveals,
-   accessible reduced-motion guards, and inner-page champagne particle + cursor.
+   accessible reduced-motion guards, and an inner-page particle background.
    ========================================================================== */
 (function () {
   var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var isFinePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
 
   // 1. Live Charlotte, NC clock
   function updateClock() {
@@ -68,48 +67,7 @@
     }
   }
 
-  // 5. Inner-page champagne cursor & subtle particle network
   if (prefersReduced) return;
-
-  if (isFinePointer && !document.getElementById('cursor')) {
-    var dot = document.createElement('div');
-    dot.className = 'site-cursor-dot';
-    var ring = document.createElement('div');
-    ring.className = 'site-cursor-ring';
-    document.body.appendChild(dot);
-    document.body.appendChild(ring);
-
-    var mx = -100, my = -100, rx = -100, ry = -100;
-    document.addEventListener('mousemove', function (e) {
-      mx = e.clientX;
-      my = e.clientY;
-      dot.style.left = (mx - 3.5) + 'px';
-      dot.style.top = (my - 3.5) + 'px';
-    }, { passive: true });
-
-    (function loopRing() {
-      if (!document.hidden) {
-        rx += (mx - rx - 16) * 0.14;
-        ry += (my - ry - 16) * 0.14;
-        ring.style.left = rx + 'px';
-        ring.style.top = ry + 'px';
-      }
-      requestAnimationFrame(loopRing);
-    })();
-
-    document.querySelectorAll('a, button, .desk-card, .post-card, .service-card').forEach(function (el) {
-      el.addEventListener('mouseenter', function () {
-        dot.style.transform = 'scale(2.1)';
-        ring.style.transform = 'scale(1.45)';
-        ring.style.borderColor = 'rgba(216, 195, 158, 0.85)';
-      });
-      el.addEventListener('mouseleave', function () {
-        dot.style.transform = 'scale(1)';
-        ring.style.transform = 'scale(1)';
-        ring.style.borderColor = 'rgba(216, 195, 158, 0.45)';
-      });
-    });
-  }
 
   // Lightweight particle field on inner pages without an existing background canvas
   if (!document.querySelector('canvas')) {
