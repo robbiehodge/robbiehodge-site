@@ -693,55 +693,56 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
 
 
 <section class="home-showcase" aria-labelledby="showcase-title">
-  <div class="showcase-inner">
+  <div class="showcase-board">
+    <picture class="showcase-picture" aria-hidden="true">
+      <source media="(max-width: 700px)" srcset="/images/ai-workbench-720.webp" width="720" height="405">
+      <img src="/images/ai-workbench-1120.webp" srcset="/images/ai-workbench-1120.webp 1120w, /images/ai-workbench-1672.webp 1672w"
+           sizes="100vw" width="1672" height="941" loading="lazy" decoding="async" fetchpriority="low" alt="">
+    </picture>
     <header class="showcase-intro">
-      <p class="showcase-kicker">Apollo → HubSpot</p>
+      <p class="showcase-kicker">Illustrative workflow <span aria-hidden="true">/</span> Apollo → HubSpot</p>
       <h2 id="showcase-title">From signal to <em>sign-off.</em></h2>
+      <button class="showcase-toggle" type="button" aria-controls="showcase-flow" aria-label="Pause workflow animation" hidden>Pause</button>
     </header>
-    <div class="showcase-board">
-      <div class="showcase-toolbar">
-        <p class="showcase-kicker">Illustrative AI workflow</p>
-        <button class="showcase-toggle" type="button" aria-controls="showcase-flow" aria-label="Pause workflow animation" hidden>Pause</button>
-      </div>
-      <div class="showcase-flow" id="showcase-flow">
-        <div class="showcase-rail" aria-hidden="true"><span class="showcase-carrier"><span class="showcase-record"></span></span></div>
-        <ol class="showcase-steps" role="list">
-          <li>
-            <span class="showcase-node" aria-hidden="true">01</span>
-            <div class="showcase-stage">
-              <p class="showcase-kicker">Apollo</p>
-              <h3>Receive the event</h3>
-              <p>A returning contact comes through.</p>
-            </div>
-          </li>
-          <li>
-            <span class="showcase-node" aria-hidden="true">02</span>
-            <div class="showcase-stage">
-              <p class="showcase-kicker">HubSpot + AI</p>
-              <h3>Check the record</h3>
-              <p>AI applies my written rules to the existing contact.</p>
-            </div>
-          </li>
-          <li>
-            <span class="showcase-node" aria-hidden="true">03</span>
-            <div class="showcase-stage">
-              <p class="showcase-kicker">Preview</p>
-              <h3>Test the rules</h3>
-              <p>Check that duplicates are blocked and the assigned owner stays.</p>
-            </div>
-          </li>
-          <li>
-            <span class="showcase-node" aria-hidden="true">04</span>
-            <div class="showcase-stage showcase-gate">
-              <p class="showcase-kicker">Human approval</p>
-              <h3>Review the result</h3>
-              <p>I decide whether the change goes live.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-      <a class="showcase-proof" href="/blog/marketing-just-became-an-engineering-function/">Read how I built the workflow <span aria-hidden="true">↗</span></a>
+    <div class="showcase-flow" id="showcase-flow">
+      <span class="showcase-window" aria-hidden="true"></span>
+      <div class="showcase-rail" aria-hidden="true"><span class="showcase-carrier"><span class="showcase-record"></span></span></div>
+      <ol class="showcase-steps" role="list">
+        <li>
+          <div class="showcase-node" aria-hidden="true"><span class="showcase-intake"></span></div>
+          <div class="showcase-stage">
+            <p class="showcase-kicker">01 <span> Apollo</span></p>
+            <h3>Receive the event</h3>
+            <p>A returning contact comes through.</p>
+          </div>
+        </li>
+        <li>
+          <div class="showcase-node" aria-hidden="true"><span class="showcase-scan"></span></div>
+          <div class="showcase-stage">
+            <p class="showcase-kicker">02 <span> HubSpot + AI</span></p>
+            <h3>Check the record</h3>
+            <p>AI applies my written rules to the existing contact.</p>
+          </div>
+        </li>
+        <li>
+          <div class="showcase-node" aria-hidden="true"><span class="showcase-branches"><i></i><i></i></span></div>
+          <div class="showcase-stage">
+            <p class="showcase-kicker">03 <span> Preview</span></p>
+            <h3>Test the rules</h3>
+            <p>Check that duplicates are blocked and the assigned owner stays.</p>
+          </div>
+        </li>
+        <li>
+          <div class="showcase-node showcase-gate" aria-hidden="true"><span class="showcase-aperture"></span></div>
+          <div class="showcase-stage">
+            <p class="showcase-kicker">04 <span> Human approval</span></p>
+            <h3>Review the result</h3>
+            <p>I decide whether the change goes live.</p>
+          </div>
+        </li>
+      </ol>
     </div>
+    <a class="showcase-proof" href="/blog/marketing-just-became-an-engineering-function/">Read how I built the workflow <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 

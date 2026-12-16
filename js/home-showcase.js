@@ -2,7 +2,7 @@
   const board = document.querySelector('.showcase-board');
   if (!board || !('IntersectionObserver' in window)) return;
 
-  const flow = board.querySelector('.showcase-flow');
+  const flow = board.querySelector('.showcase-window');
   const toggle = board.querySelector('.showcase-toggle');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let inView = false;
