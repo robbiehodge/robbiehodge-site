@@ -11,6 +11,7 @@
   width: min(960px, calc(100% - clamp(32px, 8vw, 120px)));
   margin: 0 auto;
   padding-block: clamp(24px, 5vw, 64px);
+  scroll-margin-top: 76px;
 }
 
 .showcase-film video {
