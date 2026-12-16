@@ -118,13 +118,13 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   .post-cta{padding:36px 28px;}
 }
 </style>
-<title>My Internet Now Fails Over to Starlink on Its Own | Robbie Hodge</title><meta name="description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta property="og:title" content="My Internet Now Fails Over to Starlink on Its Own"><meta property="og:description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta property="og:image" content="https://robbiehodge.com/og-image.jpg"><meta property="og:url" content="https://robbiehodge.com/blog/starlink-backup-internet/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="My Internet Now Fails Over to Starlink on Its Own"><meta name="twitter:description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta name="twitter:image" content="https://robbiehodge.com/og-image.jpg"><link rel="canonical" href="https://robbiehodge.com/blog/starlink-backup-internet/"><script type="application/ld+json">
+<title>My Internet Now Fails Over to Starlink on Its Own | Robbie Hodge</title><meta name="description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta property="og:title" content="My Internet Now Fails Over to Starlink on Its Own"><meta property="og:description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta property="og:image" content="https://robbiehodge.com/blog/starlink-backup-internet/images/hero.jpg"><meta property="og:url" content="https://robbiehodge.com/blog/starlink-backup-internet/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="My Internet Now Fails Over to Starlink on Its Own"><meta name="twitter:description" content="Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way."><meta name="twitter:image" content="https://robbiehodge.com/blog/starlink-backup-internet/images/hero.jpg"><link rel="canonical" href="https://robbiehodge.com/blog/starlink-backup-internet/"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "My Internet Now Fails Over to Starlink on Its Own",
   "description": "Spectrum still runs my house. A Starlink Mini now sits on standby as the backup connection. Here's how I set up and what broke along the way.",
-  "image": "https://robbiehodge.com/og-image.jpg",
+  "image": "https://robbiehodge.com/blog/starlink-backup-internet/images/hero.jpg",
   "datePublished": "2026-12-15",
   "dateModified": "2026-12-15",
   "keywords": "Starlink, home network, UniFi, failover, backup internet",
@@ -220,6 +220,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </section>
 
 <div class="post-body">
+  <figure class="post-figure reveal"><img src="/blog/starlink-backup-internet/images/hero.jpg" alt="A Starlink Mini lying flat on the grass in my yard, waiting for its mount" width="1600" height="1191" loading="eager"><figcaption>Photo by Robbie Hodge</figcaption></figure>
   <p class="reveal">My house runs on Spectrum cable. It's fine most of the time. It goes out a few times a year, and every time it does, I find out because something I care about stops working.</p>
   <p class="reveal">I wanted a backup that just takes over. No unplugging, no logging into anything, no switching my phone to a hotspot and hoping.</p>
   <h2 class="post-h2 reveal">Why Starlink and not 5G</h2>
@@ -233,22 +234,26 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <p class="reveal">My network runs on UniFi gear, with a gateway that has two internet ports. Spectrum is plugged into the first one. The goal was to get Starlink into the second one and let the gateway handle switching.</p>
   <p class="reveal">Two things had to happen.</p>
   <p class="reveal">First, I turned on Bypass Mode on the Mini. That turns off Starlink's own router, so it stops running its own Wi-Fi and just passes the internet connection straight through. My gateway does the routing. One network, not two.</p>
+  <figure class="post-figure reveal"><img src="/blog/starlink-backup-internet/images/diagram-bypass.svg" alt="Before and after Bypass Mode on the Starlink Mini" width="1600" height="830" loading="lazy"><figcaption>Bypass Mode turns off Starlink's own router, so there's one network to think about instead of two.</figcaption></figure>
   <p class="reveal">Second, the Mini plugs into the switch in the pool house, and my gateway is in the main house. Rather than run a new cable across the yard, its traffic rides on its own separate network back through the switches I already have, and lands on the gateway's second internet port as if it were plugged in directly.</p>
+  <figure class="post-figure reveal"><img src="/blog/starlink-backup-internet/images/diagram-network.svg" alt="How the Starlink backup connects to the home network" width="1600" height="1120" loading="lazy"><figcaption>How it all connects. The backup rides the cable I already had.</figcaption></figure>
   <p class="reveal">Niobe, the bot that runs my home server, set up that separate path on the switches and the gateway. I did the hands-on part: Bypass Mode in the app, finding which of the two old cable runs to the pool house actually worked, and moving cables around.</p>
   <p class="reveal">Then the gateway was set to failover only. Spectrum stays primary and Starlink sits on standby. If Spectrum drops, traffic should move to Starlink, and move back when Spectrum returns.</p>
+  <figure class="post-figure reveal"><img src="/blog/starlink-backup-internet/images/diagram-failover.svg" alt="How the gateway moves traffic from Spectrum to Starlink and back" width="1600" height="890" loading="lazy"><figcaption>The plan for when Spectrum drops. It's set up, but I haven't pulled the plug to prove it yet.</figcaption></figure>
   <h2 class="post-h2 reveal">The snags</h2>
   <p class="reveal">The thing I asked about first was Bypass Mode. Once Starlink's own router is off, could I still see the Mini in the app? Yes. After I turned it on, it was still there.</p>
   <p class="reveal">The wiring took a few tries. The first cable run out to the pool house showed no link at all, so I switched to the second one. Then the backup port on the gateway wouldn't pick up an address from Starlink. The fix was to bring the connection in through a switch next to the gateway instead of looping it through the gateway itself.</p>
   <p class="reveal">Then I patched the cable into the wrong port on the gateway, which made a network loop and knocked my home server offline for a few minutes. Once it went into the right port, the Starlink connection came up.</p>
   <h2 class="post-h2 reveal">Where it stands</h2>
   <p class="reveal">The Starlink line is up on the backup port, and the gateway reports it as healthy. The next morning, a speed test straight over the Starlink line came in at 67 down and 25 up. That evening it was 48 down and 17 up. That's plenty for a backup.</p>
-  <p class="reveal">It isn't perfect. The Starlink app shows obstructions where the Mini is sitting, and overnight the line was only up about 80 percent of the time. Fine for standby, but a clearer view of the sky is on my list.</p>
+  <p class="reveal">It isn't perfect yet. The Mini isn't in its permanent spot. It's sitting where I set it up while I wait for the rain to stop so I can put the mount up outside. The Starlink app shows obstructions from where it is now, and overnight the line was only up about 80 percent of the time. Fine for standby, and it should get better once it's mounted with a clear view of the sky.</p>
+  <p class="reveal">The mount I went with is the <a href="https://www.amazon.com/dp/B0GGDKZX3L?tag=rhodge11-20" rel="sponsored noopener" target="_blank">Seaview APEX quick-release mount for the Starlink Mini</a>. It bolts to a flat surface, and the Mini pops off by pulling a knob, so I can still take it with me when I want it somewhere else.</p>
   <p class="reveal">The honest part: I haven't actually pulled the Spectrum cable to watch it switch over. It's set up to fail over, and both lines check out healthy, but that test is still on my list too.</p>
   <p class="reveal">One more thing worth knowing: the Mini has no battery. If the power goes out along with the internet, the backup only stays up if the Mini and the switches in between are on backup power.</p>
   <h2 class="post-h2 reveal">What it took</h2>
   <p class="reveal">A Starlink Mini, a setting in the app, a separate path through the existing switches, and failover on the gateway. No new cable across the yard.</p>
   <p class="reveal">The idea is that I shouldn't notice it. Next time Spectrum drops, the house should just keep going.</p>
-  <p class="reveal">If you want to set up your own, <a href="https://robbiehodge.com/starlink">here's my Starlink referral link</a>. Full disclosure: if you sign up through it, I may get a referral credit.</p>
+  <p class="reveal">If you want to set up your own, <a href="https://robbiehodge.com/starlink">here's my Starlink referral link</a>. Full disclosure: if you sign up through it, I may get a referral credit. The Amazon link above is an affiliate link too, so I may earn a small commission if you buy through it.</p>
 
   <div class="post-cta reveal">
     <h3>Got a problem only a blinking light can explain?</h3>
