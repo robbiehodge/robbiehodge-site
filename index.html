@@ -572,60 +572,6 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
   </div>
 </section>
 
-<section class="home-showcase" aria-labelledby="showcase-title">
-  <div class="showcase-inner">
-    <header class="showcase-intro">
-      <h2 id="showcase-title">How I build <em>with AI.</em></h2>
-      <p>I use AI to draft changes to the systems behind ads and leads. I write the rules, test the edge cases, and decide what ships.</p>
-    </header>
-    <div class="showcase-board">
-      <div class="showcase-tabs" role="tablist" aria-label="Workflow examples" hidden>
-        <button type="button" role="tab" id="showcase-tab-ai" aria-controls="showcase-ai" aria-selected="true">AI &amp; code</button>
-        <button type="button" role="tab" id="showcase-tab-search" aria-controls="showcase-search" aria-selected="false" tabindex="-1">Paid search</button>
-        <button type="button" role="tab" id="showcase-tab-leads" aria-controls="showcase-leads" aria-selected="false" tabindex="-1">Lead handoff</button>
-      </div>
-      <div class="showcase-example" id="showcase-ai">
-        <div class="showcase-terminal">
-          <div class="terminal-bar">
-            <p class="showcase-label"><span aria-hidden="true">&gt;_</span> Terminal demo</p>
-            <button type="button" class="terminal-play" aria-controls="showcase-log" hidden><span aria-hidden="true">▶</span> <span class="terminal-play-label">Play demo</span></button>
-          </div>
-          <h3>Review an Apollo → HubSpot change</h3>
-          <ol class="terminal-log" id="showcase-log" role="list">
-            <li><strong>Inspect</strong><span>Check what happens when a contact comes through again.</span></li>
-            <li><strong>Draft</strong><span>Give AI two written rules for the draft. Keep the assigned owner and block repeat enrollment.</span></li>
-            <li><strong>Test</strong><span>In preview, try a new contact, a returning contact, and one with an assigned owner.</span></li>
-            <li><strong>Review</strong><span>I check the output and decide whether to approve the change.</span></li>
-          </ol>
-        </div>
-        <a class="showcase-proof" href="/blog/marketing-just-became-an-engineering-function/">Read how I built the Apollo and HubSpot workflow <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="showcase-example" id="showcase-search">
-        <p class="showcase-label">Illustrative workflow</p>
-        <h3>Follow a click to a sale</h3>
-        <ol class="showcase-chart" role="list">
-          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Ad click</strong><span>Capture click ID</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Inquiry</strong><span>Save ID with lead</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Closed sale</strong><span>Confirm it in CRM</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Ad report</strong><span>Match sale to click</span></div></li>
-        </ol>
-        <p class="showcase-note">I send the confirmed sale back to the ad platform so the report reflects what sold.</p>
-      </div>
-      <div class="showcase-example" id="showcase-leads">
-        <p class="showcase-label">Illustrative workflow</p>
-        <h3>Give an inquiry a next step</h3>
-        <ol class="showcase-chart" role="list">
-          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Form submitted</strong><span>Capture the request</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Log the lead</strong><span>Save it in CRM</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Assign an owner</strong><span>Route by service</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Follow up</strong><span>Record the first reply</span></div></li>
-        </ol>
-        <p class="showcase-note">I set up a reminder for the assigned person if the lead is still waiting on a reply.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <div class="marquee-wrap">
   <div class="marquee-track">
     <span class="marquee-item">PPC Management</span><span class="marquee-item">Google Ads</span><span class="marquee-item">Microsoft Ads</span><span class="marquee-item">Lead Optimization</span><span class="marquee-item">Speed to Lead</span><span class="marquee-item">CRM &amp; Intake</span><span class="marquee-item">Business Optimization</span><span class="marquee-item">AI &amp; Automation</span><span class="marquee-item">Reporting Owners Read</span><span class="marquee-item">Fractional Marketing Leadership</span><span class="marquee-item">PPC Management</span><span class="marquee-item">Google Ads</span><span class="marquee-item">Microsoft Ads</span><span class="marquee-item">Lead Optimization</span><span class="marquee-item">Speed to Lead</span><span class="marquee-item">CRM &amp; Intake</span><span class="marquee-item">Business Optimization</span><span class="marquee-item">AI &amp; Automation</span><span class="marquee-item">Reporting Owners Read</span><span class="marquee-item">Fractional Marketing Leadership</span>
@@ -745,6 +691,59 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
   </div>
 </section>
 
+
+<section class="home-showcase" aria-labelledby="showcase-title">
+  <div class="showcase-inner">
+    <header class="showcase-intro">
+      <p class="showcase-kicker">Apollo → HubSpot</p>
+      <h2 id="showcase-title">From signal to <em>sign-off.</em></h2>
+    </header>
+    <div class="showcase-board">
+      <div class="showcase-toolbar">
+        <p class="showcase-kicker">Illustrative AI workflow</p>
+        <button class="showcase-toggle" type="button" aria-controls="showcase-flow" aria-label="Pause workflow animation" hidden>Pause</button>
+      </div>
+      <div class="showcase-flow" id="showcase-flow">
+        <div class="showcase-rail" aria-hidden="true"><span class="showcase-carrier"><span class="showcase-record"></span></span></div>
+        <ol class="showcase-steps" role="list">
+          <li>
+            <span class="showcase-node" aria-hidden="true">01</span>
+            <div class="showcase-stage">
+              <p class="showcase-kicker">Apollo</p>
+              <h3>Receive the event</h3>
+              <p>A returning contact comes through.</p>
+            </div>
+          </li>
+          <li>
+            <span class="showcase-node" aria-hidden="true">02</span>
+            <div class="showcase-stage">
+              <p class="showcase-kicker">HubSpot + AI</p>
+              <h3>Check the record</h3>
+              <p>AI applies my written rules to the existing contact.</p>
+            </div>
+          </li>
+          <li>
+            <span class="showcase-node" aria-hidden="true">03</span>
+            <div class="showcase-stage">
+              <p class="showcase-kicker">Preview</p>
+              <h3>Test the rules</h3>
+              <p>Check that duplicates are blocked and the assigned owner stays.</p>
+            </div>
+          </li>
+          <li>
+            <span class="showcase-node" aria-hidden="true">04</span>
+            <div class="showcase-stage showcase-gate">
+              <p class="showcase-kicker">Human approval</p>
+              <h3>Review the result</h3>
+              <p>I decide whether the change goes live.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <a class="showcase-proof" href="/blog/marketing-just-became-an-engineering-function/">Read how I built the workflow <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
 
 <section class="desk-section reveal" id="desk">
   <div class="desk-inner">
