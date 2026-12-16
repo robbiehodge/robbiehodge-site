@@ -8,6 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Why Live Chat Is the Most Powerful Lead Tool on Your Site — and Why It Usually Fails | Robbie Hodge</title>
 <meta name="description" content="Live chat is the highest-converting lead capture tool available. The problem is making it work day to day. Here is how Intaker changed that for my clients.">
+<link rel="canonical" href="https://robbiehodge.com/blog/live-chat-intaker-lead-generation/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="Why Live Chat Is the Most Powerful Lead Tool on Your Site — and Why It Usually Fails">
 <meta property="og:description" content="Live chat converts better than any other lead capture tool. The problem is the operational reality. Here is how AI-powered chat changed everything for my clients.">
@@ -45,10 +46,8 @@
 :root{--gold:#C9A84C;--gold-light:#E8C97A;--gold-dim:#7A5E28;--gold-glow:rgba(201,168,76,0.12);--black:#060606;--dark:#0A0A08;--surface:#121210;--surface2:#181816;--border:rgba(201,168,76,0.1);--border-bright:rgba(201,168,76,0.28);--text:#F0EDE6;--text-muted:#B8B0A0;--text-mid:#D0C8B8;}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
 body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
-#cur{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;left:0;top:0;will-change:transform;}
-#cur-ring{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;left:0;top:0;will-change:transform;}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
 .nav-logo{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);text-decoration:none;}
 .nav-links{display:flex;gap:44px;list-style:none;}
@@ -124,8 +123,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </head>
 <body>
 <div id="progressBar"></div>
-<div id="cur"></div>
-<div id="cur-ring"></div>
 
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
@@ -149,17 +146,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/blog/">Blog</a>
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
-<a href="/#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
-  <div id="statusBar">
-    <span class="status-dot"></span>
-    <span class="status-avail">Available</span>
-    <span class="status-sep hide-mobile">&middot;</span>
-    <span class="hide-mobile">Charlotte, NC</span>
-    <span class="status-sep">&middot;</span>
-    <span id="cltClock"></span>
-  </div>
-</a>
-
 <section class="post-hero">
   <div class="post-hero-bg"></div>
   <div class="post-hero-grid"></div>
@@ -282,10 +268,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </footer>
 
 <script>
-var cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
-var mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;cur.style.transform='translate('+(mx-4)+'px,'+(my-4)+'px)';});
-(function ar(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.transform='translate('+(rx-20)+'px,'+(ry-20)+'px)';requestAnimationFrame(ar);})();
 window.addEventListener('scroll',function(){var s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(s/h*100)+'%';});
 var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
 document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});

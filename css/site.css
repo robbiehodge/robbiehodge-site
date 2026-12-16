@@ -214,11 +214,14 @@ nav.site-nav.scrolled {
   flex-direction: column;
   padding: 36px 28px;
   gap: 20px;
+  visibility: hidden;
   transform: translateX(100%);
-  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.32s;
 }
 .mobile-drawer.open {
+  visibility: visible;
   transform: translateX(0);
+  transition-delay: 0s;
 }
 .mobile-drawer a {
   font-family: 'Cormorant Garamond', Georgia, serif;
@@ -251,95 +254,42 @@ nav.site-nav.scrolled {
   .nav-toggle { display: inline-flex; }
 }
 
-/* Floating Status Bar (Charlotte Live Clock) */
-#statusBarWrap {
-  position: fixed;
-  z-index: 950;
-  bottom: 22px;
-  right: 20px;
-  text-decoration: none;
-}
-
-#statusBar {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  background: rgba(12, 21, 17, 0.88) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid var(--border-bright) !important;
-  padding: 9px 16px;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-muted) !important;
-  transition: border-color 0.25s ease, transform 0.25s ease;
-}
-#statusBar:hover {
-  border-color: var(--gold) !important;
-  transform: translateY(-2px);
-}
-#statusBar .status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--pine-accent);
-  box-shadow: 0 0 0 0 rgba(107, 203, 119, 0.5);
-  animation: pulse-g 2.5s ease-in-out infinite;
-  flex-shrink: 0;
-}
-#statusBar .status-avail { color: var(--pine-accent); }
-#statusBar .status-sep { color: var(--border-bright); }
-#statusBar #cltClock { color: var(--gold-light) !important; font-variant-numeric: tabular-nums; }
-
-@media (max-width: 768px) {
-  #statusBarWrap { bottom: 14px; right: 14px; }
-  #statusBar .hide-mobile { display: none; }
-}
-
-/* Hero & Portrait Refinement (Tall-Monitor Friendly) */
+/* Homepage hero and portrait */
 section.hero {
-  min-height: auto !important;
-  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5.5rem)) !important;
-  padding-bottom: clamp(3.5rem, 6vw, 5.5rem) !important;
+  padding-top: calc(var(--nav-height) + clamp(24px, 4.5vw, 64px));
+  padding-bottom: clamp(28px, 4.5vw, 64px);
   background: radial-gradient(circle at 80% 25%, rgba(216, 195, 158, 0.08), transparent 55%),
-              linear-gradient(180deg, var(--black) 0%, var(--sec-a) 100%) !important;
+              linear-gradient(180deg, var(--black) 0%, var(--sec-a) 100%);
 }
 
 .hero-photo-wrap {
   position: relative;
-  max-width: 390px !important;
+  max-width: 390px;
   width: 100%;
   margin-left: auto;
   margin-right: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 6 / 7;
   overflow: hidden;
-  border: 1px solid var(--border-bright) !important;
-  background: var(--surface) !important;
-  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+  border: 1px solid var(--border-bright);
+  background: var(--surface);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
 }
 
 .hero-photo-wrap::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 16, 12, 0.04) 48%, rgba(8, 16, 12, 0.62) 100%);
+  background: linear-gradient(180deg, rgba(8, 16, 12, 0.04) 48%, rgba(8, 16, 12, 0.24) 100%);
   pointer-events: none;
 }
 
 .hero-photo {
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  object-position: center 20% !important;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
   display: block;
   filter: contrast(1.03) saturate(0.95);
-  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.hero-photo-wrap:hover .hero-photo {
-  transform: scale(1.03);
 }
 
 /* From the Desk of a CMO Showcase */
@@ -517,7 +467,7 @@ section.hero {
 .post-hero {
   padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5rem)) !important;
   min-height: auto !important;
-  background: linear-gradient(180deg, var(--black) 0%, var(--sec-a) 100%) !important;
+  background: linear-gradient(180deg, var(--black) 0%, var(--sec-a) 100%);
 }
 
 .post-table {
@@ -605,32 +555,6 @@ footer.site-footer {
   opacity: 0.42;
 }
 
-/* Custom champagne cursor (injected on inner pages if not already present) */
-.site-cursor-dot {
-  position: fixed;
-  top: -20px;
-  left: -20px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--gold-light);
-  pointer-events: none;
-  z-index: 99999;
-  transition: transform 0.18s ease;
-}
-.site-cursor-ring {
-  position: fixed;
-  top: -40px;
-  left: -40px;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid rgba(216, 195, 158, 0.45);
-  pointer-events: none;
-  z-index: 99998;
-  transition: transform 0.22s ease, border-color 0.22s ease;
-}
-
 /* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -639,11 +563,7 @@ footer.site-footer {
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
-  #siteParticles,
-  .site-cursor-dot,
-  .site-cursor-ring,
-  #cursor,
-  #cursorRing {
+  #siteParticles {
     display: none !important;
   }
   .reveal {
@@ -651,3 +571,85 @@ footer.site-footer {
     transform: none !important;
   }
 }
+
+/* Shared booking dialog */
+.cal-popup {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(480px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  overflow: auto;
+  padding: clamp(32px, 7vw, 48px);
+  background: var(--dark);
+  border: 1px solid var(--border-bright);
+  border-top: 2px solid var(--gold);
+  color: var(--text);
+}
+
+.cal-popup::backdrop {
+  background: rgba(6, 12, 9, 0.82);
+  backdrop-filter: blur(8px);
+}
+
+.cal-popup-close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.cal-popup-availability {
+  margin: 8px 22px 16px 0;
+  color: var(--pine-accent);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cal-popup h2 {
+  margin: 0;
+  font: 400 clamp(32px, 5vw, 42px)/1.05 'Cormorant Garamond', Georgia, serif;
+}
+
+.cal-popup h2 em { color: var(--gold); }
+
+.cal-popup-description {
+  margin: 14px 0 24px;
+  color: var(--text-mid);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.cal-popup-book,
+.cal-popup-later {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border-bright);
+  font: 500 14px/1.25 'DM Sans', sans-serif;
+  text-align: center;
+  text-decoration: none;
+}
+
+.cal-popup-book {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.cal-popup-book:hover { background: var(--gold-light); }
+
+.cal-popup-later {
+  margin-top: 10px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.cal-popup-later:hover { border-color: var(--gold); }
