@@ -22,7 +22,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --gold: #D8C39E;
@@ -52,40 +52,12 @@
   .nav-cta:hover { background: var(--gold); color: var(--black); }
 
   /* HERO */
-  .hero-inner {
-    width: min(100%, 1264px);
-    margin-inline: auto;
-    padding-inline: clamp(24px, 6vw, 80px);
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) min(35%, 390px);
-    align-items: center;
-    gap: clamp(36px, 7vw, 108px);
-  }
-  .hero-copy { position: relative; z-index: 5; }
-  .hero-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(64px, 8.6vw, 124px); font-weight: 300; line-height: 0.93; letter-spacing: -0.045em; color: var(--text); }
-  .hero-name em { font-style: italic; color: var(--gold); }
-  .hero-title { color: var(--text); font-size: clamp(18px, 2vw, 24px); font-weight: 500; margin-top: 18px; line-height: 1.3; }
-  .hero-desc { font-size: 16px; line-height: 1.65; color: var(--text-mid); max-width: 43ch; margin-top: 14px; }
-  .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; }
-  .hero-actions a { min-height: 46px; }
   .btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: var(--gold-light); color: var(--black); font-size: 14px; padding: 12px 18px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
   .btn-primary:hover { background: var(--gold); }
   .btn-ghost { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); text-decoration: none; display: flex; align-items: center; gap: 12px; transition: color 0.3s; }
   .btn-ghost:hover { color: var(--gold); }
   .btn-ghost::after { content: "↓"; font-size: 14px; }
-  .hero-actions .btn-ghost { font-size: 14px; letter-spacing: 0; text-transform: none; color: var(--text); }
-  .hero-actions .btn-ghost:hover { color: var(--gold-light); text-decoration: underline; }
-  .hero-proof { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 12px; max-width: 43ch; }
-  .hero-proof a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--gold-light); font-size: 14px; line-height: 1.4; text-decoration-color: var(--gold-dim); text-underline-offset: 4px; }
-  .hero-proof a:hover { text-decoration-color: currentColor; }
   #services, #contact { scroll-margin-top: var(--nav-height); }
-
-  /* MARQUEE */
-  .marquee-wrap { overflow: hidden; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 18px 0; background: var(--surface); }
-  .marquee-track { display: flex; white-space: nowrap; animation: marquee 30s linear infinite; }
-  .marquee-item { font-family: "Cormorant Garamond", serif; font-size: 13px; font-style: italic; letter-spacing: 0.1em; color: var(--text-muted); padding: 0 40px; display: flex; align-items: center; gap: 40px; }
-  .marquee-item::after { content: "◇"; font-size: 6px; color: var(--gold-dim); font-style: normal; }
-  @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
   /* SHARED */
   section { position: relative; }
@@ -281,16 +253,6 @@
 .service-card:hover,.work-card:hover,.work-side-card:hover{background:var(--card-hover)}
 .expertise-item:hover{background:var(--card)}
 
-/* stats band */
-.stats-band{display:grid;grid-template-columns:repeat(4,1fr);background:var(--sec-b);border-bottom:1px solid var(--border)}
-.stat-cell{padding:44px 40px;border-left:1px solid var(--border);position:relative;transition:background .4s}
-.stat-cell:first-child{border-left:0;padding-left:80px}
-.stat-cell::before{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
-.stat-cell:hover{background:var(--card)}
-.stat-cell:hover::before{transform:scaleX(1)}
-.stat-num{font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:300;color:var(--gold);line-height:1;white-space:nowrap}
-.stat-label{margin-top:10px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--text-muted)}
-
 /* how it usually goes */
 .how{padding:140px 80px;display:grid;grid-template-columns:1fr 1.1fr;gap:100px;align-items:center;border-top:1px solid var(--border)}
 .how .expertise-content h4{font-size:16px}
@@ -330,22 +292,11 @@
 
 @media (max-width:900px){
   .how{padding:80px 28px;grid-template-columns:1fr;gap:36px}
-  .stats-band{grid-template-columns:repeat(2,1fr)}
-  .stat-cell,.stat-cell:first-child{padding:28px 24px}
-  .stat-cell:nth-child(3){border-left:0}
-  .stat-cell:nth-child(n+3){border-top:1px solid var(--border)}
-  .stat-num{font-size:30px}
+
 }
 
 @media (max-width: 680px) {
-  #networkCanvas { filter: opacity(0.35); }
-  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .hero-name { font-size: clamp(50px, 14.4vw, 80px); }
-  .hero-title { margin-top: 12px; }
-  .hero-desc { margin-top: 10px; }
-  .hero-actions { margin-top: 18px; column-gap: 16px; }
-  .hero-proof { margin-top: 14px; padding-top: 6px; }
-  .hero-inner .hero-photo-wrap { margin-inline: 0; aspect-ratio: 5 / 4; }
+
 }
 
 @media (max-width: 600px) {
@@ -379,156 +330,11 @@
 
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/home-showcase.css">
+  <link rel="stylesheet" href="/css/home-studio.css">
   <script src="/js/home-showcase.js" defer></script>
-<style>
-/* Homepage: the hero already says "Robbie Hodge." so the nav logo waits until the hero name scrolls under the nav */
-body.home-page .nav-logo{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .5s ease,visibility 0s linear .5s}
-body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .5s ease,visibility 0s}
-@media (prefers-reduced-motion:reduce){body.home-page .nav-logo{transition:none}}
-</style>
+  <script src="/js/home-studio-flow.js" defer></script>
 </head>
 <body class="home-page">
-
-<!-- NETWORK CONSTELLATION BACKGROUND -->
-<canvas id="networkCanvas" style="position:fixed;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity 2s ease;"></canvas>
-<script>
-(function() {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const canvas = document.getElementById('networkCanvas');
-  const ctx = canvas.getContext('2d');
-  let W, H, nodes = [], mouse = { x: -9999, y: -9999 };
-  let animating = true;
-
-  const GOLD = 'rgba(216,195,158,';
-  const NODE_COUNT = 55;
-  const CONNECTION_DIST = 180;
-  const MOUSE_DIST = 220;
-
-  function resize() {
-    W = canvas.width = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-  }
-
-  class Node {
-    constructor() {
-      this.reset();
-      this.y = Math.random() * H;
-    }
-    reset() {
-      this.x = Math.random() * W;
-      this.y = Math.random() * H;
-      this.vx = (Math.random() - 0.5) * 0.35;
-      this.vy = (Math.random() - 0.5) * 0.35;
-      this.size = Math.random() > 0.7 ? 2.5 : 1.5;
-      this.alpha = Math.random() * 0.4 + 0.15;
-      this.pulse = Math.random() * Math.PI * 2;
-    }
-    update() {
-      this.pulse += 0.008;
-      this.x += this.vx;
-      this.y += this.vy;
-
-      // Mouse attraction - nodes drift toward cursor slightly
-      const dx = mouse.x - this.x;
-      const dy = mouse.y - this.y;
-      const dist = Math.sqrt(dx*dx + dy*dy);
-      if (dist < MOUSE_DIST && dist > 0) {
-        const force = (MOUSE_DIST - dist) / MOUSE_DIST * 0.0008;
-        this.vx += dx * force;
-        this.vy += dy * force;
-      }
-
-      // Speed limit
-      const speed = Math.sqrt(this.vx*this.vx + this.vy*this.vy);
-      if (speed > 0.8) { this.vx *= 0.8/speed; this.vy *= 0.8/speed; }
-
-      // Wrap edges
-      if (this.x < -20) this.x = W + 20;
-      if (this.x > W + 20) this.x = -20;
-      if (this.y < -20) this.y = H + 20;
-      if (this.y > H + 20) this.y = -20;
-    }
-    draw() {
-      const a = this.alpha * (0.7 + 0.3 * Math.sin(this.pulse));
-      ctx.globalAlpha = a;
-      ctx.fillStyle = '#D8C39E';
-      ctx.beginPath();
-      // Square nodes like Explee
-      const s = this.size;
-      ctx.rect(this.x - s/2, this.y - s/2, s, s);
-      ctx.fill();
-    }
-  }
-
-  function init() {
-    resize();
-    nodes = [];
-    for (let i = 0; i < NODE_COUNT; i++) nodes.push(new Node());
-  }
-
-  function drawConnections() {
-    for (let i = 0; i < nodes.length; i++) {
-      for (let j = i + 1; j < nodes.length; j++) {
-        const dx = nodes[i].x - nodes[j].x;
-        const dy = nodes[i].y - nodes[j].y;
-        const dist = Math.sqrt(dx*dx + dy*dy);
-        if (dist < CONNECTION_DIST) {
-          const alpha = (1 - dist/CONNECTION_DIST) * 0.18;
-          ctx.globalAlpha = alpha;
-          ctx.strokeStyle = '#D8C39E';
-          ctx.lineWidth = 0.5;
-          ctx.beginPath();
-          ctx.moveTo(nodes[i].x, nodes[i].y);
-          ctx.lineTo(nodes[j].x, nodes[j].y);
-          ctx.stroke();
-        }
-      }
-
-      // Connect to mouse
-      const mdx = nodes[i].x - mouse.x;
-      const mdy = nodes[i].y - mouse.y;
-      const mdist = Math.sqrt(mdx*mdx + mdy*mdy);
-      if (mdist < MOUSE_DIST) {
-        const alpha = (1 - mdist/MOUSE_DIST) * 0.35;
-        ctx.globalAlpha = alpha;
-        ctx.strokeStyle = '#D8C39E';
-        ctx.lineWidth = 0.8;
-        ctx.beginPath();
-        ctx.moveTo(nodes[i].x, nodes[i].y);
-        ctx.lineTo(mouse.x, mouse.y);
-        ctx.stroke();
-      }
-    }
-  }
-
-  function tick() {
-    if (!animating) return;
-    ctx.clearRect(0, 0, W, H);
-    nodes.forEach(n => n.update());
-    drawConnections();
-    nodes.forEach(n => n.draw());
-    ctx.globalAlpha = 1;
-    requestAnimationFrame(tick);
-  }
-
-  // Only animate when hero is in view
-  const heroObs = new IntersectionObserver(entries => {
-    animating = entries[0].isIntersecting;
-    canvas.style.opacity = animating ? '1' : '0';
-  }, { threshold: 0 });
-
-  document.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
-  window.addEventListener('resize', () => { resize(); });
-
-  window.addEventListener('load', function() {
-    const hero = document.getElementById('top');
-    if (hero) heroObs.observe(hero);
-    init();
-    setTimeout(() => { canvas.style.opacity = '1'; }, 500);
-    tick();
-  });
-})();
-</script>
 
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
@@ -552,55 +358,46 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
   <a href="/blog/">Blog</a>
   <a href="#contact" class="drawer-cta">Work Together</a>
 </div>
-<section class="hero" id="top">
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <h1 class="hero-name">Robbie <em>Hodge.</em></h1>
-      <p class="hero-title">Fractional CMO in Charlotte</p>
-      <p class="hero-desc">I help businesses get more out of paid search and turn more leads into customers with better follow-up.</p>
-      <div class="hero-actions">
-        <a href="#contact" class="btn-primary">Send a message <span aria-hidden="true">→</span></a>
-        <a href="#services" class="btn-ghost">Explore services</a>
-      </div>
-      <p class="hero-proof">
-        <a href="/work/youtube-dtc/">Case study: Building a 1.6M+ YouTube audience <span aria-hidden="true">↗</span></a>
-      </p>
+<section class="studio-hero" id="top" aria-labelledby="studio-title">
+  <div class="studio-hero-copy">
+    <p class="studio-role">Robbie Hodge · Fractional CMO in Charlotte</p>
+    <h1 id="studio-title"><span>Marketing</span> <em>Full Circle</em></h1>
+    <p class="studio-summary"><strong>From first click to closed sale.</strong> I run the ads, improve the pages they land on, and set up the follow-up that helps your team close.</p>
+    <div class="studio-actions">
+      <a href="#contact" class="studio-contact">Send a message <span aria-hidden="true">→</span></a>
+      <a href="#services" class="studio-services-link">Explore services <span aria-hidden="true">↓</span></a>
     </div>
-    <div class="hero-photo-wrap">
-      <img src="/images/robbie-hodge.jpg" alt="Robbie Hodge" class="hero-photo" fetchpriority="high">
+  </div>
+  <div class="studio-flow">
+    <div class="studio-flow-visual">
+      <div class="studio-flow-screen" aria-hidden="true">
+        <img src="/images/marketing-full-circle-dial-poster.webp" alt="" width="960" height="720" decoding="async" fetchpriority="high">
+        <video class="studio-flow-film" muted loop playsinline preload="none"
+               data-src="/media/marketing-full-circle-dial.mp4"></video>
+      </div>
+      <ol class="studio-flow-stages" aria-label="From click to sale">
+        <li>Earn the click</li>
+        <li>Turn clicks into leads</li>
+        <li>Close the sale</li>
+      </ol>
     </div>
   </div>
 </section>
 
-<div class="marquee-wrap">
-  <div class="marquee-track">
-    <span class="marquee-item">PPC Management</span><span class="marquee-item">Google Ads</span><span class="marquee-item">Microsoft Ads</span><span class="marquee-item">Lead Optimization</span><span class="marquee-item">Speed to Lead</span><span class="marquee-item">CRM &amp; Intake</span><span class="marquee-item">Business Optimization</span><span class="marquee-item">AI &amp; Automation</span><span class="marquee-item">Reporting Owners Read</span><span class="marquee-item">Fractional Marketing Leadership</span><span class="marquee-item">PPC Management</span><span class="marquee-item">Google Ads</span><span class="marquee-item">Microsoft Ads</span><span class="marquee-item">Lead Optimization</span><span class="marquee-item">Speed to Lead</span><span class="marquee-item">CRM &amp; Intake</span><span class="marquee-item">Business Optimization</span><span class="marquee-item">AI &amp; Automation</span><span class="marquee-item">Reporting Owners Read</span><span class="marquee-item">Fractional Marketing Leadership</span>
-  </div>
-</div>
-
-<div class="stats-band">
-  <div class="stat-cell"><div class="stat-num">18+</div><div class="stat-label">Years running marketing</div></div>
-  <div class="stat-cell"><div class="stat-num">1.6M+</div><div class="stat-label">YouTube subscribers built</div></div>
-  <div class="stat-cell"><div class="stat-num">8 Figures</div><div class="stat-label">In new revenue driven</div></div>
-  <div class="stat-cell"><div class="stat-num">B2B &amp; DTC</div><div class="stat-label">Local service to national eCommerce</div></div>
-</div>
-
+<a class="studio-proof" href="/work/youtube-dtc/">
+  <strong>1.6M+</strong>
+  <span class="studio-proof-result">YouTube subscribers built for a specialty retailer</span>
+  <span class="studio-proof-link">Read the case study <span aria-hidden="true">↗</span></span>
+</a>
 
 <section class="services reveal" id="services">
-  <section class="ai-service" aria-labelledby="ai-service-title">
-    <h2 id="ai-service-title">AI setup, team training, and rollout</h2>
-    <div>
-      <p>I help online stores and B2B teams choose AI tools and learn on their own work. Then I help your team use AI for one routine task and check the results with you.</p>
-      <a href="/ai-consulting-charlotte/">Explore AI consulting <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
   <div class="services-header">
     <div>
       <div class="section-label">Services</div>
-      <h2 class="section-heading">Three ways<br><em>I help.</em></h2>
+      <h2 class="section-heading">Where are you losing customers?</h2>
     </div>
     <div>
-      <p class="services-desc">Most clients use one to start. Many end up using all three.</p>
+      <p class="services-desc">I can fix one part of the funnel or lead the whole thing.</p>
       <a href="/services/" class="service-link">See how I work with clients</a>
     </div>
   </div>
@@ -649,6 +446,13 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
       <a href="/conversion-tracking-setup/" class="service-link">Explore conversion tracking setup</a>
     </div>
   </div>
+  <section class="ai-service" aria-labelledby="ai-service-title">
+    <h2 id="ai-service-title">AI setup, team training, and rollout</h2>
+    <div>
+      <p>I help online stores and B2B teams choose AI tools and learn on their own work. Then I help your team use AI for one routine task and check the results with you.</p>
+      <a href="/ai-consulting-charlotte/">Explore AI consulting <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
 </section>
 
 <section class="work reveal" id="results">
@@ -704,7 +508,6 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
     <header class="showcase-intro">
       <p class="showcase-kicker">Illustrative workflow <span aria-hidden="true">/</span> Apollo → HubSpot</p>
       <h2 id="showcase-title">From signal to <em>sign-off.</em></h2>
-      <button class="showcase-toggle" type="button" aria-controls="showcase-flow" aria-label="Pause workflow animation" hidden>Pause</button>
     </header>
     <div class="showcase-flow" id="showcase-flow">
       <span class="showcase-window" aria-hidden="true"></span>
@@ -796,10 +599,13 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
     <p class="about-quiet">Also open to the right full-time leadership role.</p>
     <a href="/about/" class="btn-ghost about-more">More About Me</a>
   </div>
-  <div class="about-quals">
-    <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">You work with me directly, from the first audit to the fixes.</div></div>
-    <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">Reporting in plain English, tied to calls, leads and revenue.</div></div>
-    <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">Hands-on in Google Ads, Microsoft Ads, HubSpot, Intaker and Mailchimp.</div></div>
+  <div class="studio-about-photo">
+    <img src="/images/robbie-hodge.jpg" alt="Robbie Hodge" width="896" height="1200" loading="lazy" decoding="async">
+    <div class="about-quals">
+      <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">You work with me directly, from the first audit to the fixes.</div></div>
+      <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">Reporting in plain English, tied to calls, leads and revenue.</div></div>
+      <div class="about-qual"><div class="about-qual-dot"></div><div class="about-qual-text">Hands-on in Google Ads, Microsoft Ads, HubSpot, Intaker and Mailchimp.</div></div>
+    </div>
   </div>
 </section>
 
@@ -1126,8 +932,6 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
   </div>
 </section>
 
-
-
 <footer class="site-footer">
   <div class="footer-logo">Robbie Hodge</div>
   <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
@@ -1318,17 +1122,4 @@ if(window.location.search.includes("success")) {
 <script src="/js/cal-popup.js"></script>
 <!-- Overjaw lead widget -->
 <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
-<script>
-(function(){
-  var name=document.querySelector('.hero-name'), nav=document.getElementById('nav')||document.querySelector('nav');
-  if(!name) { document.body.classList.add('logo-on'); return; }
-  function check(){
-    var navH = nav ? nav.getBoundingClientRect().height : 76;
-    document.body.classList.toggle('logo-on', name.getBoundingClientRect().bottom < navH);
-  }
-  window.addEventListener('scroll', check, {passive:true});
-  window.addEventListener('resize', check);
-  check();
-})();
-</script>
 </body></html>
