@@ -1,0 +1,21 @@
+# Canonicalize explicit public HTML aliases. The Netlify Forms POST target is /.
+/index.html / 301!
+/about/index.html /about/ 301!
+/b2b-marketing-consultant-charlotte/index.html /b2b-marketing-consultant-charlotte/ 301!
+/blog/apollo-hubspot-outbound-stack/index.html /blog/apollo-hubspot-outbound-stack/ 301!
+/blog/furnace-led-watcher-grok/index.html /blog/furnace-led-watcher-grok/ 301!
+/blog/hook-claude-chatgpt-herdr/index.html /blog/hook-claude-chatgpt-herdr/ 301!
+/blog/index.html /blog/ 301!
+/blog/live-chat-intaker-lead-generation/index.html /blog/live-chat-intaker-lead-generation/ 301!
+/blog/live-tv-every-room-no-cable-box/index.html /blog/live-tv-every-room-no-cable-box/ 301!
+/blog/marketing-just-became-an-engineering-function/index.html /blog/marketing-just-became-an-engineering-function/ 301!
+/blog/tampermonkey-claude-gmail-fix/index.html /blog/tampermonkey-claude-gmail-fix/ 301!
+/blog/wordpress-security-rebuild/index.html /blog/wordpress-security-rebuild/ 301!
+/digital-marketing-consultant-charlotte/index.html /digital-marketing-consultant-charlotte/ 301!
+/ecommerce-marketing-charlotte/index.html /ecommerce-marketing-charlotte/ 301!
+/faq/index.html /faq/ 301!
+/fractional-cmo-charlotte/index.html /fractional-cmo-charlotte/ 301!
+/friends/index.html /friends/ 301!
+/now/index.html /now/ 301!
+/services/index.html /services/ 301!
+/work/youtube-dtc/index.html /work/youtube-dtc/ 301!
