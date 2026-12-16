@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 830" width="1600" height="830" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>Before and after turning on Bypass Mode on the Starlink Mini</title>
+<defs>
+<marker id="aAcc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A5E28"/></marker>
+</defs>
+<rect width="1600" height="830" fill="#FAF8F3"/>
+<text x="800" y="72" text-anchor="middle" font-size="46" font-weight="700" fill="#1C1B18">What Bypass Mode changes</text>
+<rect x="40" y="110" width="750" height="680" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3"/>
+<text x="415" y="172" text-anchor="middle" font-size="40" font-weight="700" fill="#1C1B18">Before</text>
+<rect x="80" y="200" width="670" height="230" rx="20" fill="none" stroke="#5E5A52" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="104" y="242" font-size="28" font-weight="700" fill="#5E5A52">Network 1</text>
+<rect x="110" y="262" width="310" height="140" rx="18" fill="#FFFFFF" stroke="#3A3833" stroke-width="3"/>
+<text x="265.0" y="326.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Starlink Mini</text>
+<text x="265.0" y="368.0" text-anchor="middle" font-size="30" fill="#5E5A52">own router on</text>
+<circle cx="490" cy="360" r="7" fill="#5E5A52"/>
+<path d="M474.4,344.4 A22,22 0 0 1 505.6,344.4" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<path d="M461.7,331.7 A40,40 0 0 1 518.3,331.7" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<path d="M449.0,319.0 A58,58 0 0 1 531.0,319.0" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<text x="560" y="330" font-size="30" fill="#1C1B18">Starlink</text>
+<text x="560" y="368" font-size="30" fill="#1C1B18">Wi-Fi</text>
+<rect x="80" y="460" width="670" height="230" rx="20" fill="none" stroke="#5E5A52" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="104" y="502" font-size="28" font-weight="700" fill="#5E5A52">Network 2</text>
+<rect x="110" y="522" width="310" height="140" rx="18" fill="#FFFFFF" stroke="#3A3833" stroke-width="3"/>
+<text x="265.0" y="604.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Gateway</text>
+<circle cx="490" cy="620" r="7" fill="#5E5A52"/>
+<path d="M474.4,604.4 A22,22 0 0 1 505.6,604.4" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<path d="M461.7,591.7 A40,40 0 0 1 518.3,591.7" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<path d="M449.0,579.0 A58,58 0 0 1 531.0,579.0" fill="none" stroke="#5E5A52" stroke-width="7" stroke-linecap="round"/>
+<text x="560" y="590" font-size="30" fill="#1C1B18">Home</text>
+<text x="560" y="628" font-size="30" fill="#1C1B18">Wi-Fi</text>
+<text x="415" y="744" text-anchor="middle" font-size="32" font-weight="700" fill="#1C1B18">Two separate Wi-Fi networks</text>
+<rect x="810" y="110" width="750" height="680" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3"/>
+<text x="1185" y="172" text-anchor="middle" font-size="40" font-weight="700" fill="#1C1B18">After</text>
+<rect x="880" y="200" width="310" height="140" rx="18" fill="#FFFFFF" stroke="#7A5E28" stroke-width="5"/>
+<text x="1035.0" y="264.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Starlink Mini</text>
+<text x="1035.0" y="306.0" text-anchor="middle" font-size="30" fill="#7A5E28">Bypass Mode</text>
+<text x="1220" y="258" font-size="30" fill="#5E5A52">Router off,</text>
+<text x="1220" y="296" font-size="30" fill="#5E5A52">no Wi-Fi</text>
+<line x1="1035" y1="340" x2="1035" y2="514" stroke="#7A5E28" stroke-width="8" marker-end="url(#aAcc)"/>
+<text x="1065" y="402" font-size="30" fill="#1C1B18">Internet passes</text>
+<text x="1065" y="440" font-size="30" fill="#1C1B18">straight through</text>
+<rect x="850" y="460" width="670" height="230" rx="20" fill="none" stroke="#7A5E28" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="1496" y="502" text-anchor="end" font-size="28" font-weight="700" fill="#7A5E28">One home network</text>
+<rect x="880" y="522" width="310" height="140" rx="18" fill="#FFFFFF" stroke="#3A3833" stroke-width="3"/>
+<text x="1035.0" y="586.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Gateway</text>
+<text x="1035.0" y="628.0" text-anchor="middle" font-size="30" fill="#5E5A52">does the routing</text>
+<circle cx="1260" cy="620" r="7" fill="#7A5E28"/>
+<path d="M1244.4,604.4 A22,22 0 0 1 1275.6,604.4" fill="none" stroke="#7A5E28" stroke-width="7" stroke-linecap="round"/>
+<path d="M1231.7,591.7 A40,40 0 0 1 1288.3,591.7" fill="none" stroke="#7A5E28" stroke-width="7" stroke-linecap="round"/>
+<path d="M1219.0,579.0 A58,58 0 0 1 1301.0,579.0" fill="none" stroke="#7A5E28" stroke-width="7" stroke-linecap="round"/>
+<text x="1330" y="590" font-size="30" fill="#1C1B18">Home</text>
+<text x="1330" y="628" font-size="30" fill="#1C1B18">Wi-Fi</text>
+<text x="1185" y="744" text-anchor="middle" font-size="32" font-weight="700" fill="#1C1B18">One home network, no second Wi-Fi</text>
+</svg>

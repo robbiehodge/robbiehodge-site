@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 890" width="1600" height="890" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title>How failover between Spectrum and Starlink works</title>
+<defs>
+<marker id="aDark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3A3833"/></marker>
+<marker id="aAcc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A5E28"/></marker>
+</defs>
+<rect width="1600" height="890" fill="#FAF8F3"/>
+<text x="800" y="72" text-anchor="middle" font-size="46" font-weight="700" fill="#1C1B18">What happens when Spectrum drops</text>
+<rect x="40" y="110" width="750" height="650" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3"/>
+<text x="415" y="172" text-anchor="middle" font-size="40" font-weight="700" fill="#1C1B18">Normal day</text>
+<rect x="80" y="220" width="270" height="130" rx="18" fill="#FFFFFF" stroke="#3A3833" stroke-width="4"/>
+<text x="215.0" y="275.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Spectrum</text>
+<text x="215.0" y="319.0" text-anchor="middle" font-size="30" fill="#3A3833">in use</text>
+<rect x="80" y="400" width="270" height="130" rx="18" fill="#FFFFFF" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="215.0" y="455.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Starlink</text>
+<text x="215.0" y="499.0" text-anchor="middle" font-size="30" fill="#5E5A52">on standby</text>
+<rect x="510" y="220" width="240" height="310" rx="18" fill="#FFFFFF" stroke="#1C1B18" stroke-width="4"/>
+<text x="630.0" y="387.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Gateway</text>
+<line x1="350" y1="285" x2="502" y2="285" stroke="#3A3833" stroke-width="8" marker-end="url(#aDark)"/>
+<line x1="350" y1="465" x2="510" y2="465" stroke="#B9B2A3" stroke-width="5" stroke-dasharray="12 10"/>
+<line x1="630" y1="530" x2="630" y2="592" stroke="#3A3833" stroke-width="8" marker-end="url(#aDark)"/>
+<rect x="450" y="600" width="300" height="100" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+<text x="600.0" y="662.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Home network</text>
+<text x="80" y="628" font-size="30" fill="#1C1B18">All traffic goes</text>
+<text x="80" y="670" font-size="30" fill="#1C1B18">over Spectrum.</text>
+<text x="80" y="712" font-size="30" fill="#1C1B18">Starlink waits.</text>
+<rect x="810" y="110" width="750" height="650" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3"/>
+<text x="1185" y="172" text-anchor="middle" font-size="40" font-weight="700" fill="#1C1B18">Spectrum drops</text>
+<rect x="850" y="220" width="270" height="130" rx="18" fill="#FFFFFF" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="985.0" y="275.0" text-anchor="middle" font-size="34" font-weight="700" fill="#8C8577">Spectrum</text>
+<text x="985.0" y="319.0" text-anchor="middle" font-size="30" fill="#8C8577">down</text>
+<rect x="850" y="400" width="270" height="130" rx="18" fill="#FFFFFF" stroke="#7A5E28" stroke-width="5"/>
+<text x="985.0" y="455.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Starlink</text>
+<text x="985.0" y="499.0" text-anchor="middle" font-size="30" fill="#7A5E28">in use</text>
+<rect x="1280" y="220" width="240" height="310" rx="18" fill="#FFFFFF" stroke="#1C1B18" stroke-width="4"/>
+<text x="1400.0" y="387.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Gateway</text>
+<line x1="1120" y1="285" x2="1280" y2="285" stroke="#B9B2A3" stroke-width="5" stroke-dasharray="12 10"/>
+<path d="M1182.0,267 L1218.0,303 M1218.0,267 L1182.0,303" stroke="#3A3833" stroke-width="6" stroke-linecap="round"/>
+<line x1="1120" y1="465" x2="1272" y2="465" stroke="#7A5E28" stroke-width="8" marker-end="url(#aAcc)"/>
+<line x1="1400" y1="530" x2="1400" y2="592" stroke="#7A5E28" stroke-width="8" marker-end="url(#aAcc)"/>
+<rect x="1220" y="600" width="300" height="100" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+<text x="1370.0" y="662.0" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Home network</text>
+<text x="850" y="628" font-size="30" fill="#1C1B18">Gateway moves traffic</text>
+<text x="850" y="670" font-size="30" fill="#1C1B18">to Starlink, and back</text>
+<text x="850" y="712" font-size="30" fill="#1C1B18">when Spectrum returns.</text>
+
+<rect x="440" y="786" width="720" height="76" rx="38" fill="#FFFFFF" stroke="#7A5E28" stroke-width="3"/>
+<text x="800" y="835" text-anchor="middle" font-size="30" font-weight="700" fill="#7A5E28">Set up, not yet pull-the-plug tested</text>
+</svg>
