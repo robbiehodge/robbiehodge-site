@@ -1,0 +1,218 @@
+.lead-switchboard {
+  --signal: #ffa78f;
+  background: #0c100d;
+  padding: clamp(3rem, 7vw, 7rem) 0 0;
+  scroll-margin-top: 5rem;
+}
+
+.lead-switchboard[data-route="patched"] {
+  --signal: #a9ffc4;
+}
+
+.lead-switchboard-intro {
+  padding-bottom: clamp(1.5rem, 4vw, 3rem);
+}
+
+.lead-switchboard-intro p {
+  max-width: 42rem;
+}
+
+.lead-switchboard-console {
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-height: clamp(27rem, 56vw, 62rem);
+  isolation: isolate;
+  background: #151c16;
+}
+
+.lead-switchboard-art,
+.lead-switchboard-console::before {
+  position: absolute;
+  inset: 0;
+}
+
+.lead-switchboard-art {
+  z-index: -2;
+}
+
+.lead-switchboard-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.lead-switchboard-console::before {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(0deg, #050805, #050805bd 24%, transparent 65%);
+}
+
+.lead-switchboard-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: radial-gradient(ellipse at 88% 53%, #76ff9e9c, transparent 30%);
+  mix-blend-mode: screen;
+  transition: opacity 400ms ease 600ms;
+}
+
+.lead-switchboard[data-route="patched"] .lead-switchboard-art::after {
+  opacity: 1;
+}
+
+.lead-switchboard-panel {
+  width: min(68rem, calc(100% - 4rem));
+  margin: 0 auto clamp(1.5rem, 5vw, 3rem);
+  color: #ece8df;
+}
+
+.lead-switchboard-route {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #5e624f;
+  background: #101610f5;
+}
+
+.lead-switchboard-route li {
+  position: relative;
+  display: grid;
+  gap: .35rem;
+  padding: 1rem 1.25rem;
+  border-inline-start: 1px solid #5e624f;
+}
+
+.lead-switchboard-route li:first-child {
+  border-inline-start: 0;
+}
+
+.lead-switchboard-route li:last-child {
+  color: var(--signal);
+}
+
+.lead-switchboard-route li::before {
+  content: "";
+  position: absolute;
+  inset: -3px 0 auto;
+  height: 3px;
+  background: var(--signal);
+  box-shadow: 0 0 15px var(--signal);
+  transform-origin: left;
+}
+
+.lead-switchboard[data-route="patched"] li::before {
+  animation: lead-switchboard-signal 350ms ease-out both;
+}
+
+.lead-switchboard[data-route="patched"] li:nth-child(2)::before {
+  animation-delay: 300ms;
+}
+
+.lead-switchboard[data-route="patched"] li:nth-child(3)::before {
+  animation-delay: 600ms;
+}
+
+@keyframes lead-switchboard-signal {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.lead-switchboard-route span,
+.lead-switchboard-controls button {
+  font-family: ui-monospace, monospace;
+  font-size: .875rem;
+}
+
+.lead-switchboard-route strong {
+  font-size: clamp(1.1rem, 2.4vw, 1.75rem);
+}
+
+.lead-switchboard-controls {
+  display: flex;
+  align-items: center;
+  gap: .75rem 1.25rem;
+  flex-wrap: wrap;
+  margin-top: .875rem;
+}
+
+.lead-switchboard-controls button {
+  color: #111610;
+  background: #e8d6ae;
+  border: 2px solid transparent;
+  border-radius: .25rem;
+  padding: .75rem 1rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.lead-switchboard-controls button[aria-pressed="true"] {
+  background: #14291c;
+  color: #d3ffdf;
+  border-color: #91d6a6;
+}
+
+.lead-switchboard-controls p {
+  margin: 0;
+  color: #ece8df;
+}
+
+@media (max-width: 600px) {
+  .lead-switchboard-console {
+    min-height: 0;
+    padding-top: 53vw;
+  }
+
+  .lead-switchboard-art {
+    bottom: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .lead-switchboard-art img {
+    object-fit: contain;
+    object-position: top center;
+  }
+
+  .lead-switchboard-panel {
+    width: calc(100% - 2rem);
+  }
+
+  .lead-switchboard-route {
+    grid-template-columns: 1fr;
+  }
+
+  .lead-switchboard-route li {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .5rem;
+    padding: .75rem 1rem;
+    border-inline-start: 0;
+    border-block-start: 1px solid #5e624f;
+  }
+
+  .lead-switchboard-route li::before {
+    inset: 0 auto 0 0;
+    width: 3px;
+    height: auto;
+    transform-origin: top;
+  }
+
+  @keyframes lead-switchboard-signal {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lead-switchboard-art::after {
+    transition: none;
+  }
+
+  .lead-switchboard[data-route="patched"] li::before {
+    animation: none;
+  }
+}
