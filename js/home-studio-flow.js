@@ -9,7 +9,7 @@
   function syncStage() {
     if (!flow.hasAttribute('data-film-ready')) return;
     const time = film.currentTime;
-    const stage = time < 2.17 || time >= 9.1 ? 'click' : time < 5.3 ? 'connect' : 'sale';
+    const stage = time < 1.08 || time >= 7.85 ? 'click' : time < 5.63 ? 'connect' : 'sale';
     if (flow.dataset.stage !== stage) flow.dataset.stage = stage;
   }
 
