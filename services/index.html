@@ -79,6 +79,9 @@ h3{font-family:"Cormorant Garamond",serif;font-size:clamp(22px,2.2vw,32px);font-
 p{font-size:15px;line-height:1.9;color:var(--text-muted);margin-bottom:20px;}
 p:last-child{margin-bottom:0;}
 p strong{color:var(--text-mid);font-weight:400;}
+.service-pages{margin:24px 0;padding-left:22px;color:var(--text-muted);}
+.service-pages li{margin-bottom:12px;line-height:1.7;}
+.service-pages a,.service-faq a{color:var(--gold);}
 .service-hero{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;margin-top:48px;}
 .service-detail{border-left:2px solid var(--border);padding-left:40px;}
 .service-detail-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-dim);margin-bottom:8px;}
@@ -147,7 +150,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
   <ul class="nav-links">
-    <li><a href="/#services" class="active">Services</a></li>
+    <li><a href="/services/" class="active" aria-current="page">Services</a></li>
     <li><a href="/#results">Results</a></li>
     <li><a href="/#about">About</a></li>
     <li><a href="/#how">How I Work</a></li>
@@ -159,7 +162,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   </div>
 </nav>
 <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
-  <a href="/#services">Services</a>
+  <a href="/services/">Services</a>
   <a href="/#results">Results</a>
   <a href="/#about">About</a>
   <a href="/#how">How I Work</a>
@@ -184,6 +187,19 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
     <div class="hero-tag">Services</div>
     <h1>Senior marketing leadership.<br><em>Three ways to engage.</em></h1>
     <p class="hero-sub">Every engagement is different. Some businesses need a fractional CMO embedded in the team. Others need a strategic advisor on retainer. Some have a specific challenge that needs senior attention and a defined deliverable. <strong>All three paths lead to the same place: better marketing, faster growth, and revenue that is actually attributable.</strong></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <h2>How I help Charlotte businesses</h2>
+    <ul class="service-pages">
+      <li><a href="/fractional-cmo-charlotte/">Fractional CMO</a>. I lead your marketing team and manage budgets and agency work part-time.</li>
+      <li><a href="/digital-marketing-consultant-charlotte/">Digital marketing consulting</a>. I help you work out which channels to focus on and where to spend your budget.</li>
+      <li><a href="/ecommerce-marketing-charlotte/">eCommerce marketing</a>. I help online retailers bring in customers, improve conversion, and earn repeat sales.</li>
+      <li><a href="/b2b-marketing-consultant-charlotte/">B2B marketing consulting</a>. I help sales and marketing teams generate qualified leads and follow up on them.</li>
+    </ul>
+    <p class="service-faq">I answer common questions about pricing, timelines, and working together in my <a href="/faq/">marketing services FAQ</a>.</p>
   </div>
 </section>
 
@@ -424,7 +440,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <div class="footer-logo">Robbie Hodge</div>
   <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
   <ul class="footer-links">
-    <li><a href="/#services">Services</a></li>
+    <li><a href="/services/">Services</a></li>
     <li><a href="/#results">Results</a></li>
     <li><a href="/#about">About</a></li>
     <li><a href="/#how">How I Work</a></li>
