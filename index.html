@@ -1040,6 +1040,7 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
         value: 1,
         currency: 'USD'
       });
+      gtag('event', 'generate_lead', { form_name: 'contact' });
     }
   });
 })();
