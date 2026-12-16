@@ -332,6 +332,7 @@
   <link rel="stylesheet" href="/css/home-showcase.css">
   <link rel="stylesheet" href="/css/home-studio.css">
   <script src="/js/home-showcase.js" defer></script>
+  <script src="/js/home-studio-flow.js" defer></script>
 </head>
 <body class="home-page">
 
@@ -367,23 +368,26 @@
       <a href="#services" class="studio-services-link">Explore services <span aria-hidden="true">↓</span></a>
     </div>
   </div>
-  <ol class="studio-story" aria-label="From click to sale">
-    <li>
-      <img src="/images/studio-click-800.webp" srcset="/images/studio-click-480.webp 480w, /images/studio-click-800.webp 800w"
-           sizes="(max-width: 800px) 100vw, 47vw" alt="" fetchpriority="high">
-      <span>A customer clicks.</span>
-    </li>
-    <li>
-      <img src="/images/studio-connect-800.webp" srcset="/images/studio-connect-480.webp 480w, /images/studio-connect-800.webp 800w"
-           sizes="(max-width: 800px) 100vw, 47vw" alt="" decoding="async">
-      <span>I connect the lead to follow-up.</span>
-    </li>
-    <li>
-      <img src="/images/studio-sale-800.webp" srcset="/images/studio-sale-480.webp 480w, /images/studio-sale-800.webp 800w"
-           sizes="(max-width: 800px) 100vw, 47vw" alt="" decoding="async">
-      <span>The sale goes through.</span>
-    </li>
-  </ol>
+  <div class="studio-flow">
+    <div class="studio-flow-visual" id="studio-flow-visual">
+      <div class="studio-flow-rail" aria-hidden="true"><span class="studio-flow-signal"></span></div>
+      <ol class="studio-flow-stages" aria-label="From click to sale">
+        <li>
+          <span class="studio-flow-icon studio-flow-click" aria-hidden="true"><i></i></span>
+          <span>A customer clicks</span>
+        </li>
+        <li>
+          <span class="studio-flow-icon studio-flow-connect" aria-hidden="true"><i></i></span>
+          <span>I connect the lead</span>
+        </li>
+        <li>
+          <span class="studio-flow-icon studio-flow-sale" aria-hidden="true"><i></i></span>
+          <span>The sale completes</span>
+        </li>
+      </ol>
+    </div>
+    <button class="studio-flow-replay" type="button" aria-controls="studio-flow-visual" hidden>Replay <span aria-hidden="true">↻</span></button>
+  </div>
 </section>
 
 <a class="studio-proof" href="/work/youtube-dtc/">
