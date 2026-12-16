@@ -1,8 +1,9 @@
 .home-page {
-  --studio-paper: #f6f3e9;
-  --studio-ink: #181a1a;
-  --studio-blue: #202dbf;
-  --studio-lime: #e1ff58;
+  --studio-paper: #f4f1e8;
+  --studio-ink: #1a1a1a;
+  --studio-night: #101413;
+  --studio-accent: #c5e82e;
+  --studio-green: #344123;
   --studio-display: "Bricolage Grotesque", "Arial Black", sans-serif;
 }
 
@@ -10,8 +11,8 @@
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   margin-top: var(--nav-height, 76px);
-  background: var(--studio-paper);
-  color: var(--studio-ink);
+  background: var(--studio-night);
+  color: var(--studio-paper);
 }
 
 .studio-hero-copy {
@@ -20,6 +21,7 @@
 }
 
 .studio-role {
+  color: #dfe6d8;
   font-size: .875rem;
   font-weight: 600;
   letter-spacing: .07em;
@@ -35,12 +37,13 @@
 .studio-hero h1 span { display: block; }
 
 .studio-hero h1 em {
-  color: var(--studio-blue);
+  color: var(--studio-accent);
   font-style: normal;
 }
 
 .studio-summary {
   max-width: 40ch;
+  color: #c6cec6;
   font-size: clamp(16px, 1.4vw, 22px);
   line-height: 1.5;
   font-weight: 400;
@@ -65,18 +68,18 @@
 .studio-contact {
   min-height: 48px;
   padding: 10px 18px;
-  background: var(--studio-blue);
-  color: white;
+  background: var(--studio-accent);
+  color: var(--studio-night);
   text-decoration: none;
 }
 
 .studio-contact:hover {
-  background: var(--studio-ink);
+  background: #d6f755;
 }
 
 .studio-services-link {
   min-height: 44px;
-  color: var(--studio-ink);
+  color: var(--studio-paper);
   text-decoration: underline;
   text-underline-offset: .25em;
 }
@@ -84,7 +87,7 @@
 .studio-picture {
   position: relative;
   min-height: 100%;
-  background: var(--studio-blue);
+  background: var(--studio-night);
   isolation: isolate;
 }
 
@@ -104,7 +107,8 @@
   gap: 8px clamp(16px, 3.4vw, 54px);
   min-height: 110px;
   padding: 16px clamp(24px, 5.2vw, 96px);
-  background: var(--studio-lime);
+  background: var(--studio-paper);
+  border-bottom: 1px solid #d5d6ca;
   color: var(--studio-ink);
   text-decoration: none;
 }
@@ -126,7 +130,8 @@
 }
 
 .studio-proof:hover .studio-proof-link { text-decoration-thickness: 2px; }
-.studio-hero a:focus-visible, .studio-proof:focus-visible, .services a:focus-visible { outline-color: var(--studio-ink) !important; }
+.studio-hero a:focus-visible { outline-color: var(--studio-accent) !important; }
+.studio-proof:focus-visible, .services a:focus-visible { outline-color: var(--studio-ink) !important; }
 .studio-proof:focus-visible { outline-offset: -4px; }
 
 .home-page section.services {
@@ -151,27 +156,27 @@
 }
 
 .services :is(.services-desc, .section-label) { color: var(--studio-ink); }
-.services .section-label::before { background: var(--studio-blue); }
-.services .service-link { color: var(--studio-blue); }
+.services .section-label::before { background: var(--studio-green); }
+.services .service-link { color: var(--studio-green); }
 .services .service-link:hover,
 .services .service-card:hover .service-link { color: var(--studio-ink); }
 .services .services-grid { border-color: #bebdb2; background: #bebdb2; }
 .services .service-card { color: var(--studio-ink); }
 .services .service-card :is(h3, p, .svc-list li, .svc-fit, .svc-fit b) { color: var(--studio-ink); }
 .services .service-card :is(.service-icon, .svc-tag),
-.services .svc-list li::before { color: var(--studio-blue); }
+.services .svc-list li::before { color: var(--studio-green); }
 .services .service-card h3 { font-family: var(--studio-display); font-weight: 700; letter-spacing: -.035em; }
 .services .svc-fit { background: var(--studio-paper); border-color: #dedccd; }
 
 .services .ai-service {
   margin: clamp(24px, 5vw, 68px) 0 0;
-  background: var(--studio-blue);
-  border-color: var(--studio-blue);
+  background: var(--studio-green);
+  border-color: var(--studio-green);
 }
 
 .services .ai-service :is(h2, p, a) { color: white; }
-.services .ai-service a:hover { color: var(--studio-lime); }
-.services .ai-service a:focus-visible { outline-color: var(--studio-lime) !important; }
+.services .ai-service a:hover { color: var(--studio-accent); }
+.services .ai-service a:focus-visible { outline-color: var(--studio-accent) !important; }
 
 @media (max-width: 800px) {
   .studio-hero { grid-template-columns: minmax(0, 1fr); }
