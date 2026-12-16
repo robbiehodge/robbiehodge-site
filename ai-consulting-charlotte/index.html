@@ -101,6 +101,15 @@
     @media (max-width: 760px) {
       .ai-hero .ai-wrap, .ai-contact .ai-wrap, .ai-steps, .ai-audiences { grid-template-columns: minmax(0, 1fr); }
     }
+    @media (max-width: 380px) and (max-height: 680px) {
+      .ai-hero { padding-block-start: calc(var(--nav-height) + 1.25rem); }
+      .ai-hero h1 { font-size: 2.375rem; }
+      .ai-hero .ai-wrap { gap: 1rem; }
+      .ai-intro { padding-left: 0.75rem; }
+      .ai-intro p, .ai-intro p:first-child { font-size: 1rem; line-height: 1.5; }
+      .ai-intro p + p { margin-top: 0.625rem; }
+      .ai-hero .ai-button { margin-top: 1rem; }
+    }
   </style>
 </head>
 <body>
