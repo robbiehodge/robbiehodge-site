@@ -72,26 +72,19 @@
 
     <section class="lead-switchboard" id="switchboard" aria-labelledby="switchboard-title" data-route="unassigned">
       <div class="project-wrap lead-switchboard-intro">
-        <h2 id="switchboard-title">The call that almost got away.</h2>
-        <p>Try routing a sample call after hours. It lands in a shared inbox with nobody assigned to call back.</p>
+        <h2 id="switchboard-title">Who calls back?</h2>
+        <p>A customer calls after hours and leaves a voicemail.</p>
       </div>
       <div class="lead-switchboard-console">
+        <div class="project-wrap lead-switchboard-panel">
+          <p role="status">Nobody is assigned to call back.</p>
+          <button type="button" hidden>Assign someone to call back</button>
+          <noscript><p>A teammate can be assigned to return the missed call.</p></noscript>
+        </div>
         <picture class="lead-switchboard-art" aria-hidden="true">
           <source media="(max-width: 600px)" srcset="/images/services/lead-switchboard-720.webp">
           <img src="/images/services/lead-switchboard-1440.webp" alt="" loading="lazy" decoding="async">
         </picture>
-        <div class="lead-switchboard-panel">
-          <ol class="lead-switchboard-route" aria-label="Sample call route">
-            <li><span>Incoming call</span><strong>After hours</strong></li>
-            <li><span>Voicemail</span><strong data-switchboard-handoff>Shared inbox</strong></li>
-            <li><span data-switchboard-destination>No callback owner</span><strong data-switchboard-result>Waiting</strong></li>
-          </ol>
-          <div class="lead-switchboard-controls">
-            <button type="button" hidden aria-pressed="false">Assign a backup</button>
-            <p role="status">The voicemail was saved. Nobody has a callback task.</p>
-          </div>
-          <noscript><p>Assigning a backup creates a callback task with a named owner.</p></noscript>
-        </div>
       </div>
     </section>
 
