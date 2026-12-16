@@ -255,10 +255,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 .reveal-delay-2{transition-delay:.2s;}
 .reveal-delay-3{transition-delay:.3s;}
 
-/* STATUS BAR */
-#statusBar{position:fixed!important;z-index:99999!important;bottom:24px!important;top:auto!important;right:16px!important;}
-@media(max-width:768px){#statusBar .hide-mobile{display:none;}}
-
 /* MOBILE */
 @media(max-width:900px){
   nav{padding:18px 24px;}
@@ -306,17 +302,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/blog/">Blog</a>
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
-<a href="/#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
-  <div id="statusBar">
-    <span class="status-dot"></span>
-    <span class="status-avail">Available</span>
-    <span class="status-sep hide-mobile">&middot;</span>
-    <span class="hide-mobile">Charlotte, NC</span>
-    <span class="status-sep">&middot;</span>
-    <span id="cltClock"></span>
-  </div>
-</a>
-
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg"></div>
@@ -508,12 +493,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/#contact" class="btn-primary">Start the Conversation</a>
 </section>
 
-<!-- STATUS BAR -->
-<style>
-#statusBar{position:fixed!important;z-index:99999!important;bottom:24px!important;top:auto!important;right:16px!important;}
-@media(max-width:768px){#statusBar .hide-mobile{display:none;}}
-</style>
-
 
 <footer class="site-footer">
   <div class="footer-logo">Robbie Hodge</div>
@@ -552,16 +531,6 @@ const obs = new IntersectionObserver(entries => {
   entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
 }, { threshold: 0.07 });
 document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-
-// Clock
-(function() {
-  function updateClock() {
-    const clt = new Date().toLocaleTimeString('en-US', { timeZone:'America/New_York', hour:'numeric', minute:'2-digit', hour12:true });
-    document.getElementById('cltClock').textContent = clt;
-  }
-  updateClock();
-  setInterval(updateClock, 1000);
-})();
 </script>
 
 <!-- Google Analytics -->

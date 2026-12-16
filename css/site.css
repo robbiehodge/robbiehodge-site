@@ -254,53 +254,6 @@ nav.site-nav.scrolled {
   .nav-toggle { display: inline-flex; }
 }
 
-/* Floating Status Bar (Charlotte Live Clock) */
-#statusBarWrap {
-  position: fixed;
-  z-index: 950;
-  bottom: 22px;
-  right: 20px;
-  text-decoration: none;
-}
-
-#statusBar {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  background: rgba(12, 21, 17, 0.88) !important;
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid var(--border-bright) !important;
-  padding: 9px 16px;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--text-muted) !important;
-  transition: border-color 0.25s ease, transform 0.25s ease;
-}
-#statusBar:hover {
-  border-color: var(--gold) !important;
-  transform: translateY(-2px);
-}
-#statusBar .status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--pine-accent);
-  box-shadow: 0 0 0 0 rgba(107, 203, 119, 0.5);
-  animation: pulse-g 2.5s ease-in-out infinite;
-  flex-shrink: 0;
-}
-#statusBar .status-avail { color: var(--pine-accent); }
-#statusBar .status-sep { color: var(--border-bright); }
-#statusBar #cltClock { color: var(--gold-light) !important; font-variant-numeric: tabular-nums; }
-
-@media (max-width: 768px) {
-  #statusBarWrap { bottom: 14px; right: 14px; }
-  #statusBar .hide-mobile { display: none; }
-}
-
 /* Homepage hero and portrait */
 section.hero {
   padding-top: calc(var(--nav-height) + clamp(24px, 4.5vw, 64px));

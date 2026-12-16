@@ -22,12 +22,8 @@
 :root{--gold:#C9A84C;--gold-light:#E8C97A;--gold-dim:#7A5E28;--gold-glow:rgba(201,168,76,0.12);--black:#060606;--dark:#0A0A08;--surface:#121210;--surface2:#181816;--border:rgba(201,168,76,0.1);--border-bright:rgba(201,168,76,0.28);--text:#F0EDE6;--text-muted:#B8B0A0;--text-mid:#D0C8B8;}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
 body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
-#cursor{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;transform:translate(-50%,-50%);transition:width .3s,height .3s;}
-#cursorRing{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .4s cubic-bezier(.23,1,.32,1),height .4s cubic-bezier(.23,1,.32,1),border-color .3s;}
-body:has(a:hover) #cursor,body:has(button:hover) #cursor{width:16px;height:16px;}
-body:has(a:hover) #cursorRing,body:has(button:hover) #cursorRing{width:64px;height:64px;border-color:rgba(201,168,76,.7);}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
@@ -168,8 +164,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </head>
 <body>
 <div id="progressBar"></div>
-<div id="cursor"></div>
-<div id="cursorRing"></div>
 
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
@@ -193,17 +187,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/blog/">Blog</a>
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
-<a href="/#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
-  <div id="statusBar">
-    <span class="status-dot"></span>
-    <span class="status-avail">Available</span>
-    <span class="status-sep hide-mobile">&middot;</span>
-    <span class="hide-mobile">Charlotte, NC</span>
-    <span class="status-sep">&middot;</span>
-    <span id="cltClock"></span>
-  </div>
-</a>
-
 <section class="post-hero">
   <div class="post-hero-bg"></div>
   <div class="post-hero-grid"></div>
@@ -430,10 +413,6 @@ class FlashCounter:
 </footer>
 
 <script>
-const cursor=document.getElementById('cursor'),ring=document.getElementById('cursorRing');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
-(function ar(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(ar);})();
 window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(s/h*100)+'%';});
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));

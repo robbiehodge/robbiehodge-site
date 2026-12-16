@@ -27,11 +27,7 @@
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
-
-/* CURSOR */
-#cur{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;left:0;top:0;will-change:transform;}
-#cur-ring{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;left:0;top:0;will-change:transform;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
@@ -120,9 +116,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </head>
 <body>
 
-<div id="cur"></div>
-<div id="cur-ring"></div>
-
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
   <ul class="nav-links">
@@ -145,17 +138,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/blog/">Blog</a>
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
-<a href="/#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
-  <div id="statusBar">
-    <span class="status-dot"></span>
-    <span class="status-avail">Available</span>
-    <span class="status-sep hide-mobile">&middot;</span>
-    <span class="hide-mobile">Charlotte, NC</span>
-    <span class="status-sep">&middot;</span>
-    <span id="cltClock"></span>
-  </div>
-</a>
-
 <section class="blog-hero">
   <div class="hero-bg"></div>
   <div class="hero-grid"></div>
@@ -338,24 +320,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </footer>
 
 <script>
-// CURSOR - clean implementation
-var cur = document.getElementById('cur');
-var ring = document.getElementById('cur-ring');
-var mx = 0, my = 0, rx = 0, ry = 0;
-
-document.addEventListener('mousemove', function(e) {
-  mx = e.clientX;
-  my = e.clientY;
-  cur.style.transform = 'translate(' + (mx - 4) + 'px,' + (my - 4) + 'px)';
-});
-
-(function animRing() {
-  rx += (mx - rx) * 0.1;
-  ry += (my - ry) * 0.1;
-  ring.style.transform = 'translate(' + (rx - 20) + 'px,' + (ry - 20) + 'px)';
-  requestAnimationFrame(animRing);
-})();
-
 // REVEAL
 var obs = new IntersectionObserver(function(entries) {
   entries.forEach(function(e) { if(e.isIntersecting) e.target.classList.add('visible'); });

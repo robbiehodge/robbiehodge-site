@@ -41,8 +41,6 @@
   html { scroll-behavior: smooth; }
   body { background: var(--black); color: var(--text); font-family: "DM Sans", sans-serif; font-weight: 300; overflow-x: hidden; }
 
-  .home-page #statusBarWrap { left: 20px; right: auto; }
-
   /* NAV */
   nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 28px 60px; border-bottom: 1px solid transparent; transition: all 0.4s ease; }
   nav.scrolled { background: rgba(8,8,8,0.94); backdrop-filter: blur(20px); border-bottom-color: var(--border); padding: 20px 60px; }
@@ -340,7 +338,6 @@
 }
 
 @media (max-width: 680px) {
-  .home-page #statusBarWrap { display: none; }
   #networkCanvas { filter: opacity(0.35); }
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .hero-name { font-size: clamp(50px, 14.4vw, 80px); }
@@ -525,17 +522,6 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
   <a href="/blog/">Blog</a>
   <a href="#contact" class="drawer-cta">Work Together</a>
 </div>
-<a href="#contact" id="statusBarWrap" aria-label="Available in Charlotte, NC">
-  <div id="statusBar">
-    <span class="status-dot"></span>
-    <span class="status-avail">Available</span>
-    <span class="status-sep hide-mobile">&middot;</span>
-    <span class="hide-mobile">Charlotte, NC</span>
-    <span class="status-sep">&middot;</span>
-    <span id="cltClock"></span>
-  </div>
-</a>
-
 <section class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-copy">
