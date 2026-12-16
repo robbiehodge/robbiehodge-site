@@ -1,27 +1,12 @@
 /* ==========================================================================
    robbiehodge.com v2.0 - Shared Interactive Layer
-   Handles nav scroll state, mobile drawer, live Charlotte clock, scroll reveals,
+   Handles nav scroll state, mobile drawer, scroll reveals,
    accessible reduced-motion guards, and an inner-page particle background.
    ========================================================================== */
 (function () {
   var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Live Charlotte, NC clock
-  function updateClock() {
-    var el = document.getElementById('cltClock');
-    if (!el) return;
-    var now = new Date();
-    el.textContent = now.toLocaleTimeString('en-US', {
-      timeZone: 'America/New_York',
-      hour: 'numeric',
-      minute: '2-digit',
-      hour12: true
-    });
-  }
-  updateClock();
-  setInterval(updateClock, 1000);
-
-  // 2. Nav scroll state
+  // Nav scroll state
   var nav = document.getElementById('nav');
   if (nav) {
     var onScroll = function () {
@@ -31,7 +16,7 @@
     onScroll();
   }
 
-  // 3. Mobile navigation drawer
+  // Mobile navigation drawer
   var toggle = document.getElementById('navToggle');
   var drawer = document.getElementById('mobileDrawer');
   if (toggle && drawer) {
@@ -49,7 +34,7 @@
     });
   }
 
-  // 4. Scroll reveal observer
+  // Scroll reveal observer
   var reveals = document.querySelectorAll('.reveal');
   if (reveals.length) {
     if (prefersReduced || !('IntersectionObserver' in window)) {
