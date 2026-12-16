@@ -69,6 +69,13 @@
   outline-color: var(--dark) !important;
 }
 
+@media (min-width: 861px) {
+  .service-editorial-intro .service-editorial-email-title {
+    font-size: clamp(38px, 5.2vw, 64px);
+    font-size-adjust: 0.39;
+  }
+}
+
 @media (max-width: 860px) {
   .service-editorial-layout {
     grid-template-columns: minmax(0, 1fr);
