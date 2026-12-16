@@ -78,8 +78,6 @@
   color: var(--flow-mint);
 }
 
-.showcase-intro .showcase-kicker { padding-right: 90px; }
-
 .showcase-intro h2 {
   margin-top: 6px;
   font: 400 clamp(34px, 6.35vw, 110px) / 0.97 "Cormorant Garamond", Georgia, serif;
@@ -89,25 +87,6 @@
 
 .showcase-intro em { color: #dbe7c3; }
 
-.showcase-toggle {
-  position: absolute;
-  top: 0;
-  right: 0;
-  min-height: 44px;
-  min-width: 70px;
-  padding: 4px 10px;
-  border: 1px solid #91ad98;
-  border-radius: 4px;
-  color: #f4eedf;
-  background: #101d17;
-  cursor: pointer;
-  font: 600 12px / 1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
-}
-
-.showcase-toggle[hidden] { display: none; }
-.showcase-toggle:hover { background: #284736; }
-
-.showcase-toggle:focus-visible,
 .showcase-proof:focus-visible {
   outline: 2px solid var(--flow-amber);
   outline-offset: 4px;
