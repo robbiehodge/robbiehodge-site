@@ -347,6 +347,29 @@
   .hero-proof { margin-top: 14px; padding-top: 6px; }
   .hero-inner .hero-photo-wrap { margin-inline: 0; aspect-ratio: 5 / 4; }
 }
+
+@media (max-width: 600px) {
+  #contact {
+    padding-top: 24px !important;
+    padding-inline: 20px;
+    gap: 16px;
+    /* Keep the hash target in place during the contact reveal. */
+    transform: none;
+  }
+  #contact .section-label { margin-bottom: 8px; }
+  #contact .section-heading { font-size: 34px; }
+  #contact .contact-tagline { margin: 10px 0 12px; font-size: 21px; line-height: 1.25; }
+  #contact .contact-detail { gap: 10px; padding-block: 5px; }
+  #contact .contact-detail-label { min-width: 68px; }
+}
+
+@media (max-width: 340px) {
+  #contact { padding-top: 12px !important; padding-inline: 16px; gap: 10px; }
+  #contact .section-heading { font-size: 32px; }
+  #contact .contact-tagline { margin-block: 8px 10px; font-size: 19px; line-height: 1.2; }
+  #contact .contact-detail { gap: 8px; padding-block: 4px; }
+  #contact .contact-detail-label { min-width: 62px; }
+}
 </style>
 
   <link rel="stylesheet" href="/css/site.css">
@@ -547,14 +570,30 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
 <section class="home-showcase" aria-labelledby="showcase-title">
   <div class="showcase-inner">
     <header class="showcase-intro">
-      <h2 id="showcase-title">How I <em>do the work.</em></h2>
-      <p>I connect ad clicks to sales, get leads to the right person, and build AI workflows with a review step.</p>
+      <h2 id="showcase-title">How I build <em>with AI.</em></h2>
+      <p>I use AI to draft changes to the systems behind ads and leads. I write the rules, test the edge cases, and decide what ships.</p>
     </header>
     <div class="showcase-board">
       <div class="showcase-tabs" role="tablist" aria-label="Workflow examples" hidden>
-        <button type="button" role="tab" id="showcase-tab-search" aria-controls="showcase-search" aria-selected="true">Paid search</button>
+        <button type="button" role="tab" id="showcase-tab-ai" aria-controls="showcase-ai" aria-selected="true">AI &amp; code</button>
+        <button type="button" role="tab" id="showcase-tab-search" aria-controls="showcase-search" aria-selected="false" tabindex="-1">Paid search</button>
         <button type="button" role="tab" id="showcase-tab-leads" aria-controls="showcase-leads" aria-selected="false" tabindex="-1">Lead handoff</button>
-        <button type="button" role="tab" id="showcase-tab-ai" aria-controls="showcase-ai" aria-selected="false" tabindex="-1">AI workflow</button>
+      </div>
+      <div class="showcase-example" id="showcase-ai">
+        <div class="showcase-terminal">
+          <div class="terminal-bar">
+            <p class="showcase-label"><span aria-hidden="true">&gt;_</span> Terminal demo</p>
+            <button type="button" class="terminal-play" aria-controls="showcase-log" hidden><span aria-hidden="true">▶</span> <span class="terminal-play-label">Play demo</span></button>
+          </div>
+          <h3>Review an Apollo → HubSpot change</h3>
+          <ol class="terminal-log" id="showcase-log" role="list">
+            <li><strong>Inspect</strong><span>Check what happens when a contact comes through again.</span></li>
+            <li><strong>Draft</strong><span>Give AI two written rules for the draft. Keep the assigned owner and block repeat enrollment.</span></li>
+            <li><strong>Test</strong><span>In preview, try a new contact, a returning contact, and one with an assigned owner.</span></li>
+            <li><strong>Review</strong><span>I check the output and decide whether to approve the change.</span></li>
+          </ol>
+        </div>
+        <a class="showcase-proof" href="/blog/marketing-just-became-an-engineering-function/">Read how I built the Apollo and HubSpot workflow <span aria-hidden="true">↗</span></a>
       </div>
       <div class="showcase-example" id="showcase-search">
         <p class="showcase-label">Illustrative workflow</p>
@@ -577,17 +616,6 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
           <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Follow up</strong><span>Record the first reply</span></div></li>
         </ol>
         <p class="showcase-note">I set up a reminder for the assigned person if the lead is still waiting on a reply.</p>
-      </div>
-      <div class="showcase-example" id="showcase-ai">
-        <p class="showcase-label">Illustrative workflow</p>
-        <h3>Draft a weekly report with AI</h3>
-        <ol class="showcase-chart" role="list">
-          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Gather inputs</strong><span>Use approved data</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Draft with AI</strong><span>Summarize changes</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Review the draft</strong><span>Check against data</span></div></li>
-          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Share the report</strong><span>Send after approval</span></div></li>
-        </ol>
-        <p class="showcase-note">I set up the draft and the review step so the team can verify the details before sending.</p>
       </div>
     </div>
   </div>

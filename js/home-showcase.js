@@ -2,6 +2,9 @@
   const tablist = document.querySelector('.showcase-tabs');
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
   const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const terminal = document.querySelector('.showcase-terminal');
+  const play = terminal.querySelector('.terminal-play');
+  const playLabel = play.querySelector('.terminal-play-label');
   let activeIndex = 0;
 
   panels.forEach((panel, index) => {
@@ -11,6 +14,15 @@
     panel.hidden = index !== activeIndex;
   });
   tablist.hidden = false;
+  play.hidden = false;
+
+  play.addEventListener('click', () => {
+    terminal.classList.remove('terminal-playing');
+    // Remove any in-progress highlight before starting a new pass.
+    void terminal.offsetWidth;
+    terminal.classList.add('terminal-playing');
+    playLabel.textContent = 'Replay demo';
+  });
 
   function select(index) {
     if (index === activeIndex) return;
