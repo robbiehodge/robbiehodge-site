@@ -350,6 +350,8 @@
 </style>
 
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/home-showcase.css">
+  <script src="/js/home-showcase.js" defer></script>
 <style>
 /* Homepage: the hero already says "Robbie Hodge." so the nav logo waits until the hero name scrolls under the nav */
 body.home-page .nav-logo{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .5s ease,visibility 0s linear .5s}
@@ -538,6 +540,55 @@ body.home-page.logo-on .nav-logo{opacity:1;visibility:visible;pointer-events:aut
     </div>
     <div class="hero-photo-wrap">
       <img src="/images/robbie-hodge.jpg" alt="Robbie Hodge" class="hero-photo" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="home-showcase" aria-labelledby="showcase-title">
+  <div class="showcase-inner">
+    <header class="showcase-intro">
+      <h2 id="showcase-title">How I <em>do the work.</em></h2>
+      <p>I connect ad clicks to sales, get leads to the right person, and build AI workflows with a review step.</p>
+    </header>
+    <div class="showcase-board">
+      <div class="showcase-tabs" role="tablist" aria-label="Workflow examples" hidden>
+        <button type="button" role="tab" id="showcase-tab-search" aria-controls="showcase-search" aria-selected="true">Paid search</button>
+        <button type="button" role="tab" id="showcase-tab-leads" aria-controls="showcase-leads" aria-selected="false" tabindex="-1">Lead handoff</button>
+        <button type="button" role="tab" id="showcase-tab-ai" aria-controls="showcase-ai" aria-selected="false" tabindex="-1">AI workflow</button>
+      </div>
+      <div class="showcase-example" id="showcase-search">
+        <p class="showcase-label">Illustrative workflow</p>
+        <h3>Follow a click to a sale</h3>
+        <ol class="showcase-chart" role="list">
+          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Ad click</strong><span>Capture click ID</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Inquiry</strong><span>Save ID with lead</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Closed sale</strong><span>Confirm it in CRM</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Ad report</strong><span>Match sale to click</span></div></li>
+        </ol>
+        <p class="showcase-note">I send the confirmed sale back to the ad platform so the report reflects what sold.</p>
+      </div>
+      <div class="showcase-example" id="showcase-leads">
+        <p class="showcase-label">Illustrative workflow</p>
+        <h3>Give an inquiry a next step</h3>
+        <ol class="showcase-chart" role="list">
+          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Form submitted</strong><span>Capture the request</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Log the lead</strong><span>Save it in CRM</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Assign an owner</strong><span>Route by service</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Follow up</strong><span>Record the first reply</span></div></li>
+        </ol>
+        <p class="showcase-note">I set up a reminder for the assigned person if the lead is still waiting on a reply.</p>
+      </div>
+      <div class="showcase-example" id="showcase-ai">
+        <p class="showcase-label">Illustrative workflow</p>
+        <h3>Draft a weekly report with AI</h3>
+        <ol class="showcase-chart" role="list">
+          <li><span class="showcase-node" aria-hidden="true">1</span><div><strong>Gather inputs</strong><span>Use approved data</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">2</span><div><strong>Draft with AI</strong><span>Summarize changes</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">3</span><div><strong>Review the draft</strong><span>Check against data</span></div></li>
+          <li><span class="showcase-node" aria-hidden="true">4</span><div><strong>Share the report</strong><span>Send after approval</span></div></li>
+        </ol>
+        <p class="showcase-note">I set up the draft and the review step so the team can verify the details before sending.</p>
+      </div>
     </div>
   </div>
 </section>
