@@ -1,0 +1,36 @@
+#service-call { scroll-margin-top: var(--nav-height, 76px); }
+.service-film {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: auto;
+  aspect-ratio: 1;
+  justify-self: center;
+  object-fit: cover;
+}
+.job-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  align-items: center;
+  background: #090f0c;
+  padding: clamp(36px, 6vw, 90px) 6vw;
+}
+.job-story h2 {
+  font: 800 clamp(36px, 5vw, 80px)/1 "Bricolage Grotesque", sans-serif;
+  letter-spacing: -.05em;
+  color: #f4f1e8;
+  margin: 0;
+}
+.job-story h2 em, .job-story a { color: #c5e82e; font-style: normal; }
+.job-story h2 em { display: block; }
+.job-story p { max-width: 40ch; font-size: clamp(17px, 1.5vw, 22px); line-height: 1.55; margin: 22px 0; color: #d9ded5; }
+.job-story a { text-underline-offset: 5px; font-weight: 700; }
+@media (min-width: 761px) {
+  #service-call .call-log { grid-column: 1/-1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 3vw; }
+  #service-call .call-log li { display: block; }
+  #service-call time { display: block; margin-bottom: 10px; }
+}
+@media (max-width: 760px) {
+  .job-story { grid-template-columns: 1fr; gap: 28px; }
+}
