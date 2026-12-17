@@ -108,13 +108,17 @@ body {
   background: #292c23;
 }
 
-.morning-report {
-  scroll-margin-top: var(--nav-height);
+.morning-report,
+.morning-actions {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
   gap: clamp(32px, 9vw, 150px);
   padding: clamp(46px, 7vw, 108px) max(clamp(20px, 6.8vw, 108px), calc((100% - 1360px) / 2));
+}
+
+.morning-report {
+  scroll-margin-top: var(--nav-height);
   background: var(--morning-paper);
   color: var(--morning-ink);
 }
@@ -153,7 +157,7 @@ body {
 
 .morning-sheet dl div {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
   gap: 12px;
   padding: 14px 0;
   border-bottom: 1px solid #c9d0c1;
@@ -166,6 +170,48 @@ body {
 .morning-sheet dd {
   margin: 0;
   color: #3d493f;
+}
+
+.morning-actions {
+  background: #202b22;
+}
+
+.morning-actions-copy p {
+  max-width: 49ch;
+  margin: 20px 0 0;
+  color: #d9ddd3;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.6;
+}
+
+.morning-example {
+  padding: clamp(18px, 3vw, 38px);
+  border-left: 2px solid var(--morning-lime);
+  background: var(--morning-ink);
+}
+
+.morning-example h3 {
+  font-size: clamp(26px, 3vw, 38px);
+  font-weight: 700;
+}
+
+.morning-example dl {
+  margin: 18px 0 0;
+}
+
+.morning-example dl div {
+  padding: 14px 0;
+  border-top: 1px solid #4a594b;
+}
+
+.morning-example dt {
+  font-weight: 700;
+}
+
+.morning-example dd {
+  margin: 5px 0 0;
+  color: #c7cfc6;
+  line-height: 1.5;
 }
 
 .morning-contact {
@@ -186,7 +232,8 @@ body {
 
 @media (max-width: 760px) {
   .morning-hero,
-  .morning-report {
+  .morning-report,
+  .morning-actions {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -203,5 +250,10 @@ body {
 @media (max-width: 420px) {
   .morning-page h1 {
     font-size: clamp(39px, 12.6vw, 56px);
+  }
+
+  .morning-sheet dl div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
   }
 }
