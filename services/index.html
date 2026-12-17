@@ -38,15 +38,13 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{--gold:#C9A84C;--gold-light:#E8C97A;--gold-dim:#7A5E28;--black:#060606;--dark:#0A0A08;--surface:#121210;--surface2:#181816;--border:rgba(201,168,76,0.1);--border-bright:rgba(201,168,76,0.28);--text:#F0EDE6;--text-muted:#B8B0A0;--text-mid:#D0C8B8;}
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
 body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
-#cur{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;left:0;top:0;will-change:transform;}
-#cur-ring{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;left:0;top:0;will-change:transform;}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
 .nav-logo{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);text-decoration:none;}
 .nav-links{display:flex;gap:44px;list-style:none;}
@@ -142,11 +140,10 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 }
 </style>
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/editorial.css">
 </head>
 <body>
 <div id="progressBar"></div>
-<div id="cur"></div>
-<div id="cur-ring"></div>
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
   <ul class="nav-links">
@@ -169,16 +166,18 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/blog/">Blog</a>
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-content">
-    <div class="hero-tag">Services</div>
-    <h1>Senior marketing leadership.<br><em>Three ways to engage.</em></h1>
-    <p class="hero-sub">Every engagement is different. Some businesses need a fractional CMO embedded in the team. Others need a strategic advisor on retainer. Some have a specific challenge that needs senior attention and a defined deliverable. <strong>All three paths lead to the same place: better marketing, faster growth, and revenue that is actually attributable.</strong></p>
-    <p class="hero-sub">I offer <a href="/ai-training-charlotte/" style="color:var(--gold-light);text-underline-offset:4px">AI training for teams</a> and <a href="/ai-implementation-charlotte/" style="color:var(--gold-light);text-underline-offset:4px">AI setup and implementation</a>. For marketing and sales workflows, see <a href="/b2b-ai-marketing-charlotte/" style="color:var(--gold-light);text-underline-offset:4px">B2B AI marketing</a>.</p>
-  </div>
-</section>
+<section class="cover" aria-labelledby="story-title">
+      <div class="cover-copy">
+        <p class="kicker">Marketing services · Charlotte, NC</p>
+        <h1 id="story-title">Where would <em>you start?</em></h1>
+        <p class="deck">I can lead your team as a fractional CMO, advise you on a decision or take on a specific project. Here’s how I’d choose.</p>
+        <a class="reach" href="/#contact">Send a message <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="/images/editorial/compass.webp" width="615" height="615" fetchpriority="high" alt="">
+    </section>
+    <div class="field-note">
+      <div class="lesson"><h2>Before you buy more ads</h2><p>If your leads have doubled but sales are flat, I’d start by tracing the last few inquiries. You may need a better way to follow up before spending another dollar on ads.</p></div><div class="back-ai"><a href="/ai-training-charlotte/">AI training</a> · <a href="/ai-implementation-charlotte/">AI setup</a> · <a href="/b2b-ai-marketing-charlotte/">B2B AI marketing</a></div>
+    </div>
 
 <section class="section">
   <div class="section-inner">
@@ -452,10 +451,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </footer>
 
 <script>
-var cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
-var mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;cur.style.transform='translate('+(mx-4)+'px,'+(my-4)+'px)';});
-(function ar(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.transform='translate('+(rx-20)+'px,'+(ry-20)+'px)';requestAnimationFrame(ar);})();
 window.addEventListener('scroll',function(){var s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(s/h*100)+'%';});
 var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
 document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
