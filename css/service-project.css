@@ -157,3 +157,7 @@ body {
     margin-top: 1rem;
   }
 }
+
+#home-services {
+  scroll-margin-top: var(--nav-height);
+}
