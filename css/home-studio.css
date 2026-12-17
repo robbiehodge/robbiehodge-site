@@ -266,3 +266,11 @@
   .studio-actions { margin-top: 14px; }
   .studio-proof { padding-inline: 20px; }
 }
+
+.work-side-card .work-story-link {
+  min-height: 44px;
+  margin-top: 6px;
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
