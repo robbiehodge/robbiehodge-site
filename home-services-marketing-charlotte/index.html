@@ -42,6 +42,8 @@
   }
 }
   </script>
+  <link rel="stylesheet" href="/css/service-film.css">
+  <script defer src="/js/service-film.js"></script>
 </head>
 <body>
   <nav id="nav" class="site-nav" aria-label="Main navigation">
@@ -77,18 +79,21 @@
       <img class="dispatch-art" src="/images/service-call-1200.webp" srcset="/images/service-call-640.webp 640w, /images/service-call-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 54vw" width="1200" height="1200" fetchpriority="high" alt="A service van on a winding road below the Charlotte skyline.">
     </section>
 
-    <section class="offer-services" aria-labelledby="services-title">
+    <section class="offer-services" id="service-call" aria-labelledby="services-title">
       <div class="offer-wrap offer-split">
         <div>
           <p class="dispatch-label">An example from the call log</p>
           <h2 id="services-title">“The AC’s running, but the house is getting hotter.”</h2>
-          <p>Imagine a homeowner in Matthews leaves that voicemail while your dispatcher is on another line. Your ad report shows a call. Your schedule still has an empty slot.</p>
-          <p>I want to know who’s calling her back.</p>
+          <p>Imagine a homeowner in Matthews finds your ad and calls. I’d follow that call all the way to the paid invoice.</p>
         </div>
+        <video class="service-film" muted playsinline loop preload="none"
+          width="960" height="960" poster="/images/service-call-640.webp"
+          data-mobile="/media/service-call-640.mp4" data-desktop="/media/service-call-960.mp4"
+          aria-label="A homeowner calls about a broken AC, gets cool air back and pays the technician."></video>
         <ol class="call-log">
-          <li><time>08:12</time><div><h3>Missed call</h3><p>I’d check whether we can tie the call to the AC repair ad and see where the voicemail went.</p></div></li>
-          <li><time>08:16</time><div><h3>Callback</h3><p>The dispatcher sees the open call, confirms the address and offers the afternoon slot.</p></div></li>
-          <li><time>08:19</time><div><h3>Repair booked</h3><p>The dispatcher adds the job to the schedule. Now I can count a booking against that ad when the records match.</p></div></li>
+          <li><time>08:12</time><div><h3>Call answered</h3><p>I’d check which ad prompted the call and who picked up. If it went to voicemail, who owns the callback?</p></div></li>
+          <li><time>08:16</time><div><h3>Repair booked</h3><p>The dispatcher confirms the address and adds the job to the schedule. I’d match the booking to the call.</p></div></li>
+          <li><time>14:35</time><div><h3>Invoice paid</h3><p>The house is cool again. With the invoice tied to the job, we can compare what the repair brought in with what we spent to get it.</p></div></li>
         </ol>
       </div>
     </section>
