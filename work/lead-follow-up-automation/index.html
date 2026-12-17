@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lead Follow-Up Automation | Robbie Hodge</title>
+  <meta name="description" content="How I built a HubSpot workflow that keeps contact owners in place, checks for conversions, and prevents repeat follow-ups.">
+  <link rel="canonical" href="https://robbiehodge.com/work/lead-follow-up-automation/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="One Lead. One Owner. | Robbie Hodge">
+  <meta property="og:description" content="See how a small pilot tested the handoff from a website visit to HubSpot follow-up.">
+  <meta property="og:url" content="https://robbiehodge.com/work/lead-follow-up-automation/">
+  <meta property="og:image" content="https://robbiehodge.com/images/work/lead-follow-up-1440.webp">
+  <meta property="og:image:alt" content="Two blank ivory cards align in a graphite tray.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/work-case-study.css">
+</head>
+<body>
+  <nav id="nav" class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+    <ul class="nav-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#results">Results</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#how">How I Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="/#contact" class="nav-cta">Work Together</a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">&#9776;</button>
+    </div>
+  </nav>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="/services/">Services</a>
+    <a href="/#results">Results</a>
+    <a href="/#about">About</a>
+    <a href="/#how">How I Work</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact" class="drawer-cta">Work Together</a>
+  </div>
+  <main class="story-page">
+    <section class="story-hero story-hero-follow-up" aria-labelledby="lead-title">
+      <div class="story-hero-copy">
+        <a class="story-back" href="/#results"><span aria-hidden="true">←</span> Recent work</a>
+        <p class="story-label">Lead follow-up automation</p>
+        <h1 id="lead-title">One lead.<br><em>One owner.</em></h1>
+        <p class="story-deck">I built a HubSpot workflow that keeps leads with the right person and checks whether a follow-up still needs to go out.</p>
+        <a class="story-button" href="#workflow">See how it works <span aria-hidden="true">↓</span></a>
+      </div>
+      <img class="story-hero-image"
+           src="/images/work/lead-follow-up-1440.webp"
+           srcset="/images/work/lead-follow-up-720.webp 720w, /images/work/lead-follow-up-1440.webp 1440w"
+           sizes="(max-width: 760px) 100vw, (max-width: 1560px) 55vw, 860px"
+           alt="Two blank ivory cards align in a graphite tray."
+           width="1440" height="960" fetchpriority="high" decoding="async">
+    </section>
+
+    <section class="story-report" id="workflow" aria-labelledby="workflow-title">
+      <div class="story-report-copy">
+        <h2 id="workflow-title">Check the record before sending anything.</h2>
+        <p>We could recognize some visitors who left the site without making an inquiry. I connected Apollo to HubSpot so we could follow up with eligible contacts. Before turning it on, I wrote down the rules for who could enter and what the workflow was allowed to change.</p>
+        <p>I wanted the owner to stay in place and the visitor to have time to reach out on their own. If they did, the automated email was skipped.</p>
+      </div>
+      <div class="story-sheet">
+        <h3>Rules for the handoff</h3>
+        <dl>
+          <div>
+            <dt>Already enrolled</dt>
+            <dd>Keep the contact out of the workflow a second time.</dd>
+          </div>
+          <div>
+            <dt>Already assigned</dt>
+            <dd>Keep their owner. Assign someone only if the field is blank or set to the fallback owner.</dd>
+          </div>
+          <div>
+            <dt>Already converted</dt>
+            <dd>Check again after 24 hours. Skip the email if they converted while waiting.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="story-actions" aria-labelledby="pilot-title">
+      <div class="story-actions-copy">
+        <h2 id="pilot-title">Start with a small batch.</h2>
+        <p>I ran a pilot of 25 new contacts. I watched them reach HubSpot, qualify for the workflow, and arrive at the 24-hour wait. That told me the handoff was working before I let it run continuously.</p>
+        <p>The same questions apply to demo requests and other leads. Who already owns the relationship? Has this person already reached out? What should we check before sending a message?</p>
+        <p><a href="/blog/marketing-just-became-an-engineering-function/">Read the original account of the build <span aria-hidden="true">↗</span></a></p>
+      </div>
+      <aside class="story-example" aria-labelledby="pilot-result">
+        <strong class="story-pilot-number">25</strong>
+        <h3 id="pilot-result">New contacts in the pilot</h3>
+        <p>The pilot checked that eligible contacts reached the right stage of the workflow before any follow-up was due.</p>
+      </aside>
+    </section>
+
+    <section class="story-contact" aria-labelledby="lead-contact-title">
+      <h2 id="lead-contact-title">Where does your follow-up get stuck?</h2>
+      <a class="story-button" href="/#contact">Send a message <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-logo">Robbie Hodge</div>
+    <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+    <ul class="footer-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </footer>
+  <!-- Overjaw lead widget -->
+  <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>
