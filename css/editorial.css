@@ -104,9 +104,19 @@
 .services .service-still {width:100%;height:auto;aspect-ratio:1.7;object-fit:cover;margin-bottom:24px}
 .morning-page .morning-hero {background:var(--night)}
 .morning-hero .morning-hero-image {mask-image:linear-gradient(90deg,transparent,black 20%)}
+.skyline {isolation:isolate}
+.skyline img {display:block}
+.skyline .city-film {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  pointer-events:none;
+}
 @media (prefers-reduced-motion:no-preference) {
-  .skyline img {animation:city-arrival 4.8s ease-out both}
-  @keyframes city-arrival {from {transform:scale(1.09)} to {transform:scale(1)}}
+  .skyline .city-film.is-playing {opacity:1;transition:opacity .24s linear}
 }
 @media(max-width:760px) {
   .cover, .home-page .studio-hero, .circle-story,.lesson,.lesson dl {grid-template-columns:minmax(0,1fr);gap:0}
