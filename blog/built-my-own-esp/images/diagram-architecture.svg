@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>How Overbolt sends a campaign</title>
+  <defs>
+    <marker id="aDark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3A3833"/></marker>
+    <marker id="aDarkStart" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#3A3833"/></marker>
+    <marker id="aAcc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7A5E28"/></marker>
+  </defs>
+  <rect width="1600" height="1200" fill="#FAF8F3"/>
+  <text x="800" y="72" text-anchor="middle" font-size="46" font-weight="700" fill="#1C1B18">How Overbolt sends a campaign</text>
+
+  <!-- Feedback panel (drawn first so the loop sits on top) -->
+  <rect x="30" y="920" width="1540" height="250" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="66" y="972" font-size="34" font-weight="700" fill="#5E5A52">Feedback</text>
+
+  <!-- Control -->
+  <rect x="30" y="110" width="470" height="780" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="66" y="162" font-size="34" font-weight="700" fill="#5E5A52">Control</text>
+
+  <rect x="55" y="190" width="420" height="300" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="265" y="245" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Robbie + AI bots</text>
+  <line x1="95" y1="272" x2="435" y2="272" stroke="#D8D2C5" stroke-width="2"/>
+  <text x="265" y="318" text-anchor="middle" font-size="28" fill="#1C1B18">HTML edits</text>
+  <text x="265" y="364" text-anchor="middle" font-size="28" fill="#1C1B18">Warmup wave splits</text>
+  <text x="265" y="410" text-anchor="middle" font-size="28" fill="#1C1B18">Pre-flight DNS + link checks</text>
+  <text x="265" y="456" text-anchor="middle" font-size="28" fill="#1C1B18">Live monitoring</text>
+
+  <rect x="55" y="530" width="420" height="330" rx="18" fill="#FFFFFF" stroke="#7A5E28" stroke-width="4"/>
+  <text x="265" y="585" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Explicit sign-off</text>
+  <line x1="95" y1="612" x2="435" y2="612" stroke="#D8D2C5" stroke-width="2"/>
+  <text x="265" y="658" text-anchor="middle" font-size="28" fill="#1C1B18">draft → in review →</text>
+  <text x="265" y="702" text-anchor="middle" font-size="28" fill="#1C1B18">approved → sending</text>
+  <line x1="95" y1="734" x2="435" y2="734" stroke="#D8D2C5" stroke-width="2"/>
+  <text x="265" y="782" text-anchor="middle" font-size="28" font-weight="700" fill="#7A5E28">Nothing sends without</text>
+  <text x="265" y="822" text-anchor="middle" font-size="28" font-weight="700" fill="#7A5E28">Robbie's yes</text>
+
+  <!-- Overbolt platform -->
+  <rect x="550" y="110" width="540" height="780" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="586" y="162" font-size="34" font-weight="700" fill="#5E5A52">Overbolt platform</text>
+
+  <rect x="575" y="186" width="490" height="90" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="820" y="243" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Admin UI</text>
+
+  <rect x="575" y="326" width="490" height="100" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="820" y="388" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Serverless functions</text>
+
+  <rect x="575" y="516" width="490" height="344" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="820" y="570" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Postgres database</text>
+  <line x1="615" y1="596" x2="1025" y2="596" stroke="#D8D2C5" stroke-width="2"/>
+  <text x="820" y="642" text-anchor="middle" font-size="28" fill="#1C1B18">Contacts</text>
+  <text x="820" y="686" text-anchor="middle" font-size="28" fill="#1C1B18">Non-overlapping warmup waves</text>
+  <text x="820" y="730" text-anchor="middle" font-size="28" fill="#1C1B18">Per-client footer rules</text>
+  <text x="820" y="774" text-anchor="middle" font-size="28" fill="#1C1B18">Per-campaign Reply-To</text>
+  <text x="820" y="818" text-anchor="middle" font-size="28" fill="#1C1B18">Suppression list</text>
+
+  <!-- Delivery -->
+  <rect x="1130" y="110" width="440" height="780" rx="24" fill="#F2EFE8" stroke="#B9B2A3" stroke-width="3" stroke-dasharray="14 10"/>
+  <text x="1166" y="162" font-size="34" font-weight="700" fill="#5E5A52">Delivery</text>
+
+  <rect x="1160" y="311" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="1315" y="366" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">SendGrid</text>
+  <text x="1315" y="410" text-anchor="middle" font-size="30" fill="#5E5A52">sending</text>
+
+  <rect x="1160" y="650" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
+  <text x="1315" y="705" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Mailbox</text>
+  <text x="1315" y="747" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">providers</text>
+  <text x="1315" y="824" text-anchor="middle" font-size="26" font-style="italic" fill="#5E5A52">Replies go to the</text>
+  <text x="1315" y="858" text-anchor="middle" font-size="26" font-style="italic" fill="#5E5A52">client's main domain</text>
+
+  <!-- Send path (dark) -->
+  <line x1="475" y1="231" x2="567" y2="231" stroke="#3A3833" stroke-width="7" marker-end="url(#aDark)"/>
+  <line x1="820" y1="276" x2="820" y2="318" stroke="#3A3833" stroke-width="7" marker-end="url(#aDark)"/>
+  <line x1="820" y1="436" x2="820" y2="506" stroke="#3A3833" stroke-width="7" marker-start="url(#aDarkStart)" marker-end="url(#aDark)"/>
+  <line x1="1065" y1="376" x2="1152" y2="376" stroke="#3A3833" stroke-width="7" marker-end="url(#aDark)"/>
+  <line x1="1200" y1="441" x2="1200" y2="642" stroke="#3A3833" stroke-width="7" marker-end="url(#aDark)"/>
+  <text x="1226" y="510" font-size="28" font-weight="700" fill="#3A3833">Sent from</text>
+  <text x="1226" y="546" font-size="28" font-weight="700" fill="#3A3833">authenticated</text>
+  <text x="1226" y="582" font-size="28" font-weight="700" fill="#3A3833">subdomain</text>
+
+  <!-- Feedback loop (accent) -->
+  <path d="M1470,376 H1528 V1000 H820 V868" fill="none" stroke="#7A5E28" stroke-width="7" stroke-linejoin="round" marker-end="url(#aAcc)"/>
+  <text x="1188" y="982" text-anchor="middle" font-size="30" font-weight="700" fill="#7A5E28">Signed webhooks</text>
+  <rect x="880" y="1028" width="616" height="112" rx="18" fill="#FFFFFF" stroke="#7A5E28" stroke-width="3"/>
+  <text x="1188" y="1072" text-anchor="middle" font-size="28" fill="#1C1B18">Auto-suppress bounces and unsubscribes</text>
+  <text x="1188" y="1114" text-anchor="middle" font-size="28" fill="#1C1B18">Live deliverability + blocklist view</text>
+
+  <!-- Legend -->
+  <line x1="66" y1="1050" x2="136" y2="1050" stroke="#3A3833" stroke-width="7"/>
+  <text x="152" y="1061" font-size="30" fill="#1C1B18">Send path</text>
+  <line x1="66" y1="1110" x2="136" y2="1110" stroke="#7A5E28" stroke-width="7"/>
+  <text x="152" y="1121" font-size="30" fill="#1C1B18">Feedback path</text>
+</svg>
