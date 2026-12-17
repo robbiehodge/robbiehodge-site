@@ -1,6 +1,9 @@
 # Canonicalize explicit public HTML aliases. The Netlify Forms POST target is /.
 /index.html / 301!
 /about/index.html /about/ 301!
+/ai-training-charlotte/index.html /ai-training-charlotte/ 301!
+/ai-implementation-charlotte/index.html /ai-implementation-charlotte/ 301!
+/b2b-ai-marketing-charlotte/index.html /b2b-ai-marketing-charlotte/ 301!
 /b2b-marketing-consultant-charlotte/index.html /b2b-marketing-consultant-charlotte/ 301!
 /blog/apollo-hubspot-outbound-stack/index.html /blog/apollo-hubspot-outbound-stack/ 301!
 /blog/furnace-led-watcher-grok/index.html /blog/furnace-led-watcher-grok/ 301!
