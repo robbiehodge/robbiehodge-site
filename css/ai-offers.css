@@ -1,0 +1,245 @@
+body {
+  margin: 0;
+}
+
+.ai-offer {
+  --offer-ink: #101413;
+  --offer-paper: #f4f1e8;
+  --offer-lime: #c5e82e;
+  --offer-display: "Bricolage Grotesque", "DM Sans", sans-serif;
+  padding-top: var(--nav-height);
+  background: var(--offer-ink);
+  color: var(--offer-paper);
+}
+
+.ai-offer *,
+.ai-offer *::before,
+.ai-offer *::after {
+  box-sizing: border-box;
+}
+
+.offer-wrap {
+  width: min(100%, 1320px);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 6vw, 84px);
+}
+
+.offer-hero,
+.offer-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(26px, 5.5vw, 80px);
+  align-items: center;
+}
+
+.offer-hero,
+.offer-services,
+.offer-proof,
+.offer-questions,
+.offer-contact {
+  padding-block: clamp(44px, 7vw, 110px);
+}
+
+.ai-offer h1,
+.ai-offer h2,
+.ai-offer h3 {
+  margin: 0;
+  font-family: var(--offer-display);
+  line-height: 1.02;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.ai-offer h1 {
+  font-size: clamp(42px, 6.1vw, 90px);
+  font-weight: 800;
+}
+
+.ai-offer h1 em {
+  color: var(--offer-lime);
+  font-style: normal;
+}
+
+.ai-offer h2 {
+  font-size: clamp(31px, 4.3vw, 58px);
+  font-weight: 800;
+}
+
+.ai-offer h3 {
+  font-size: clamp(22px, 2.3vw, 32px);
+  font-weight: 700;
+}
+
+.ai-offer p,
+.offer-sheet dd {
+  line-height: 1.6;
+}
+
+.ai-offer p {
+  margin: 12px 0 0;
+}
+
+.ai-offer a {
+  color: var(--offer-lime);
+  text-underline-offset: .2em;
+}
+
+.offer-back {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 12px;
+}
+
+.offer-intro {
+  max-width: 37ch;
+  color: #d8ddd2;
+  font-size: clamp(16px, 1.65vw, 22px);
+}
+
+.ai-offer .offer-button {
+  display: inline-flex;
+  gap: 16px;
+  align-items: center;
+  min-height: 48px;
+  margin-top: 22px;
+  padding: 10px 16px;
+  background: var(--offer-lime);
+  color: var(--offer-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.offer-button:hover {
+  background: #d7f556;
+}
+
+.ai-offer a:focus-visible {
+  outline-color: var(--offer-lime) !important;
+}
+
+.offer-sheet {
+  padding: clamp(21px, 4vw, 52px);
+  border-top: 7px solid var(--offer-lime);
+  background: var(--offer-paper);
+  color: var(--offer-ink);
+  box-shadow: 8px 8px 0 #313a2b;
+}
+
+.offer-sheet h2 {
+  font-size: clamp(25px, 3.3vw, 45px);
+}
+
+.offer-sheet > p {
+  color: #3a483e;
+}
+
+.offer-sheet dl {
+  margin: 22px 0 0;
+}
+
+.offer-sheet dl div {
+  display: grid;
+  grid-template-columns: minmax(0, .75fr) minmax(0, 2fr);
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid #b9c3b0;
+}
+
+.offer-sheet dt {
+  font-weight: 700;
+}
+
+.offer-sheet dd {
+  margin: 0;
+  color: #3a483e;
+}
+
+.offer-services {
+  background: var(--offer-paper);
+  color: var(--offer-ink);
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 28px;
+  border: 1px solid #cad0c2;
+  background: #cad0c2;
+}
+
+.offer-grid > div {
+  padding: clamp(19px, 2.8vw, 35px);
+  background: #fffdf7;
+}
+
+.offer-grid p {
+  color: #3a483e;
+}
+
+.offer-proof,
+.offer-contact {
+  background: #202b22;
+}
+
+.offer-proof p:first-child {
+  margin: 0;
+}
+
+.offer-questions {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  gap: clamp(26px, 5vw, 75px);
+}
+
+.offer-questions h3 {
+  font-size: clamp(21px, 2vw, 27px);
+}
+
+.offer-questions h3 + p {
+  margin-top: 8px;
+  color: #d8ddd2;
+}
+
+.offer-questions div > div + div {
+  margin-top: 22px;
+  padding-top: 22px;
+  border-top: 1px solid #414e3f;
+}
+
+.offer-related {
+  margin: 0;
+  padding: 12px 0 12px 22px;
+  border-left: 1px solid #708261;
+  list-style: none;
+}
+
+.offer-related li + li {
+  margin-top: 14px;
+}
+
+@media (max-width: 760px) {
+  .offer-hero,
+  .offer-split,
+  .offer-grid,
+  .offer-questions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .offer-hero {
+    padding-top: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .ai-offer h1 {
+    font-size: 38px;
+  }
+
+  .offer-sheet dl div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}
