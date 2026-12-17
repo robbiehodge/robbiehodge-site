@@ -56,7 +56,7 @@ h1 em{font-style:italic;color:var(--gold);}
 .posts-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--border);border:1px solid var(--border);}
 
 /* LIVE POST CARD */
-.post-card{background:var(--dark);padding:48px;text-decoration:none;display:block;position:relative;overflow:hidden;transition:background .4s;}
+.post-card{background:var(--dark);padding:48px;text-decoration:none;display:block;position:relative;overflow:hidden;min-width:0;transition:background .4s;}
 .post-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold-dim),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .5s ease;}
 .post-card:hover{background:var(--surface);}
 .post-card:hover::before{transform:scaleX(1);}
@@ -71,8 +71,9 @@ h1 em{font-style:italic;color:var(--gold);}
 .post-readtime{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);}
 .post-arrow{font-size:18px;color:var(--gold-dim);transition:transform .3s,color .3s;}
 .post-card:hover .post-arrow{transform:translateX(6px);color:var(--gold);}
-.post-thumb{display:block;width:calc(100% + 96px);height:auto;margin:-48px -48px 28px;border-bottom:1px solid var(--border);}
-.post-card:has(.post-thumb)::before{z-index:2;}
+.post-thumb{display:block;width:calc(100% + 96px);max-width:none;height:auto;margin:-48px -48px 28px;border-bottom:1px solid var(--border);position:relative;z-index:1;}
+video.post-thumb{aspect-ratio:1600/900;object-fit:cover;background:#060606;pointer-events:none;}
+.post-card:has(.post-thumb)::before{z-index:2;pointer-events:none;}
 
 /* COMING SOON CARD */
 .soon-card{background:var(--dark);padding:48px;display:block;position:relative;overflow:hidden;border:1px solid var(--border);}
@@ -109,7 +110,10 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   nav{padding:18px 24px;} .nav-links{display:none;}
   .blog-hero{padding:120px 28px 60px;}
   .blog-body,.blog-cta{padding:40px 28px;}
-  .posts-grid{grid-template-columns:1fr;}
+  .posts-grid{grid-template-columns:1fr;min-width:0;}
+  .post-card{min-width:0;overflow:hidden;}
+  .post-thumb{width:calc(100% + 96px);max-width:none;height:auto;margin:-48px -48px 28px;}
+  video.post-thumb{aspect-ratio:1600/900;object-fit:cover;}
   footer{flex-direction:column;gap:20px;text-align:center;padding:40px 28px;}
   .footer-links{flex-wrap:wrap;justify-content:center;}
 }
@@ -153,7 +157,9 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 <div class="blog-body">
   <div class="posts-grid">
     <a href="/blog/built-my-own-esp/" class="post-card reveal">
-      <img class="post-thumb" src="/blog/built-my-own-esp/images/hero.png" alt="The Overbolt admin Campaigns screen, showing the first send marked Sent with 100 of 100 sent and 0 failed. Client and campaign details are redacted." width="1600" height="893">
+      <video class="post-thumb" autoplay loop muted playsinline preload="metadata" poster="/blog/built-my-own-esp/images/overbolt-preview-poster.png" width="1600" height="900" aria-label="Animated preview of Overbolt's first live send">
+        <source src="/blog/built-my-own-esp/images/overbolt-preview.mp4" type="video/mp4">
+      </video>
       <div class="post-meta">
         <span class="post-topic">Email Marketing</span>
         <div class="post-sep"></div>

@@ -58,7 +58,7 @@
   <text x="1166" y="162" font-size="34" font-weight="700" fill="#5E5A52">Delivery</text>
 
   <rect x="1160" y="311" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
-  <text x="1315" y="366" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">SendGrid</text>
+  <text x="1315" y="366" text-anchor="middle" font-size="34" font-weight="700" fill="#1C1B18">Email relay</text>
   <text x="1315" y="410" text-anchor="middle" font-size="30" fill="#5E5A52">sending</text>
 
   <rect x="1160" y="650" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#8C8577" stroke-width="3"/>
