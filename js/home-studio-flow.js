@@ -44,3 +44,33 @@
   document.addEventListener('visibilitychange', syncPlayback);
   observer.observe(film.parentElement);
 })();
+
+(() => {
+  const clip = document.querySelector('.city-film');
+  if (!clip || !('IntersectionObserver' in window) || navigator.connection?.saveData) return;
+
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false;
+
+  function update() {
+    if (!visible || document.hidden || reduced.matches) {
+      clip.pause();
+      if (reduced.matches) clip.classList.remove('is-playing');
+      return;
+    }
+    if (!clip.hasAttribute('src')) {
+      clip.src = matchMedia('(max-width: 760px)').matches
+        ? clip.dataset.mobile : clip.dataset.desktop;
+    }
+    clip.play().catch(() => clip.classList.remove('is-playing'));
+  }
+
+  clip.addEventListener('playing', () => clip.classList.add('is-playing'));
+  clip.addEventListener('error', () => clip.classList.remove('is-playing'));
+  reduced.addEventListener('change', update);
+  document.addEventListener('visibilitychange', update);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.intersectionRatio >= 0.15;
+    update();
+  }, {threshold: 0.15}).observe(clip);
+})();
