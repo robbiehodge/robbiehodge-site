@@ -125,7 +125,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   "image": "https://robbiehodge.com/blog/built-my-own-esp/images/overbolt-preview-poster.png",
   "datePublished": "2026-12-17",
   "dateModified": "2026-12-17",
-  "keywords": "email marketing, ESP, Overbolt, SendGrid, deliverability",
+  "keywords": "email marketing, ESP, Overbolt, deliverability",
   "author": {
     "@type": "Person",
     "name": "Robbie Hodge",
@@ -222,12 +222,12 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <p class="reveal">When the email platform belongs to someone else, you get the features they felt like building, on their schedule. If a client needs something slightly different, you work around it.</p>
   <p class="reveal">Owning it changes that. Everything lives in one place. My AI bots can work in it directly. I can watch deliverability as it happens. And when a client needs a feature, I just build it.</p>
   <h2 class="post-h2 reveal">How it works</h2>
-  <p class="reveal">Under the hood, Overbolt runs on serverless functions, a Postgres database, and SendGrid for the actual sending, with a full admin screen on top.</p>
+  <p class="reveal">Under the hood, Overbolt runs on serverless functions, a Postgres database, and a third-party email relay for the actual sending, with a full admin screen on top.</p>
   <p class="reveal">It handles contacts and lists, and it splits lists into warmup waves based on how engaged each contact has been. The waves never overlap. Each client can have its own footer rules.</p>
   <p class="reveal">Replies can go to a different address than the sender. Mail goes out through an authenticated sending subdomain, and replies land back at the client's main domain.</p>
   <p class="reveal">Every email has one-click unsubscribe and a preference center, with click tracking turned off on those opt-out links.</p>
   <p class="reveal">Nothing goes out on its own. A campaign moves from draft to in review to approved to sending, and it waits on my sign-off before anything leaves.</p>
-  <p class="reveal">Delivery results come back in real time through signed webhooks, verified to make sure they really came from SendGrid. Bounces and unsubscribes are suppressed automatically, and those events feed straight into the deliverability view.</p>
+  <p class="reveal">Delivery results come back in real time through signed webhooks, verified before they are processed. Bounces and unsubscribes are suppressed automatically, and those events feed straight into the deliverability view.</p>
   <figure class="post-figure reveal"><img src="images/diagram-architecture.svg" alt="How Overbolt sends a campaign" width="1600" height="1200" loading="lazy"><figcaption>How a campaign moves through Overbolt, from my bots and my sign-off to the inbox, and how delivery results come back.</figcaption></figure>
   <h2 class="post-h2 reveal">Starting small on purpose</h2>
   <figure class="post-figure reveal"><img src="images/hero.png" alt="The Overbolt admin Campaigns screen, showing the first send marked Sent with 100 of 100 sent and 0 failed. Client and campaign details are redacted." width="1600" height="893" loading="lazy"><figcaption>Screenshot of Overbolt admin</figcaption></figure>
@@ -244,7 +244,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   </ul>
   <p class="reveal">It's early, and opens are still moving, so treat those numbers as a first look, not a final report.</p>
   <h2 class="post-h2 reveal">The snag</h2>
-  <p class="reveal">The test earned its keep. Two of the three bounces weren't about our sending domain at all. Its authentication records were clean. The problem was the shared SendGrid IP addresses the mail went out through. Of the 5 shared IPs this send rotated through, 3 were listed on SpamCop. Other senders on shared IPs can drag that reputation down.</p>
+  <p class="reveal">The test earned its keep. Two of the three bounces weren't about our sending domain at all. Its authentication records were clean. The problem was the shared IP addresses the mail went out through. Of the 5 shared IPs this send rotated through, 3 were listed on SpamCop. Other senders on shared IPs can drag that reputation down.</p>
   <p class="reveal">That's why we sent 100 first instead of 5,000. It also makes the next step obvious. As Overbolt sends for more clients, it will make sense to move to a dedicated IP or a different sending service.</p>
   <p class="reveal">There was a smaller save before launch, too. A last check of the old platform caught 4 contacts who had unsubscribed after the list was exported. They were suppressed before a single email went out.</p>
   <p class="reveal">And the night before launch, when it turned out replies needed to go to the client's main domain instead of the sending subdomain, we built and shipped a per-campaign reply-to setting.</p>
