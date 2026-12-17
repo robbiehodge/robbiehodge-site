@@ -112,15 +112,17 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   footer{flex-direction:column;gap:20px;text-align:center;padding:40px 28px;}
   .footer-links{flex-wrap:wrap;justify-content:center;}
   .post-cta{padding:36px 28px;}
+  .post-figure{max-width:100%;}
+  .post-figure img,.post-figure video{width:100%;max-width:100%;height:auto;}
 }
 </style>
-<title>I Built My Own Email Platform. Today It Sent Its First Campaign. | Robbie Hodge</title><meta name="description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta property="og:title" content="I Built My Own Email Platform. Today It Sent Its First Campaign."><meta property="og:description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta property="og:image" content="https://robbiehodge.com/blog/built-my-own-esp/images/hero.png"><meta property="og:url" content="https://robbiehodge.com/blog/built-my-own-esp/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="I Built My Own Email Platform. Today It Sent Its First Campaign."><meta name="twitter:description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta name="twitter:image" content="https://robbiehodge.com/blog/built-my-own-esp/images/hero.png"><link rel="canonical" href="https://robbiehodge.com/blog/built-my-own-esp/"><script type="application/ld+json">
+<title>I Built My Own Email Platform. Today It Sent Its First Campaign. | Robbie Hodge</title><meta name="description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta property="og:title" content="I Built My Own Email Platform. Today It Sent Its First Campaign."><meta property="og:description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta property="og:image" content="https://robbiehodge.com/blog/built-my-own-esp/images/overbolt-preview-poster.png"><meta property="og:video" content="https://robbiehodge.com/blog/built-my-own-esp/images/overbolt-preview.mp4"><meta property="og:video:type" content="video/mp4"><meta property="og:url" content="https://robbiehodge.com/blog/built-my-own-esp/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="I Built My Own Email Platform. Today It Sent Its First Campaign."><meta name="twitter:description" content="I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test."><meta name="twitter:image" content="https://robbiehodge.com/blog/built-my-own-esp/images/overbolt-preview-poster.png"><link rel="canonical" href="https://robbiehodge.com/blog/built-my-own-esp/"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "I Built My Own Email Platform. Today It Sent Its First Campaign.",
   "description": "I rebuilt a hybrid of my favorite email platforms into one I own and manage. Today we sent the first live campaign, starting with a 100-person test.",
-  "image": "https://robbiehodge.com/blog/built-my-own-esp/images/hero.png",
+  "image": "https://robbiehodge.com/blog/built-my-own-esp/images/overbolt-preview-poster.png",
   "datePublished": "2026-12-17",
   "dateModified": "2026-12-17",
   "keywords": "email marketing, ESP, Overbolt, SendGrid, deliverability",
@@ -147,8 +149,9 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 .post-body code{font-family:monospace;font-size:14px;color:var(--gold);background:rgba(201,168,76,.08);padding:2px 6px;border-radius:3px;}
 .post-body pre{background:rgba(201,168,76,.05);border:1px solid var(--border);padding:28px 32px;margin:40px 0;overflow-x:auto;}
 .post-body pre code{font-size:13px;line-height:1.7;background:none;padding:0;border-radius:0;}
-.post-figure{margin:0 0 56px;}
-.post-figure img,.post-figure video{width:100%;height:auto;display:block;border:1px solid var(--border);}
+.post-figure{margin:0 0 56px;max-width:100%;}
+.post-figure img,.post-figure video{width:100%;max-width:100%;height:auto;display:block;border:1px solid var(--border);}
+.post-figure video{aspect-ratio:16/9;object-fit:contain;background:#060606;}
 </style><style>
 /* furnace post: captions, tables */
 .post-figure figcaption{margin-top:12px;font-size:13px;line-height:1.6;color:var(--text-muted);font-style:italic}
@@ -203,7 +206,12 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </section>
 
 <div class="post-body">
-  <figure class="post-figure reveal"><img src="images/hero.png" alt="The Overbolt admin Campaigns screen, showing the first send marked Sent with 100 of 100 sent and 0 failed. Client and campaign details are redacted." width="1600" height="893" loading="eager"><figcaption>Screenshot of Overbolt admin</figcaption></figure>
+  <figure class="post-figure reveal">
+    <video autoplay loop muted playsinline preload="metadata" poster="images/overbolt-preview-poster.png" width="1600" height="900" aria-label="Animated preview of Overbolt's first live send">
+      <source src="images/overbolt-preview.mp4" type="video/mp4">
+    </video>
+    <figcaption>Overbolt's first live send, from approval to delivery.</figcaption>
+  </figure>
   <p class="reveal">Today is a very special day.</p>
   <p class="reveal">I've been in email marketing since 2006. It is impossible to count the amount of emails I've sent. It has to be in the billions, minimum. Even one of my clients was sending over a billion per year, but none of those were ever from my own system. Today marks the day that I am the ESP, technically.</p>
   <p class="reveal">My clients' email lived in a handful of platforms and mail programs. Each one did some things I liked and some things I didn't. None of them were mine.</p>
@@ -222,12 +230,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <p class="reveal">Delivery results come back in real time through signed webhooks, verified to make sure they really came from SendGrid. Bounces and unsubscribes are suppressed automatically, and those events feed straight into the deliverability view.</p>
   <figure class="post-figure reveal"><img src="images/diagram-architecture.svg" alt="How Overbolt sends a campaign" width="1600" height="1200" loading="lazy"><figcaption>How a campaign moves through Overbolt, from my bots and my sign-off to the inbox, and how delivery results come back.</figcaption></figure>
   <h2 class="post-h2 reveal">Starting small on purpose</h2>
-  <figure class="post-figure reveal">
-    <video autoplay loop muted playsinline preload="metadata" poster="images/overbolt-preview-poster.png" width="1600" height="900" style="width:100%;height:auto;display:block" aria-label="Animated preview of Overbolt's first live send">
-      <source src="images/overbolt-preview.mp4" type="video/mp4">
-    </video>
-    <figcaption>Overbolt's first live send, from approval to delivery.</figcaption>
-  </figure>
+  <figure class="post-figure reveal"><img src="images/hero.png" alt="The Overbolt admin Campaigns screen, showing the first send marked Sent with 100 of 100 sent and 0 failed. Client and campaign details are redacted." width="1600" height="893" loading="lazy"><figcaption>Screenshot of Overbolt admin</figcaption></figure>
   <p class="reveal">The first send wasn't the whole list. The full list is about 5,000 contacts, and we pulled 100 of them for a first test. They were picked to mirror the mailbox mix on the full list: 50 Gmail, 9 Yahoo, 5 AOL, 5 Apple, 3 Microsoft, 8 from internet providers, and 20 spread across 19 other domains.</p>
   <p class="reveal">I approved the send at 9:57 AM ET. It ran from 9:59 to 10:05 AM ET, and all 100 went out with no errors in about five and a half minutes.</p>
   <p class="reveal">Here's where it stood about 14 minutes after launch:</p>
