@@ -92,7 +92,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root {
   --gold: #C9A84C;
@@ -111,12 +111,8 @@
 }
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
 html{scroll-behavior:smooth;}
-body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;cursor:none;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
 body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
-#cursor{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:9999;mix-blend-mode:screen;transform:translate(-50%,-50%);transition:width .3s,height .3s;}
-#cursorRing{position:fixed;width:40px;height:40px;border:1px solid rgba(201,168,76,.4);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .4s cubic-bezier(.23,1,.32,1),height .4s cubic-bezier(.23,1,.32,1),border-color .3s;}
-body:has(a:hover) #cursor,body:has(button:hover) #cursor{width:16px;height:16px;}
-body:has(a:hover) #cursorRing,body:has(button:hover) #cursorRing{width:64px;height:64px;border-color:rgba(201,168,76,.7);}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
@@ -273,12 +269,11 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 }
 </style>
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/editorial.css">
 </head>
 <body>
 
 <div id="progressBar"></div>
-<div id="cursor"></div>
-<div id="cursorRing"></div>
 
 <nav id="nav" class="site-nav" aria-label="Main navigation">
   <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
@@ -303,27 +298,18 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <a href="/#contact" class="drawer-cta">Work Together</a>
 </div>
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-glow"></div>
-  <div class="hero-content">
-    <div class="avail-badge"><div class="avail-dot"></div>Based in Charlotte, NC &nbsp;&middot;&nbsp; Available for select engagements</div>
-    <div class="hero-tag">Fractional CMO &nbsp;&middot;&nbsp; Charlotte, North Carolina</div>
-    <h1>Fractional CMO<br>Services in<br><em>Charlotte, NC.</em></h1>
-    <p class="hero-sub">Senior marketing leadership for Charlotte businesses &mdash; without the cost of a full-time hire. I am <strong>Robbie Hodge</strong>, a fractional CMO with <strong>18+ years</strong> scaling eCommerce, DTC, and B2B brands. Based in Charlotte. Available now.</p>
-    <div class="hero-actions">
-      <a href="/#contact" class="btn-primary">Start a Conversation</a>
-      <a href="#why" class="btn-ghost">Learn more &darr;</a>
+<section class="cover" aria-labelledby="story-title">
+      <div class="cover-copy">
+        <p class="kicker">Fractional CMO · Charlotte, NC</p>
+        <h1 id="story-title">Who owns the <em>marketing budget?</em></h1>
+        <p class="deck">I lead your team part time, make spending decisions with you and hold your agencies accountable for the work.</p>
+        <a class="reach" href="/#contact">Send a message <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="/images/editorial/compass.webp" width="615" height="615" fetchpriority="high" alt="">
+    </section>
+    <div class="field-note">
+      <div class="lesson"><h2>Monday’s budget meeting</h2><p>On Monday, your agency wants more ad spend and your sales lead wants better prospects. I’d bring both to the same table with the last month’s closed deals.</p></div>
     </div>
-    <div class="hero-meta">
-      <div class="hero-meta-item"><div class="hero-meta-label">Location</div><div class="hero-meta-value">Charlotte, NC</div></div>
-      <div class="hero-meta-item"><div class="hero-meta-label">Experience</div><div class="hero-meta-value">18+ Years</div></div>
-      <div class="hero-meta-item"><div class="hero-meta-label">Specialties</div><div class="hero-meta-value">eCommerce &middot; DTC &middot; B2B</div></div>
-      <div class="hero-meta-item"><div class="hero-meta-label">Availability</div><div class="hero-meta-value">Select engagements</div></div>
-    </div>
-  </div>
-</section>
 
 <!-- STATS -->
 <div class="stats-strip">
@@ -512,12 +498,6 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </footer>
 
 <script>
-// Cursor
-const cursor = document.getElementById('cursor');
-const ring = document.getElementById('cursorRing');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; cursor.style.left=mx+'px'; cursor.style.top=my+'px'; });
-(function ar(){ rx+=(mx-rx)*.1; ry+=(my-ry)*.1; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(ar); })();
 
 // Progress bar
 window.addEventListener('scroll', () => {
