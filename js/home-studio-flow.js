@@ -47,30 +47,60 @@
 
 (() => {
   const clip = document.querySelector('.city-film');
-  if (!clip || !('IntersectionObserver' in window) || navigator.connection?.saveData) return;
+  const start = document.querySelector('.film-start');
+  if (!clip || !start || navigator.connection?.saveData) return;
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let visible = false;
+  let visible = !('IntersectionObserver' in window);
+  let blocked = false;
 
   function update() {
     if (!visible || document.hidden || reduced.matches) {
       clip.pause();
-      if (reduced.matches) clip.classList.remove('is-playing');
+      if (reduced.matches) {
+        start.hidden = true;
+        clip.classList.remove('is-playing');
+      }
+      return;
+    }
+    if (blocked) {
+      start.hidden = false;
       return;
     }
     if (!clip.hasAttribute('src')) {
+      clip.muted = true;
       clip.src = matchMedia('(max-width: 760px)').matches
         ? clip.dataset.mobile : clip.dataset.desktop;
     }
-    clip.play().catch(() => clip.classList.remove('is-playing'));
+    clip.play().catch(error => {
+      if (error.name === 'NotAllowedError' && clip.paused) {
+        blocked = true;
+        start.hidden = reduced.matches;
+      }
+    });
   }
 
-  clip.addEventListener('playing', () => clip.classList.add('is-playing'));
-  clip.addEventListener('error', () => clip.classList.remove('is-playing'));
+  start.addEventListener('click', () => {
+    blocked = false;
+    update();
+  });
+  clip.addEventListener('playing', () => {
+    blocked = false;
+    start.hidden = true;
+    clip.classList.add('is-playing');
+  });
+  clip.addEventListener('error', () => {
+    start.hidden = true;
+    clip.classList.remove('is-playing');
+  });
   reduced.addEventListener('change', update);
   document.addEventListener('visibilitychange', update);
-  new IntersectionObserver(([entry]) => {
-    visible = entry.intersectionRatio >= 0.15;
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      update();
+    }).observe(clip);
+  } else {
     update();
-  }, {threshold: 0.15}).observe(clip);
+  }
 })();

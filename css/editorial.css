@@ -105,6 +105,19 @@
 .morning-page .morning-hero {background:var(--night)}
 .morning-hero .morning-hero-image {mask-image:linear-gradient(90deg,transparent,black 20%)}
 .skyline {isolation:isolate}
+.skyline .film-start {
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  min-height:48px;
+  padding:12px 22px;
+  border:0;
+  background:var(--acid);
+  color:var(--night);
+  font:700 17px var(--display-face);
+  cursor:pointer;
+}
 .skyline img {display:block}
 .skyline .city-film {
   position:absolute;
@@ -124,6 +137,7 @@
     position:static;width:100%;height:auto;aspect-ratio:1.32;
     mask-image:linear-gradient(transparent,black 16%);
   }
+  .skyline {position:relative;inset:auto}
   .cover-copy,.home-page .studio-hero-copy,.circle-story > div:first-child {padding:27px 6vw 14px}
   .cover .cover-copy h1,.circle-story h2 {font-size:clamp(35px,10.7vw,64px);margin:12px 0}
   .home-page .studio-hero h1 {font-size:15vw;margin:12px 0}
