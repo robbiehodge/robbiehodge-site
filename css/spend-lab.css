@@ -58,3 +58,4 @@
   .lab-inputs input {padding:10px 5px;font-size:16px}
   #reset-spend {align-self:flex-start}
 }
+.lab-print {display:inline-block;color:var(--lime);margin-top:1.25em;text-decoration:underline;text-underline-offset:4px}
