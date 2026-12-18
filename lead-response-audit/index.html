@@ -18,6 +18,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/service-project.css">
+  <link rel="stylesheet" href="/css/lead-switchboard.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,6 +74,24 @@
     <div class="field-note">
       <div class="lesson"><h2>The overnight inquiry</h2><p>A quote request arrives at closing time. By morning, three people have the email. I’d ask each one who owns the callback and where I can see that it happened.</p></div>
     </div>
+
+    <section class="lead-switchboard" id="switchboard" aria-labelledby="switchboard-title" data-route="unassigned">
+      <div class="project-wrap lead-switchboard-intro">
+        <h2 id="switchboard-title">Who calls back?</h2>
+        <p>A customer calls after hours and leaves a voicemail.</p>
+      </div>
+      <div class="lead-switchboard-console">
+        <div class="project-wrap lead-switchboard-panel">
+          <p role="status">Nobody is assigned to call back.</p>
+          <button type="button" hidden>Assign someone to call back</button>
+          <noscript><p>A teammate can be assigned to return the missed call.</p></noscript>
+        </div>
+        <picture class="lead-switchboard-art" aria-hidden="true">
+          <source media="(max-width: 600px)" srcset="/images/services/lead-switchboard-720.webp">
+          <img src="/images/services/lead-switchboard-1440.webp" alt="" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </section>
 
     <section class="project-section project-review" aria-labelledby="review-title">
       <div class="project-wrap">
@@ -149,5 +168,6 @@
   <!-- Overjaw lead widget -->
   <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
   <script src="/js/site.js" defer></script>
+  <script src="/js/lead-switchboard.js" defer></script>
 </body>
 </html>
