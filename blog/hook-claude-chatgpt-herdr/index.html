@@ -161,6 +161,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 .post-pull p{margin:0}
 </style>
   <link rel="stylesheet" href="/css/site.css">
+<script defer src="/js/analytics.js"></script>
 </head>
 <body>
 <div id="progressBar"></div>
@@ -258,8 +259,6 @@ window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop
 const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 </script>
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-9CPX0MFSJN"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9CPX0MFSJN');gtag('event','page_view',{page_title:'Hook Claude and ChatGPT Into Grok Bot',page_location:window.location.href});</script>
 
 <script src="/js/site.js" defer></script>
 <script src="/js/cal-popup.js"></script>
