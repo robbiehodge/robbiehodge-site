@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-commerce Profit Calculator | Break-even CAC and ROAS</title>
+<meta name="description" content="Calculate how much you can spend to acquire a first order after discounts, fulfillment, fees and returns. See break-even ROAS and profit after ads.">
+<link rel="canonical" href="https://robbiehodge.com/ecommerce-profit-calculator/">
+<meta property="og:title" content="E-commerce Profit Calculator | Break-even CAC and ROAS"><meta property="og:description" content="Calculate how much you can spend to acquire a first order after discounts, fulfillment, fees and returns. See break-even ROAS and profit after ads.">
+<meta property="og:url" content="https://robbiehodge.com/ecommerce-profit-calculator/"><meta property="og:image" content="https://robbiehodge.com/og-image.jpg">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/site.css">
+<link rel="stylesheet" href="/css/buyer-tools.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://robbiehodge.com/ecommerce-profit-calculator/", "name": "E-commerce Profit Calculator | Break-even CAC and ROAS", "description": "Calculate how much you can spend to acquire a first order after discounts, fulfillment, fees and returns. See break-even ROAS and profit after ads.", "author": {"@type": "Person", "name": "Robbie Hodge", "url": "https://robbiehodge.com/about/"}}</script>
+<script defer src="/js/analytics.js"></script>
+<script defer src="/js/buyer-tools.js"></script>
+</head>
+<body>
+  <nav id="nav" class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+    <ul class="nav-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#results">Results</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#how">How I Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="/#contact" class="nav-cta">Work Together</a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">&#9776;</button>
+    </div>
+  </nav>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="/services/">Services</a>
+    <a href="/#results">Results</a>
+    <a href="/#about">About</a>
+    <a href="/#how">How I Work</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact" class="drawer-cta">Work Together</a>
+  </div>
+  <main class="desk">
+<header><p class="eyebrow">Charlotte · E-commerce / 01</p><h1>What can you spend<br>to <em>win an order?</em></h1><p>I start with the money left after you ship the box. Try a $100 order, then replace the example with your own costs in US dollars.</p></header>
+
+<section class="board" id="profit">
+<div><h2>One new customer</h2>
+<label>Order after discounts, excluding tax ($)<input type="number" min="0" max="999999999" step="0.01" id="price" value="100" placeholder="Enter amount" inputmode="decimal" required></label>
+<label>Product cost ($)<input type="number" min="0" max="999999999" step="0.01" id="cost" value="40" placeholder="Enter amount" inputmode="decimal" required></label>
+<label>Packing and net shipping ($)<input type="number" min="0" max="999999999" step="0.01" id="shipping" value="10" placeholder="Enter amount" inputmode="decimal" required></label>
+<label>Payment fees and expected return costs ($)<input type="number" min="0" max="999999999" step="0.01" id="fees" value="5" placeholder="Enter amount" inputmode="decimal" required></label>
+<label>Ad spend per new customer ($)<input type="number" min="0" max="999999999" step="0.01" id="ads" value="30" placeholder="Enter amount" inputmode="decimal" required></label>
+<button type="button" id="reset">Reset example</button></div>
+<div class="readout" aria-live="polite">
+<p class="eyebrow">Left after ads · first order</p><strong id="net">$15.00</strong>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<p id="legend">Costs $55 · Ads $30 · Left $15</p>
+<dl><dt>Break-even acquisition cost</dt><dd id="cap">$45.00</dd><dt>Break-even return on ad spend</dt><dd id="roas">2.22×</dd></dl>
+<p id="note">You have $15 left to cover overhead and profit.</p></div></section>
+<noscript>The example is shown above. Enable JavaScript to change the inputs.</noscript>
+<section><h2>Try the 20% off sale.</h2><p>Change the $100 order to $80 and leave the other costs alone. Your $15 contribution becomes a $5 loss. Even with a 2.67× return on ad spend, you’re paying to ship each new customer a box.</p>
+<p>I subtract product, fulfillment, payment and return costs from the order to get the most you can pay for a customer before overhead. Divide order revenue by that amount for break-even ROAS. I leave repeat purchases out until we know how often customers come back.</p>
+<p>Use ad spend divided by new customers for the last field. Include only the shipping you cover. All calculations stay in this tab.</p></section>
+<section class="invite"><h2>Want me to check the math on your next promotion?</h2><a class="write" href="/#contact">Send a message ↗</a> <a href="/ecommerce-marketing-charlotte/">E-commerce marketing →</a></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-logo">Robbie Hodge</div>
+    <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+    <ul class="footer-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </footer>
+  <!-- Overjaw lead widget -->
+  <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>
