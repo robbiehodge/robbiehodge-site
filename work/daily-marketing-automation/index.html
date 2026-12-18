@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Daily Marketing Automation | Robbie Hodge</title>
-  <meta name="description" content="Every morning I review ad spend, keywords, impressions, click-through rates, conversions, and what needs fixing across the accounts I manage.">
+  <title>Ad Waste Calculator &amp; Daily Marketing Automation | Robbie Hodge</title>
+  <meta name="description" content="Try my ad waste calculator, review three sample searches and see how I use a daily marketing report to decide which clicks to stop paying for.">
   <link rel="canonical" href="https://robbiehodge.com/work/daily-marketing-automation/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="The Morning Report | Robbie Hodge">
@@ -20,6 +20,8 @@
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/work-morning-report.css">
   <link rel="stylesheet" href="/css/editorial.css">
+  <link rel="stylesheet" href="/css/spend-lab.css">
+  <script defer src="/js/spend-lab.js"></script>
 </head>
 <body>
   <nav id="nav" class="site-nav" aria-label="Main navigation">
@@ -51,7 +53,7 @@
         <p class="morning-label">Daily marketing automation</p>
         <h1 id="morning-title">The morning<br><em>report.</em></h1>
         <p class="morning-deck">Every ad account I manage lands in my inbox each morning. I can see yesterday’s spend, the searches that brought in customers and the clicks I’d rather never pay for again.</p>
-        <a class="morning-button" href="#report">See what’s in the report <span aria-hidden="true">↓</span></a>
+        <a class="morning-button" href="#calculator">Try the ad waste calculator <span aria-hidden="true">↓</span></a>
       </div>
       <img class="morning-hero-image"
            src="/images/work/morning-report-1440.webp"
@@ -88,6 +90,59 @@
           </div>
         </dl>
       </div>
+    </section>
+
+    <section class="spend-lab" id="lab" aria-labelledby="lab-title">
+      <div class="lab-intro">
+        <p class="lab-tag">01 / Morning review &nbsp; · &nbsp; Fictional data</p>
+        <h2 id="lab-title">Which click would<br>you cut?</h2>
+        <p>Three searches. No recorded sales. I’d only flag one as wasted spend. Open each report line to see what happened after the click.</p>
+      </div>
+      <div class="lab-ledger">
+        <p class="lab-tag">Charlotte &nbsp; / &nbsp; HVAC repair &nbsp; / &nbsp; Yesterday</p>
+        <details>
+          <summary>“AC repair jobs” <span>$24</span></summary>
+          <p><strong>Exclude the exact search.</strong> The caller wanted a technician job. I’d review that full phrase for an exclusion. Blocking “jobs” everywhere could cut out a real customer.</p>
+        </details>
+        <details>
+          <summary>“AC repair today” <span>$38</span></summary>
+          <p><strong>Check the tracking.</strong> The phone rang, but the conversion column is missing. I’d match the call to the booking log before touching the bid.</p>
+        </details>
+        <details>
+          <summary>“AC repair estimate” <span>$18</span></summary>
+          <p><strong>Follow the invoice.</strong> A homeowner booked a visit. I’d keep the search and check the final payment before giving the ad credit for revenue.</p>
+        </details>
+        <p class="lab-total">Three clicks <strong>$80</strong></p>
+      </div>
+      <div class="lab-calculator" id="calculator">
+        <div>
+          <p class="lab-tag">02 / Ad waste calculator</p>
+          <h2>What’s it costing you?</h2>
+          <p>Start with one month of search ads. Count only clicks you’ve checked and confirmed were irrelevant. A click without a sale can still be a good lead.</p>
+          <div class="lab-inputs">
+            <label>Monthly spend ($)<input id="monthly" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="3000" required></label>
+            <label>Irrelevant clicks<input id="clicks" type="number" inputmode="numeric" min="0" max="9999999" step="1" value="12" required></label>
+            <label>Avg. cost per irrelevant click ($)<input id="cost" type="number" inputmode="decimal" min="0" max="999999999" step="0.01" value="24" required></label>
+          </div>
+          <button type="button" id="reset-spend">Reset example</button>
+        </div>
+        <div class="lab-output">
+          <p class="lab-tag" id="result-label">Example estimate</p>
+          <div role="status" aria-atomic="true">
+            <p id="lab-error" hidden></p>
+            <div id="lab-figures">
+              <strong id="amount">$288</strong>
+              <p>Estimated monthly spend on irrelevant clicks</p>
+              <div class="lab-bar" aria-hidden="true"><div id="lab-fill"></div></div>
+              <p><b id="share">9.6%</b> of your monthly budget</p>
+              <p><b id="annual">$3,456</b> over a year at the same rate</p>
+            </div>
+          </div>
+          <p class="lab-fine">I multiply the irrelevant clicks by their average cost. This estimates past spend. Actual savings depend on what you change and what the next clicks cost.</p>
+        </div>
+      </div>
+      <noscript><p>The figures show a fixed example. Enable JavaScript to change the numbers.</p></noscript>
+      <p class="lab-next">I can <a href="/ai-implementation-charlotte/">build your morning report</a>, <a href="/ai-training-charlotte/">train your team to review it</a> or <a href="/ppc-management-charlotte/">manage your ads</a>.</p>
     </section>
 
     <section class="morning-actions" aria-labelledby="actions-title">
