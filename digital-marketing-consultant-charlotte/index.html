@@ -224,6 +224,7 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 </style>
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/editorial.css">
+<script defer src="/js/analytics.js"></script>
 </head>
 <body>
 <div id="progressBar"></div>
@@ -387,8 +388,6 @@ window.addEventListener('scroll',function(){var s=document.documentElement.scrol
 var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
 document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9CPX0MFSJN"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9CPX0MFSJN');gtag('event','page_view',{page_title:'Digital Marketing Consultant Charlotte NC',page_location:window.location.href});</script>
 <!-- Overjaw lead widget -->
 <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
 <script src="/js/site.js" defer></script>
