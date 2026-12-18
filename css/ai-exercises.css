@@ -1,0 +1,42 @@
+.lesson details summary {
+  cursor: pointer;
+  padding: .8rem 1rem;
+  background: var(--night);
+  color: var(--acid);
+  font: 700 1rem/1.4 "DM Sans", sans-serif;
+}
+.lesson details summary:hover,
+.lesson details[open] summary {
+  background: var(--acid);
+  color: var(--night);
+}
+.lesson details summary:focus-visible {
+  outline: 3px solid var(--night);
+  outline-offset: 4px;
+}
+.field-note .lesson details p {
+  margin: .85rem 0 0;
+  font: inherit;
+  letter-spacing: normal;
+  color: var(--night);
+}
+.ai-steps p + p { margin-top: 1rem; }
+.ai-steps a { text-underline-offset: .2em; }
+.ai-process h2, .ai-process h3 {
+  font-family: var(--display-face);
+  font-weight: 700;
+  letter-spacing: -.04em;
+}
+.ai-process h3 { font-size: clamp(25px, 2.4vw, 32px); color: var(--ivory); }
+.ai-steps { counter-reset: offer; }
+.ai-steps > div { display: flex; flex-direction: column; counter-increment: offer; }
+.ai-steps > div::before {
+  content: "0" counter(offer);
+  color: var(--acid);
+  font: 700 14px/1 monospace;
+  margin-bottom: 1.25rem;
+}
+.ai-steps p:last-child { margin-top: auto; padding-top: 1.5rem; }
+.ai-steps a { color: var(--acid); }
+.ai-steps a:hover { color: var(--ivory); }
+.offer-proof p + p { margin-top: 1rem; }
