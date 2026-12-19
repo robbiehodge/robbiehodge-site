@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Opportunity Calculator for Business | Robbie Hodge</title>
+  <meta name="description" content="Estimate weekly time recovered, annual labor value and a first AI pilot for your team. Adjust hours, labor costs and the time you expect to save.">
+  <link rel="canonical" href="https://robbiehodge.com/ai-opportunity-calculator/">
+  <meta property="og:title" content="AI Opportunity Calculator for Business">
+  <meta property="og:description" content="Estimate weekly time recovered, annual labor value and a first AI pilot for your team. Adjust hours, labor costs and the time you expect to save.">
+  <meta property="og:url" content="https://robbiehodge.com/ai-opportunity-calculator/">
+  <meta property="og:image" content="https://robbiehodge.com/og-image.jpg">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/opportunity.css">
+  <script type="application/ld+json">{
+  "name": "AI Opportunity Calculator for Business",
+  "description": "Estimate weekly time recovered, annual labor value and a first AI pilot for your team. Adjust hours, labor costs and the time you expect to save.",
+  "url": "https://robbiehodge.com/ai-opportunity-calculator/",
+  "provider": {
+    "@type": "Person",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com/about/"
+  },
+  "areaServed": "Charlotte, NC",
+  "@context": "https://schema.org",
+  "@type": "WebPage"
+}</script>
+  <script defer src="/js/analytics.js"></script>
+  <script defer src="/js/opportunity.js"></script>
+</head>
+<body>
+  <nav id="nav" class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+    <ul class="nav-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#results">Results</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#how">How I Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="/#contact" class="nav-cta">Work Together</a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">&#9776;</button>
+    </div>
+  </nav>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="/services/">Services</a>
+    <a href="/#results">Results</a>
+    <a href="/#about">About</a>
+    <a href="/#how">How I Work</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact" class="drawer-cta">Work Together</a>
+  </div>
+  <main class="op">
+<header class="op-intro">
+<canvas data-variant="0" aria-hidden="true"></canvas>
+<div><a class="op-tag" href="/ai-consulting-charlotte/">AI opportunity calculator</a>
+<h1>What could AI take <em>off your plate?</em></h1>
+<p>Start with a sample week. Change the hours and see which job could give your team the most time back.</p></div></header><section class="op-tool">
+<div><h2 id="inputs">Model your week</h2>
+<a class="op-jump" href="#estimate">View estimate ↓</a>
+<label>Example industry<select id="industry"><option>Home services</option><option>B2B sales</option><option>E-commerce</option><option>Professional services</option><option>Other</option></select></label>
+<p>Changing industry replaces the sample hours below. These are illustrations, not industry averages.</p>
+<label>People doing this work<input id="people" type="number" min="1" max="10000" required value="3"></label>
+<label>Hourly labor cost per person ($)<input id="rate" type="number" min="0" max="100000" step="0.01" required value="40"></label>
+<fieldset><legend>Hours per person each week</legend><label>Lead response<input id="task0" type="number" required min="0" max="168" step="0.01" value="3"></label><label>Emails and proposals<input id="task1" type="number" required min="0" max="168" step="0.01" value="4"></label><label>CRM updates<input id="task2" type="number" required min="0" max="168" step="0.01" value="2"></label><label>Advertising reviews<input id="task3" type="number" required min="0" max="168" step="0.01" value="1"></label><label>Reports<input id="task4" type="number" required min="0" max="168" step="0.01" value="2"></label><label>Customer support<input id="task5" type="number" required min="0" max="168" step="0.01" value="2"></label></fieldset>
+<label for="share">Time recovered after human review</label>
+<input id="share" type="range" min="0" max="100" value="25"><output for="share" id="percent">25%</output>
+<p>Use your own estimate. Count each hour once and include the time it takes to check the output.</p>
+<button id="reset" type="button">Reset sample week</button></div>
+<div id="estimate" class="op-result" aria-live="polite" aria-atomic="true">
+<p class="op-tag">Potential across all tasks</p>
+<strong id="hours">10.5 hours/week</strong>
+<div class="meter" aria-hidden="true"></div>
+<p id="annual">$21,840 of annual labor capacity</p>
+<h3 id="best">First pilot · Emails and proposals</h3>
+<p id="idea">Prepare an estimate from approved notes. Have the estimator check every price.</p>
+<p id="pilot"></p>
+<a class="op-jump" href="#inputs">Adjust inputs ↑</a>
+<a href="/ai-readiness-assessment-charlotte/">Plan a $1,000 assessment →</a>
+</div></section>
+<noscript>Enable JavaScript to change the example calculation.</noscript>
+<section class="op-copy"><h2>How I’d check the estimate</h2><div>
+<p>Multiply hours per person by team size and the percentage you expect to recover. I use 52 weeks and your hourly cost to estimate the value of that time. Your payroll may stay exactly the same. Software, implementation and support costs are separate.</p>
+<p>The first pilot uses the largest time commitment. I’d time the job before and after on a small batch. A single build starts at $2,500 and typically takes 1–3 days. I credit the $1,000 assessment toward it. Optional reviews and improvements start at $1,500 a month.</p>
+<p>The calculator runs in your browser. Send me the task name and your rough weekly hours if you’d like a second opinion.</p></div></section><section class="op-end"><h2>Which hours would you want back?</h2>
+<a class="op-btn" href="/#contact">Send a message ↗</a>
+<a href="/ai-automation-charlotte/">Explore AI automation →</a></section>
+</main>
+<footer class="site-footer">
+    <div class="footer-logo">Robbie Hodge</div>
+    <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+    <ul class="footer-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </footer>
+  <!-- Overjaw lead widget -->
+  <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>
