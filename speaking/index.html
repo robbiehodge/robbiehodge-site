@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="canonical" href="https://robbiehodge.com/speaking/">
+  <title>Speaking &amp; Media | Robbie Hodge, Charlotte, NC</title>
+  <meta name="description" content="Three hands-on talks from Charlotte fractional CMO Robbie Hodge about paid search, AI workflows and the handoff from marketing to sales.">
+  <link rel="icon" href="/favicon.svg">
+  <style>
+    :root { --pine:#0b211b; --ink:#101d18; --paper:#f6f4e9; --lime:#ceff68; --rule:#a7b4a9; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--pine); color:var(--paper); font:1.1rem/1.55 system-ui,sans-serif }
+    h1,h2,h3,p,figure { margin:0 }
+    h1,h2,h3 { font-weight:600; letter-spacing:-.055em; line-height:1.03; text-wrap:balance }
+    h1 { font-size:clamp(3rem,6.4vw,6.6rem); margin:24px 0 }
+    h2 { font-size:clamp(2.4rem,5vw,5rem) }
+    h3 { font-size:clamp(1.9rem,3.2vw,3.45rem) }
+    em { font:italic 1.08em/1 Georgia,serif; color:var(--lime) }
+    a { color:inherit; text-underline-offset:.24em; text-decoration-thickness:1px }
+    a:hover { text-decoration-thickness:3px }
+    :focus-visible { outline:3px solid #178dfb; outline-offset:5px }
+    .skip { position:absolute; top:-10rem; left:12px; padding:10px; background:var(--paper); color:var(--ink); z-index:1 }
+    .skip:focus { top:12px }
+    .wrap { width:min(88%,1280px); margin:auto }
+    nav,footer { display:flex; gap:24px; align-items:center; padding:22px 0; font-size:1rem }
+    .name { font:1.6rem Georgia,serif; margin-right:auto; text-decoration:none }
+    nav { border-bottom:1px solid #ffffff40 }
+    .label { font:600 .8rem/1.5 ui-monospace,monospace; text-transform:uppercase; letter-spacing:.11em }
+    .hero { display:grid; grid-template-columns:1.12fr 1fr; align-items:center; gap:6%; padding:clamp(40px,6vw,90px) 0 }
+    .hero .label,.bio .label { color:var(--lime) }
+    .hero p:not(.label) { max-width:40ch; color:#e0e7de; font-size:clamp(1.08rem,1.5vw,1.35rem) }
+    .button { display:inline-block; background:var(--lime); color:var(--ink); border-radius:2rem; padding:13px 23px; font-weight:650; text-decoration:none; margin-top:28px }
+    .button:hover { background:var(--paper) }
+    img { display:block; width:100%; height:auto }
+    figure { position:relative }
+    figure img { aspect-ratio:1/1; object-fit:cover; object-position:center 36%; border-radius:50% 50% 4px 4px }
+    figcaption { display:flex; align-items:center; gap:12px; padding-top:14px }
+    figcaption::before { content:""; width:32px; height:10px; background:repeating-linear-gradient(110deg,var(--lime) 0 3px,transparent 3px 6px) }
+    .program { background:var(--paper); color:var(--ink); padding:clamp(44px,6vw,84px) 0 }
+    .program h2 { margin:14px 0 36px }
+    article { border-top:1px solid var(--rule); display:grid; grid-template-columns:36% 1fr; gap:6%; align-items:start; padding:clamp(32px,5vw,72px) 0 }
+    article:last-child { padding-bottom:0 }
+    article img { aspect-ratio:3/2; object-fit:cover; border-radius:4px }
+    article .label { color:#365c4c; margin-bottom:14px }
+    article p:not(.label),.bio p:not(.label) { max-width:60ch; margin:18px 0 }
+    details { border-block:1px solid var(--rule); margin:20px 0 }
+    summary { font-weight:650; padding:14px 0; cursor:pointer }
+    summary::marker { color:#2e644c }
+    details[open] summary { padding-bottom:0 }
+    .bio { padding:clamp(48px,7vw,100px) 0; display:grid; grid-template-columns:36% 1fr; gap:6% }
+    .bio h2 { margin-top:16px }
+    .bio p:not(.label) { margin-top:0 }
+    .links { display:flex; gap:16px 28px; flex-wrap:wrap }
+    .ask { border-top:1px solid #ffffff40; padding:52px 0 }
+    .ask p { max-width:55ch; margin-top:16px }
+    footer { border-top:1px solid #ffffff40; padding-bottom:50px }
+    @media(max-width:760px){
+      body { font-size:1.02rem }
+      .hero,article,.bio { grid-template-columns:1fr; gap:26px }
+      .hero h1 { font-size:clamp(2.8rem,11.5vw,5rem); margin:18px 0 }
+      figure { max-width:430px }
+      .name { font-size:1.18rem }
+      nav,footer { gap:14px; font-size:.94rem; flex-wrap:wrap }
+      nav a,footer a { padding:9px 0 }
+      nav { padding:10px 0 }
+      .links { flex-direction:column; align-items:start }
+      .label { font-size:.74rem }
+      h3 { font-size:clamp(1.8rem,7.4vw,2.8rem) }
+    }
+    @media(max-width:370px){
+      nav { gap:10px; font-size:.84rem }
+      nav .name { font-size:1rem }
+      nav.wrap { width:92% }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <nav class="wrap" aria-label="Primary">
+    <a class="name" href="/">Robbie Hodge</a>
+    <a href="#talks">Talks</a>
+    <a href="#media">Media</a>
+    <a href="#inquiries">Contact</a>
+  </nav>
+  <main id="main" tabindex="-1">
+    <header class="hero wrap">
+      <div>
+        <p class="label">Speaking &amp; media / Charlotte, NC</p>
+        <h1>I bring the<br><em>actual work.</em></h1>
+        <p>Imagine spending $80 on three clicks. The report shows zero sales. Which click would you stop paying for?</p>
+        <p style="margin-top:16px">That’s how I’d open a talk. Put the numbers on screen, let the room vote, then show what happened when the phone rang.</p>
+        <a class="button" href="#talks">Explore the talks ↓</a>
+      </div>
+      <figure>
+        <img src="/images/robbie-hodge.jpg" alt="Robbie Hodge" fetchpriority="high">
+        <figcaption class="label">Robbie Hodge / Fractional CMO</figcaption>
+      </figure>
+    </header>
+    <section id="talks" class="program" aria-labelledby="topics">
+      <div class="wrap">
+        <p class="label">The presentations</p>
+        <h2 id="topics">Three decisions I’d put to the room.</h2>
+        <article>
+          <img src="/images/work/morning-report-720.webp" srcset="/images/work/morning-report-720.webp 720w, /images/work/morning-report-1440.webp 1440w" sizes="(max-width:760px) 88vw, 32vw" alt="" loading="lazy">
+          <div>
+            <p class="label">01 / Paid search</p>
+            <h3>Which Click Would You Cut?</h3>
+            <p>I’ll walk through a fictional Charlotte HVAC account using the same questions I ask when I open my morning ad reports. Three searches brought in a job seeker, a call with missing tracking data and a homeowner who booked a visit.</p>
+            <details>
+              <summary>How the vote works</summary>
+              <p>First, vote with just the search terms and prices. Then read the call notes and vote again. I’d flag the exact job search for exclusion, check the tracking on the second call and wait for the invoice on the third.</p>
+              <p>The takeaway is a three-question check for tomorrow morning. Did we reach the right person? Did we record the call? Did the job get paid?</p>
+            </details>
+            <a href="/work/daily-marketing-automation/#lab">Try the $80 exercise →</a>
+          </div>
+        </article>
+        <article>
+          <img src="/images/ai-workbench-720.webp" srcset="/images/ai-workbench-720.webp 720w, /images/ai-workbench-1120.webp 1120w" sizes="(max-width:760px) 88vw, 32vw" alt="" loading="lazy">
+          <div>
+            <p class="label">02 / AI and automation</p>
+            <h3>How I’d Build a Marketing Department With AI</h3>
+            <p>Every morning I get a report for each advertising client I manage. It shows the searches, ads, clicks and conversions. I’ll use that routine to show where a team can automate the work and where I still want a person making the call.</p>
+            <details>
+              <summary>What happens when a column disappears?</summary>
+              <p>We’ll take the conversion column out of a sample report and look at a draft recommendation to cut spending. An empty column can mean the data never arrived. Who checks it before anyone touches the budget?</p>
+              <p>We’ll write down the three things I want in a pilot. Which inputs have to be present, what stops the workflow and who approves the next step?</p>
+            </details>
+            <a href="/ai-implementation-charlotte/#proof-title">See how I test a workflow →</a>
+          </div>
+        </article>
+        <article>
+          <img src="/images/work/lead-follow-up-720.webp" srcset="/images/work/lead-follow-up-720.webp 720w, /images/work/lead-follow-up-1440.webp 1440w" sizes="(max-width:760px) 88vw, 32vw" alt="" loading="lazy">
+          <div>
+            <p class="label">03 / Marketing and sales</p>
+            <h3>You Paid for the Lead. Now What?</h3>
+            <p>I connected Apollo to HubSpot and tested the handoff with 25 new contacts. I’ll show what I checked before the first follow-up was due, including who owned the record and whether the person had already reached out.</p>
+            <details>
+              <summary>Should the email still go out?</summary>
+              <p>Imagine someone fills out the form during the 24-hour wait. We’ll trace that record, keep the original owner and skip the automated nudge. Then we’ll run the same contact through a second time to see where duplicate enrollment should stop.</p>
+              <p>The pilot verified that eligible contacts reached the waiting step. The exercise shows what to check next.</p>
+            </details>
+            <a href="/work/lead-follow-up-automation/#workflow">Walk through the handoff →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="media" class="bio wrap" aria-labelledby="bio-title">
+      <div>
+        <p class="label">For hosts and editors</p>
+        <h2 id="bio-title">Short bio</h2>
+      </div>
+      <div>
+        <p>Robbie Hodge is a fractional CMO and marketing consultant in Charlotte, North Carolina. He manages paid advertising, builds AI workflows and trains teams to check the results. His work spans B2B companies, online retailers and service businesses.</p>
+        <div class="links">
+          <a href="/images/robbie-hodge.jpg" download="Robbie-Hodge.jpg">Download headshot (JPG)</a>
+          <a href="/about/">More about me →</a>
+        </div>
+      </div>
+    </section>
+    <section id="inquiries" class="ask wrap" aria-labelledby="inquiry-title">
+      <h2 id="inquiry-title">What’s your audience <em>working on?</em></h2>
+      <p>For a talk or an interview, tell me who it’s for, what decision they’re facing and any dates or editorial deadlines you have in mind.</p>
+      <a href="/#contact" class="button">Send a message →</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="name" href="/">Robbie Hodge</a>
+    <a href="/services/">Services</a>
+    <a href="/blog/">Blog</a>
+  </footer>
+</body>
+</html>
