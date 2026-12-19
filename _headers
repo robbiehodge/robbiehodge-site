@@ -1,0 +1,8 @@
+# Netlify applies these rules to static responses. Proxies and functions set their own headers.
+# The production edge already sends Strict-Transport-Security: max-age=31536000.
+# CSP is report-only without a reporting endpoint. Inline scripts and styles are used by the site.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://assets.apollo.io https://d-code.liadm.com https://cdn.overjaw.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com https://cdn.overjaw.com https://*.liadm.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://*.google.com https://aplo-evnt.com https://*.liadm.com https://cdn.overjaw.com https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com https://app.netlify.com; media-src 'self' https://cdn.overjaw.com;
