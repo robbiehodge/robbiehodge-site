@@ -25,7 +25,7 @@
   <url><loc>https://robbiehodge.com/ecommerce-email-marketing-charlotte/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://robbiehodge.com/work/daily-marketing-automation/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://robbiehodge.com/work/youtube-dtc/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://robbiehodge.com/blog/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://robbiehodge.com/blog/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://robbiehodge.com/blog/apollo-hubspot-outbound-stack/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://robbiehodge.com/blog/live-chat-intaker-lead-generation/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
@@ -72,6 +72,12 @@
   </url>
   <url>
     <loc>https://robbiehodge.com/blog/built-my-own-esp/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://robbiehodge.com/blog/driveway-camera-trash-bin-watcher/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
