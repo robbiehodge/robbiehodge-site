@@ -28,6 +28,8 @@
 }</script>
   <script defer src="/js/analytics.js"></script>
   <script defer src="/js/opportunity.js"></script>
+  <script defer src="/js/readiness.js"></script>
+  <link rel="stylesheet" href="/css/readiness.css">
 </head>
 <body>
   <nav id="nav" class="site-nav" aria-label="Main navigation">
@@ -57,12 +59,26 @@
 <canvas data-variant="5" aria-hidden="true"></canvas>
 <div><a class="op-tag" href="/ai-consulting-charlotte/">AI Readiness Assessment · Charlotte</a>
 <h1>Is it worth <em>building?</em></h1>
-<p>For $1,000, I’ll review one process, recommend a pilot and write down how we’ll measure it. I credit the full fee toward the build if you hire me to do it.</p></div></header><section class="op-demo"><div><p class="op-tag">Try a decision / Illustrative example</p><h2>Could we automate quote follow-up?</h2></div><div>
+<p>For $1,000, I’ll review one process, recommend a pilot and write down how we’ll measure it. I credit the full fee toward the build if you hire me to do it.</p></div></header>
+<section class="op-demo" id="check" hidden>
+<div><p class="op-tag">Free self-check / One workflow</p>
+<h2>Would I automate this?</h2>
+<p>Pick one task, like <a href="/marketing-automation-consultant-charlotte/">following up on quotes</a>. Give it one point for each yes. Even a high score needs a reliable record and a person to catch mistakes.</p>
+<p>This is a starting point. Your answers stay in this browser. No email required.</p></div>
+<div><label>Does this task take time every week?<select><option value="">Choose</option><option value="1">Yes</option><option value="0">No or unsure</option></select></label>
+<label>Do people follow the same steps most of the time?<select><option value="">Choose</option><option value="1">Yes</option><option value="0">No or unsure</option></select></label>
+<label>Is there one reliable place to check the latest information?<select><option value="">Choose</option><option value="1">Yes</option><option value="0">No or unsure</option></select></label>
+<label>Can someone review mistakes before a customer is affected?<select><option value="">Choose</option><option value="1">Yes</option><option value="0">No or unsure</option></select></label>
+<label>Can you measure time or errors before and after a test?<select><option value="">Choose</option><option value="1">Yes</option><option value="0">No or unsure</option></select></label>
+<div class="readout" role="status" aria-atomic="true">
+<strong></strong><p></p></div>
+<button type="button">Start over</button></div></section>
+<section class="op-demo"><div><p class="op-tag">Try a decision / Illustrative example</p><h2>Could we automate quote follow-up?</h2></div><div>
 <details name="decision" open><summary>Ready · Every quote has an owner</summary><p>Use a small sample of closed quotes. Compare a draft against the actual follow-up, check whether the owner is correct and record minutes spent editing.</p></details>
 <details name="decision" ><summary>Fix first · Status lives in two places</summary><p>Agree on which system decides whether a quote is still open. Until that’s clear, the workflow could chase customers who already signed.</p></details>
 <details name="decision" ><summary>Skip it · Only one quote a month</summary><p>A calendar reminder may solve the problem. I’d look for a more frequent task before spending money to build a connection.</p></details>
 </div></section>
-<section class="op-copy"><h2>What you get in writing</h2><div><p>Bring a sanitized example, a rough weekly count and the person who handles exceptions. I’ll map the steps, identify the source of truth and mark the decisions that need approval. The plan names a pilot owner, a baseline and a reason to stop.</p><p>For example, we could compare ten drafts with ten manual replies and count corrections and review time. A faster draft that sends a wrong price fails the test. If the build quote is $2,500, the $1,000 assessment leaves $1,500 to pay.</p>
+<section class="op-copy"><h2>What my $1,000 assessment covers</h2><div><p>Bring a sanitized example, a rough weekly count and the person who handles exceptions. I’ll map the steps, identify the source of truth and mark the decisions that need approval. The plan names a pilot owner, a baseline and a reason to stop.</p><p>For example, we could compare ten drafts with ten manual replies and count corrections and review time. A faster draft that sends a wrong price fails the test. If the build quote is $2,500, the $1,000 assessment leaves $1,500 to pay.</p>
 <a href="/ai-implementation-charlotte/">See how I build and hand off a pilot →</a></div></section><section class="op-end"><h2>Which process should we put to the test?</h2>
 <a class="op-btn" href="/#contact">Send a message ↗</a>
 <a href="/ai-opportunity-calculator/">Estimate your time back →</a></section>
