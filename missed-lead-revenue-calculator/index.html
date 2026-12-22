@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missed Lead Revenue Calculator | Robbie Hodge</title>
+  <meta name="description" content="Estimate potential monthly sales from recovering missed calls, live chats and forms. Change the number of missed leads, recovery rate, close rate and average sale.">
+  <link rel="canonical" href="https://robbiehodge.com/missed-lead-revenue-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Missed Lead Revenue Calculator | Robbie Hodge">
+  <meta property="og:description" content="Estimate potential monthly sales from recovering missed calls, live chats and forms. Change the number of missed leads, recovery rate, close rate and average sale.">
+  <meta property="og:url" content="https://robbiehodge.com/missed-lead-revenue-calculator/">
+  <meta property="og:image" content="https://robbiehodge.com/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Cormorant+Garamond:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/buyer-tools.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Missed Lead Revenue Calculator",
+  "description": "Estimate potential monthly sales from recovering missed calls, live chats and forms. Change the number of missed leads, recovery rate, close rate and average sale.",
+  "url": "https://robbiehodge.com/missed-lead-revenue-calculator/",
+  "author": {
+    "@type": "Person",
+    "@id": "https://robbiehodge.com/#robbie-hodge",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com/"
+  }
+}
+  </script>
+  <link rel="stylesheet" href="/css/missed-leads.css">
+  <script defer src="/js/missed-leads.js"></script>
+<script defer src="/js/analytics.js"></script>
+</head>
+<body>
+  <nav id="nav" class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+    <ul class="nav-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#results">Results</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#how">How I Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="/#contact" class="nav-cta">Work Together</a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">&#9776;</button>
+    </div>
+  </nav>
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="/services/">Services</a>
+    <a href="/#results">Results</a>
+    <a href="/#about">About</a>
+    <a href="/#how">How I Work</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact" class="drawer-cta">Work Together</a>
+  </div>
+  <main class="desk missed">
+    <header>
+      <p class="eyebrow">Missed lead revenue calculator</p>
+      <h1>What if someone <em>called back?</em></h1>
+      <p>Count the calls, chats and forms nobody answered last month. How many could you still turn into sales?</p>
+      <a href="#numbers">Run the numbers ↓</a>
+    </header>
+    <section class="board" id="numbers" aria-label="Monthly scenario">
+      <div>
+        <h2>Your missed leads</h2>
+        <p>These are sample numbers. Replace them with your own. Count each prospect once, even if they tried several channels.</p>
+        <label>Unanswered qualified leads per month<input id="missed" type="number" inputmode="numeric" min="0" max="1000000" step="1" required value="40"></label>
+        <label>Share you could reach with follow-up (%)<input id="reach" type="number" inputmode="decimal" min="0" max="100" step="0.01" required value="50"></label>
+        <label>Share of those conversations that close (%)<input id="close" type="number" inputmode="decimal" min="0" max="100" step="0.01" required value="20"></label>
+        <label>Average completed sale ($)<input id="sale" type="number" inputmode="decimal" min="0" max="10000000" step="0.01" required value="750"></label>
+        <button id="reset" type="button">Reset example</button>
+        <a href="#result">See estimate ↓</a>
+      </div>
+      <div class="readout" id="result" aria-live="polite" aria-atomic="true">
+        <p class="eyebrow">Potential monthly revenue</p>
+        <strong id="total">$3,000</strong>
+        <dl>
+          <dt>Missed inquiries</dt><dd id="count">40</dd>
+          <dt>Recovered conversations</dt><dd id="conversations">20</dd>
+          <dt>Expected sales</dt><dd id="wins">4</dd>
+        </dl>
+        <p id="delta">Reach one more person in ten and the model adds $600 a month.</p>
+        <a href="#numbers">Adjust your inputs ↑</a>
+      </div>
+    </section>
+    <noscript>The sample shows 40 missed leads × 50% reached × 20% closed × $750. Enable JavaScript to change the numbers.</noscript>
+    <section>
+      <h2>Would those sales be new?</h2>
+      <p>Some customers call again and buy anyway. Remove those people from your missed count. The estimate assumes the remaining leads would otherwise produce no sales. Use a close rate from similar follow-up calls if you have one.</p>
+      <p>Multiply missed leads by the share you reach, then by the share who buy and the average sale. I keep fractions through the calculation because this is a monthly average. The result is potential gross revenue before costs. It can’t prove what you lost.</p>
+      <p>All calculations run in your browser. No customer names, phone numbers or email addresses are needed.</p>
+    </section>
+    <section>
+      <h2>Check ten conversations.</h2>
+      <p>Pick ten unanswered inquiries. Match each one to a callback, appointment and paid invoice. If the chat says “resolved” but nobody owns the next step, start there.</p>
+      <p><a href="/blog/live-chat-intaker-lead-generation/">Why live chat leads slip away →</a></p>
+      <p><a href="/email-marketing-charlotte/">When to send a follow-up and when to stop →</a></p>
+    </section>
+    <section class="invite"><h2>Where do customers lose you?</h2>
+      <a class="write" href="/#contact">Send a message ↗</a>
+      <a href="/lead-response-audit/">Explore a lead response audit →</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-logo">Robbie Hodge</div>
+    <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+    <ul class="footer-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </footer>
+  <!-- Overjaw lead widget -->
+  <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>
