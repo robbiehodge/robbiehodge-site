@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Do My Store's Newsletters Land in Spam? | Robbie Hodge</title>
+  <meta name="description" content="Store newsletters land in spam because of authentication, shared IPs, stale lists or a hard-to-leave template. Score yours and see what to fix first.">
+  <link rel="canonical" href="https://robbiehodge.com/why-newsletters-land-in-spam/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Why Do My Store's Newsletters Land in Spam?">
+  <meta property="og:description" content="Store newsletters land in spam because of authentication, shared IPs, stale lists or a hard-to-leave template. Score yours and see what to fix first.">
+  <meta property="og:url" content="https://robbiehodge.com/why-newsletters-land-in-spam/">
+  <meta property="og:image" content="https://robbiehodge.com/og-image.jpg">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Cormorant+Garamond:ital,wght@0,400;1,400&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/editorial.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://robbiehodge.com/why-newsletters-land-in-spam/#article",
+        "headline": "Why Do My Store's Newsletters Land in Spam?",
+        "description": "Store newsletters land in spam because of authentication, shared IPs, stale lists or a hard-to-leave template. Score yours and see what to fix first.",
+        "url": "https://robbiehodge.com/why-newsletters-land-in-spam/",
+        "image": "https://robbiehodge.com/og-image.jpg",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "inLanguage": "en-US",
+        "author": {
+          "@type": "Person",
+          "@id": "https://robbiehodge.com/#robbie-hodge",
+          "name": "Robbie Hodge",
+          "url": "https://robbiehodge.com/"
+        },
+        "publisher": {
+          "@id": "https://robbiehodge.com/#robbie-hodge"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://robbiehodge.com/why-newsletters-land-in-spam/"
+        },
+        "about": [
+          "Email deliverability",
+          "eCommerce email marketing"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://robbiehodge.com/why-newsletters-land-in-spam/#faq",
+        "url": "https://robbiehodge.com/why-newsletters-land-in-spam/",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why do my emails go to spam when SPF, DKIM and DMARC all pass?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When those checks pass, they show that your domain authorized the email and that the authenticated domain matches your From address. They don't tell a provider whether people want your email, or how other senders on your IP address behave. On a shared IP pool, someone else's spam complaints can lead to your mail being rejected. In our December 17, 2026 test, the sending domain's authentication records were clean, but 3 of the 5 shared IPs were listed on SpamCop and 2 of the 100 emails bounced with rejections tied to blocklists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Gmail's Promotions tab the same as spam?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Promotions is part of the Gmail inbox, and it's a normal place for a store newsletter. Spam is a separate folder that most people never check. If you're in Promotions, work on the offer and subject line. If you're in spam, work on authentication, reputation and your list."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does it take to warm up a new sending domain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plan on weeks, not days. There's no fixed number, because it depends on your list size and how people respond. Start with your most engaged contacts, and add the next group only when bounces, complaints and delays stay low. Our first Overbolt test went to 100 contacts from a list of about 5,000."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I stop emailing subscribers who haven't engaged in 90 days?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, take them out of your regular newsletters. Send a short reactivation series first, then suppress anyone who doesn't respond. Ninety days is a working cutoff, not a mailbox provider rule, so a store with a longer buying cycle may need more time. Look at clicks and orders as well as opens, because some email apps load images automatically and count as an open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does one-click unsubscribe matter for deliverability?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "When leaving is hard, people hit the spam button instead, and spam complaints hurt your reputation. Gmail also requires one-click unsubscribe on marketing email from bulk senders, meaning those who send close to 5,000 or more messages a day to personal Gmail accounts. Turn off click tracking on opt-out links so a redirect can't get in the way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a dedicated IP to stay out of spam?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. A dedicated IP keeps other senders from affecting you, but you have to send enough email, often enough, to build its reputation yourself. Many smaller stores are better off on a clean shared pool. Check your current IPs against blocklists first, then ask your email platform to move you if they're listed."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://robbiehodge.com/why-newsletters-land-in-spam/#diagnostic",
+        "name": "E-Commerce Email Deliverability and Spam Risk Diagnostic",
+        "url": "https://robbiehodge.com/why-newsletters-land-in-spam/#diagnostic",
+        "description": "Answer 15 questions to get a 0 to 100 deliverability health score and a prioritized list of fixes.",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "author": {
+          "@id": "https://robbiehodge.com/#robbie-hodge"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* Page styles for the deliverability diagnostic. Everything is scoped to .dx. */
+    body{margin:0;overflow-x:clip}
+    .dx{
+      --ink:#0d1f17;--ink-soft:#43534a;--paper:#f4f1e8;--panel:#fffefa;--line:#dcd7c6;--line-strong:#66736a;
+      --pine:#17382b;--low:#1c6843;--moderate:#805300;--high:#ae430f;--critical:#a11d1d;
+      --shadow:0 1px 2px rgba(13,31,23,.05),0 10px 30px -14px rgba(13,31,23,.2);
+      position:relative;z-index:1;font-family:"DM Sans",-apple-system,BlinkMacSystemFont,sans-serif;font-size:17px;line-height:1.6;
+    }
+    .dx *,.dx *::before,.dx *::after{box-sizing:border-box}
+    .dx h2,.dx h3,.dx p,.dx ul,.dx ol,.dx dl,.dx dd,.dx fieldset{margin:0;padding:0}
+    .dx h2,.dx h3{font-family:var(--display-face);font-weight:800;text-wrap:balance}
+    .dx h2{font-size:clamp(32px,3.6vw,54px);line-height:1.04;letter-spacing:-.04em}
+    .dx h3{font-size:21px;line-height:1.25;letter-spacing:-.02em}
+    .dx p{text-wrap:pretty}
+    .dx-wrap{width:100%;max-width:1330px;margin-inline:auto}
+    .dx-band{padding:clamp(48px,6vw,92px) 6vw;background:var(--paper);color:var(--ink)}
+    .dx-band a:not(.dx-btn){color:#1b5138;font-weight:500;text-underline-offset:4px}
+    .dx-dark{background:var(--night);color:var(--ivory)}
+    .dx-dark a:not(.dx-btn){color:var(--acid)}
+    .dx-lead{max-width:62ch;margin-top:16px!important;color:var(--ink-soft);font-size:19px}
+    .dx-dark .dx-lead,.dx-dark .dx-prose p{color:#d9ded5}
+    .dx :is(a,button,summary,textarea,.method-table-wrap):focus-visible{outline:3px solid #1b6a47!important;outline-offset:3px}
+    .dx :is(.cover,.dx-dark) :is(a,button):focus-visible{outline-color:var(--ivory)!important}
+
+    /* Opening */
+    .dx .cover .cover-copy h1{font-size:clamp(40px,4.7vw,80px)}
+    .dx .cover .deck{max-width:54ch;font-size:clamp(17px,1.3vw,20px);line-height:1.55}
+    .dx .cover .reach{margin-top:12px}
+    .dx .cover .dx-byline{margin:22px 0 0;color:#b4bdb3;font-size:15px}
+
+    /* Buttons */
+    .dx-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 20px;border:1px solid transparent;border-radius:10px;font:700 16px/1.25 "DM Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s}
+    .dx-btn-dark{background:var(--pine);color:var(--ivory)}
+    .dx-btn-dark:hover{background:#0d2219}
+    .dx-btn-acid{border-radius:0;background:var(--acid);color:var(--night)}
+    .dx-btn-acid:hover{background:var(--ivory)}
+    .dx-btn-line{border-color:#5d6b62;border-radius:0;color:var(--ivory)}
+    .dx-btn-line:hover{border-color:var(--ivory)}
+
+    /* Diagnostic */
+    #diagnostic,#diagnostic-results,#diagnostic-fixes,#check-yourself{scroll-margin-top:var(--nav-height)}
+    #diagnostic-results,#diagnostic-fixes{scroll-margin-top:calc(var(--nav-height) + 20px)}
+    .dx-tool{display:none;margin-top:32px}
+    .js .dx-tool{display:block}
+    .dx-presets{padding:22px 24px;border:1px solid var(--line);border-radius:16px;background:#ebe7d9}
+    .dx-presets>p:first-child{font-weight:700}
+    .dx-preset-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .dx-preset{min-height:44px;padding:9px 16px;border:1px solid var(--line-strong);border-radius:999px;background:var(--panel);color:var(--ink);font:500 15px/1.3 "DM Sans",sans-serif;cursor:pointer;transition:background-color .18s,border-color .18s,color .18s}
+    .dx-preset:hover{border-color:var(--pine)}
+    .dx-preset[aria-pressed="true"]{border-color:var(--pine);background:var(--pine);color:#fff}
+    .dx-preset-note{margin-top:12px!important;color:var(--ink-soft);font-size:15px}
+    .dx-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,390px);align-items:start;gap:28px;margin-top:28px}
+    .dx-form{display:grid;gap:20px;min-width:0}
+    .dx-pillar{min-width:0;border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:var(--shadow)}
+    .dx .dx-pillar{padding:26px 28px 28px}
+    .dx-pillar>legend{float:left;width:100%;padding:0;font:800 25px/1.2 var(--display-face);letter-spacing:-.03em}
+    .dx-pillar>legend+*{clear:both}
+    .dx .dx-pillar-intro{padding-top:4px;color:var(--ink-soft);font-size:16px}
+    .dx-q{margin-top:20px;padding-top:20px;border-top:1px solid #e8e4d6}
+    .dx-q-title{font-weight:700;line-height:1.4}
+    .dx-q-hint{color:var(--ink-soft);font-size:15px;line-height:1.45}
+    .dx-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .dx-opt{position:relative;display:block;cursor:pointer}
+    .dx-opt input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+    .dx-opt span{display:flex;align-items:center;gap:9px;min-height:44px;padding:9px 15px 9px 13px;border:1px solid var(--line-strong);border-radius:10px;background:#fff;font-size:15px;font-weight:500;line-height:1.3;transition:background-color .18s,border-color .18s,color .18s}
+    .dx-opt span::before{content:"";flex:none;width:14px;height:14px;border:1.5px solid #56635a;border-radius:50%;background:#fff}
+    .dx-opt:hover span{border-color:var(--pine);background:#f6f8ef}
+    .dx-opt input:checked+span{border-color:var(--pine);background:var(--pine);color:#fff}
+    .dx-opt input:checked+span::before{border:4px solid var(--acid);background:var(--pine)}
+    .dx-opt input:focus-visible+span{outline:3px solid #1b6a47;outline-offset:3px}
+
+    /* Score panel */
+    .dx-dash{position:sticky;top:calc(var(--nav-height) + 20px);padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--panel);box-shadow:var(--shadow)}
+    .dx-dash h3{font-size:19px}
+    .dx-score{display:flex;align-items:center;gap:20px;margin-top:16px}
+    .dx-ring{position:relative;flex:none;width:124px;height:124px}
+    .dx-ring svg{display:block;width:100%;height:100%;transform:rotate(-90deg)}
+    .dx-ring circle{fill:none;stroke-width:10}
+    .dx-ring .dx-track{stroke:#e6e2d3}
+    .dx-ring .dx-arc{stroke:var(--tier);stroke-dasharray:326.73;transition:stroke-dashoffset .5s ease,stroke .3s}
+    .dx-ring strong{position:absolute;inset:0;display:grid;place-items:center;font:800 42px/1 var(--display-face);letter-spacing:-.05em}
+    .dx-tier{display:inline-block;padding:6px 13px;border-radius:999px;background:var(--tier);color:#fff;font-size:15px;font-weight:700;line-height:1.3}
+    .dx-outof{margin-top:8px!important;color:var(--ink-soft);font-size:15px;line-height:1.4}
+    .dx [data-tier="low"]{--tier:var(--low)}
+    .dx [data-tier="moderate"]{--tier:var(--moderate)}
+    .dx [data-tier="high"]{--tier:var(--high)}
+    .dx [data-tier="critical"]{--tier:var(--critical)}
+    .dx-status{margin-top:16px!important;font-size:15px;line-height:1.5}
+    .dx .dx-bars{display:grid;gap:13px;margin-top:18px;padding-top:18px;border-top:1px solid #e8e4d6;list-style:none}
+    .dx-bar-top{display:flex;justify-content:space-between;gap:12px;font-size:15px;line-height:1.35}
+    .dx-bar-top b{font-weight:700;font-variant-numeric:tabular-nums}
+    .dx-bar{height:8px;margin-top:6px;overflow:hidden;border-radius:99px;background:#e6e2d3}
+    .dx-bar i{display:block;width:100%;height:100%;border-radius:99px;background:var(--tier);transform-origin:left;transition:transform .5s ease,background-color .3s}
+    .dx-actions{display:grid;gap:10px;margin-top:22px}
+    .dx-actions a{justify-self:center;font-size:15px}
+    .dx-copybox{margin-top:12px}
+    .dx-copybox label{display:block;font-size:15px}
+    .dx-copybox textarea{width:100%;height:150px;margin-top:6px;padding:10px;border:1px solid var(--line-strong);border-radius:8px;background:#fff;color:var(--ink);font:14px/1.45 monospace}
+    .dx [hidden]{display:none!important}
+    .dx-mini{display:none}
+
+    /* Fix list */
+    .dx-fixes{margin-top:44px}
+    .dx-fixes h3{font-size:clamp(25px,2.4vw,34px)}
+    .dx-fixes>p{margin-top:8px;max-width:65ch;color:var(--ink-soft)}
+    .dx .dx-fix-list{display:grid;gap:12px;margin-top:20px;list-style:none}
+    .dx-fix{display:grid;grid-template-columns:112px minmax(0,1fr) minmax(0,1.15fr);gap:8px 28px;padding:20px 24px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+    .dx-tag{display:inline-block;padding:4px 11px;border-radius:999px;font-size:14px;font-weight:700;line-height:1.4}
+    .dx-tag-critical{background:#f9dfdb;color:#8a1515}
+    .dx-tag-high{background:#fbe3d2;color:#8b340a}
+    .dx-tag-medium{background:#f6eac5;color:#674300}
+    .dx-tag-advisory,.dx-tag-maintain{background:#dcebdd;color:#175235}
+    .dx-points{margin-top:6px!important;color:var(--ink-soft);font-size:14px}
+    .dx-fix h4{margin:0;font:700 17px/1.4 "DM Sans",sans-serif}
+    .dx-fix h4+p{margin-top:4px;color:var(--ink-soft);font-size:16px}
+    .dx-fix-do{font-size:16px}
+    .dx-fix-do b{display:block;font-weight:700}
+    .dx-method{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .dx-method summary{padding:16px 0;font-weight:700;cursor:pointer}
+    .dx-method>div{padding-bottom:26px}
+    .dx-method p{max-width:70ch;color:var(--ink-soft)}
+    .dx-method p+p{margin-top:10px}
+    .method-table-wrap{max-width:100%;margin-top:18px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .dx-method table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+    .dx-method th,.dx-method td{padding:10px 16px 10px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+    .dx-method th{font-weight:700}
+    .dx-noscript{margin-top:28px;padding:26px 28px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
+    .dx .dx-noscript ul{display:grid;gap:12px;margin-top:14px;padding-left:20px}
+
+    /* Reading sections */
+    .dx-split{display:grid;grid-template-columns:2fr 3fr;gap:24px 5vw;align-items:start}
+    .dx-white{background:#fffefa}
+    .dx .dx-rows{display:grid}
+    .dx-rows>div{padding:22px 0;border-top:1px solid var(--line)}
+    .dx-rows>div:last-child{border-bottom:1px solid var(--line)}
+    .dx-rows p{margin-top:8px;color:var(--ink-soft)}
+    .dx .dx-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:38px;border-top:1px solid #35463c;border-bottom:1px solid #35463c}
+    .dx-stats>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:10px;padding:24px 20px}
+    .dx-stats>div:first-child{padding-left:0}
+    .dx-stats>div+div{border-left:1px solid #35463c}
+    .dx-stats dd{color:var(--acid);font:800 clamp(34px,3.3vw,52px)/1 var(--display-face);letter-spacing:-.05em;white-space:nowrap}
+    .dx-stats dd small{font-size:.5em;letter-spacing:-.02em}
+    .dx-stats dt{color:#d9ded5;font-size:16px;line-height:1.45}
+    .dx-story{margin-top:44px}
+    .dx-prose p+p{margin-top:16px}
+    .dx-prose{max-width:68ch}
+    .dx .dx-setup{display:grid;gap:12px;margin-top:16px;padding-left:20px;color:#d9ded5}
+    .dx-setup li::marker{color:var(--acid)}
+    .dx-cta{border-top:1px solid #2a3a31}
+    .dx-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+    @media(max-width:1020px){
+      .dx-grid{grid-template-columns:minmax(0,1fr)}
+      .dx-dash{position:static}
+      .dx .dx-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .dx-stats>div,.dx-stats>div:first-child{padding:20px 16px 20px 0}
+      .dx-stats>div+div{border-left:0}
+      .dx-stats>div:nth-child(n+3){border-top:1px solid #35463c}
+      .dx-stats>div:last-child{grid-column:1/-1}
+      .dx-mini{position:sticky;top:var(--nav-height);z-index:5;display:flex;align-items:center;gap:12px;min-height:52px;margin:14px -6vw 0;padding:8px 6vw;border-bottom:1px solid var(--line);background:var(--paper);font-size:15px}
+      .dx-mini b{font:800 25px/1 var(--display-face);letter-spacing:-.04em}
+      .dx-mini a{margin-left:auto}
+      #diagnostic-results,#diagnostic-fixes{scroll-margin-top:calc(var(--nav-height) + 68px)}
+      .dx-opt input{scroll-margin-top:calc(var(--nav-height) + 80px)}
+    }
+    @media(max-width:760px){
+      .dx-split{grid-template-columns:minmax(0,1fr)}
+      .dx-fix{grid-template-columns:minmax(0,1fr);padding:20px}
+      .dx-fix-rank{display:flex;align-items:center;gap:12px}
+      .dx-points{margin-top:0!important}
+      .dx .dx-pillar{padding:22px 18px 22px}
+      .dx-presets{padding:20px 18px}
+      .dx-dash{padding:22px 18px}
+      .dx-ring{width:108px;height:108px}
+      .dx .cover-copy{padding-bottom:30px}
+    }
+  </style>
+<script defer src="/js/analytics.js"></script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zx0y1adrkt");
+</script>
+</head>
+<body>
+  <nav id="nav" class="site-nav" aria-label="Main navigation">
+    <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+    <ul class="nav-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/#results">Results</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#how">How I Work</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="/#contact" class="nav-cta">Work Together</a>
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">&#9776;</button>
+    </div>
+  </nav>
+  <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="/services/">Services</a>
+    <a href="/#results">Results</a>
+    <a href="/#about">About</a>
+    <a href="/#how">How I Work</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#contact" class="drawer-cta">Work Together</a>
+  </nav>
+  <main class="dx">
+    <section class="cover" aria-labelledby="page-title">
+      <div class="cover-copy">
+        <p class="kicker">Email deliverability for online stores</p>
+        <h1 id="page-title">Why Do My Store's Newsletters <em>Land in Spam?</em></h1>
+        <p class="deck">Store newsletters usually land in spam for one of four reasons. Your SPF, DKIM or DMARC records are missing or don't match your From address. You send from a shared IP pool that other senders have damaged, even though your own domain is clean. You keep mailing people who stopped engaging or already unsubscribed. Or the email itself causes trouble, with an image-only layout or no one-click unsubscribe.</p>
+        <a class="reach" href="#diagnostic">Run the 60-Second Deliverability Diagnostic <span aria-hidden="true">↓</span></a>
+        <p class="dx-byline">By <a href="/about/" style="color:inherit">Robbie Hodge</a>, in email marketing since 2006. Published <time datetime="2026-12-23">December 23, 2026</time>.</p>
+      </div>
+      <img src="/images/editorial/mail.webp" width="615" height="615" fetchpriority="high" alt="">
+    </section>
+
+    <section class="dx-band" id="diagnostic" aria-labelledby="diagnostic-title">
+      <div class="dx-wrap">
+        <h2 id="diagnostic-title">Find out what's sending you to spam</h2>
+        <p class="dx-lead">Answer 15 questions about how your store sends email. You'll get a health score from 0 to 100 and a list of fixes, starting with the biggest problem.</p>
+
+        <noscript>
+          <div class="dx-noscript">
+            <h3>The interactive diagnostic needs JavaScript. Here are the checks it runs.</h3>
+            <ul>
+              <li><strong>Authentication:</strong> Publish one valid SPF record, sign with DKIM on your own domain, and add a DMARC record.</li>
+              <li><strong>Sending Infrastructure:</strong> Send from your own domain or subdomain, check shared IPs against blocklists, and warm up with your most engaged contacts first.</li>
+              <li><strong>List Hygiene:</strong> Mail only people who opted in, sync unsubscribes before every send, and suppress contacts who have been inactive for more than 90 days.</li>
+              <li><strong>Content &amp; Template:</strong> Use live text with your images, link to your own domain, and offer one-click unsubscribe with click tracking off.</li>
+              <li><strong>Recent Symptoms:</strong> Watch for Gmail spam placement, sudden drops in open rate, and delays or blocks at Outlook and Yahoo.</li>
+            </ul>
+          </div>
+        </noscript>
+
+        <div class="dx-tool">
+          <div class="dx-presets" role="group" aria-labelledby="presets-title">
+            <p id="presets-title">Start with an example</p>
+            <div class="dx-preset-row">
+            <button type="button" class="dx-preset" data-preset="shared" aria-pressed="false">Shared IP ESP (Klaviyo / Mailchimp)</button>
+            <button type="button" class="dx-preset" data-preset="newdomain" aria-pressed="false">New Custom Domain</button>
+            <button type="button" class="dx-preset" data-preset="gmaildrop" aria-pressed="false">Sudden Gmail Spam Drop</button>
+            <button type="button" class="dx-preset" data-preset="clean" aria-pressed="true">Clean Baseline</button>
+            </div>
+            <p class="dx-preset-note" id="dxPresetNote">Every check passes. Change the answers that don't match your store.</p>
+          </div>
+
+          <div class="dx-mini" id="dxMini" data-tier="low">
+            <b id="dxMiniScore">100</b>
+            <span class="dx-tier" id="dxMiniTier">Low Risk</span>
+            <a href="#diagnostic-results">See results</a>
+          </div>
+
+          <div class="dx-grid">
+            <form class="dx-form" id="dxForm" autocomplete="off" aria-label="Deliverability questions">
+            <fieldset class="dx-pillar">
+              <legend>Authentication</legend>
+              <p class="dx-pillar-intro">Can Gmail verify that your domain authorized this email?</p>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-spf" aria-describedby="h-spf">
+                <p class="dx-q-title" id="q-spf">SPF record</p>
+                <p class="dx-q-hint" id="h-spf">Lists the services allowed to send for your domain.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="spf" value="pass" checked><span>Passing</span></label>
+                  <label class="dx-opt"><input type="radio" name="spf" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="spf" value="missing"><span>Missing or failing</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-dkim" aria-describedby="h-dkim">
+                <p class="dx-q-title" id="q-dkim">DKIM signature</p>
+                <p class="dx-q-hint" id="h-dkim">Signs each email so providers can verify the domain behind it. A signature can be present and still fail.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="dkim" value="own" checked><span>Passing on my domain</span></label>
+                  <label class="dx-opt"><input type="radio" name="dkim" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="dkim" value="esp"><span>Passing on my ESP's domain only</span></label>
+                  <label class="dx-opt"><input type="radio" name="dkim" value="missing"><span>Missing or failing</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-dmarc" aria-describedby="h-dmarc">
+                <p class="dx-q-title" id="q-dmarc">DMARC policy</p>
+                <p class="dx-q-hint" id="h-dmarc">Tells providers what to do with email that fails the checks above.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="dmarc" value="enforced" checked><span>p=quarantine or p=reject</span></label>
+                  <label class="dx-opt"><input type="radio" name="dmarc" value="monitor"><span>p=none</span></label>
+                  <label class="dx-opt"><input type="radio" name="dmarc" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="dmarc" value="missing"><span>No record</span></label>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="dx-pillar">
+              <legend>Sending Infrastructure</legend>
+              <p class="dx-pillar-intro">What reputation does your email travel with?</p>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-ip" aria-describedby="h-ip">
+                <p class="dx-q-title" id="q-ip">Sending IP</p>
+                <p class="dx-q-hint" id="h-ip">Most email platforms start you on IPs shared with other senders.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="ip" value="dedicated" checked><span>Dedicated IP</span></label>
+                  <label class="dx-opt"><input type="radio" name="ip" value="sharedclean"><span>Shared, checked clean</span></label>
+                  <label class="dx-opt"><input type="radio" name="ip" value="unchecked"><span>Shared, not checked</span></label>
+                  <label class="dx-opt"><input type="radio" name="ip" value="listed"><span>Shared, on a blocklist</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-domain" aria-describedby="h-domain">
+                <p class="dx-q-title" id="q-domain">Sending domain</p>
+                <p class="dx-q-hint" id="h-domain">The domain after the @ in your From address, and the one that sends the mail.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="domain" value="custom" checked><span>My domain or subdomain</span></label>
+                  <label class="dx-opt"><input type="radio" name="domain" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="domain" value="generic"><span>Generic ESP domain</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-warmup" aria-describedby="h-warmup">
+                <p class="dx-q-title" id="q-warmup">Warmup</p>
+                <p class="dx-q-hint" id="h-warmup">How volume grew on this domain or IP.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="warmup" value="waves" checked><span>Warmed up in engaged waves</span></label>
+                  <label class="dx-opt"><input type="radio" name="warmup" value="volume"><span>Ramped by volume only</span></label>
+                  <label class="dx-opt"><input type="radio" name="warmup" value="cold"><span>Cold blast to the full list</span></label>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="dx-pillar">
+              <legend>List Hygiene</legend>
+              <p class="dx-pillar-intro">Do these people still want your email?</p>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-unengaged" aria-describedby="h-unengaged">
+                <p class="dx-q-title" id="q-unengaged">Mailing people inactive for more than 90 days</p>
+                <p class="dx-q-hint" id="h-unengaged">No opens, clicks or orders in that time.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="unengaged" value="no" checked><span>No, suppressed</span></label>
+                  <label class="dx-opt"><input type="radio" name="unengaged" value="segmented"><span>Segmented, mailed less</span></label>
+                  <label class="dx-opt"><input type="radio" name="unengaged" value="yes"><span>Yes, same as everyone</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-source" aria-describedby="h-source">
+                <p class="dx-q-title" id="q-source">List source and unsubscribe sync</p>
+                <p class="dx-q-hint" id="h-source">Where the addresses came from, and whether opt-outs carried over.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="source" value="clean" checked><span>Opted in and synced</span></label>
+                  <label class="dx-opt"><input type="radio" name="source" value="stale"><span>Exported or stale</span></label>
+                  <label class="dx-opt"><input type="radio" name="source" value="purchased"><span>Purchased or scraped</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-bounce" aria-describedby="h-bounce">
+                <p class="dx-q-title" id="q-bounce">Bounce and complaint handling</p>
+                <p class="dx-q-hint" id="h-bounce">What happens after an address bounces or reports spam.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="bounce" value="auto" checked><span>Suppressed automatically</span></label>
+                  <label class="dx-opt"><input type="radio" name="bounce" value="manual"><span>Cleaned up by hand</span></label>
+                  <label class="dx-opt"><input type="radio" name="bounce" value="unknown"><span>Not sure</span></label>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="dx-pillar">
+              <legend>Content &amp; Template</legend>
+              <p class="dx-pillar-intro">Is the email easy to read and easy to leave?</p>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-layout" aria-describedby="h-layout">
+                <p class="dx-q-title" id="q-layout">Layout</p>
+                <p class="dx-q-hint" id="h-layout">Try reading it with images turned off.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="layout" value="balanced" checked><span>Live text plus images</span></label>
+                  <label class="dx-opt"><input type="radio" name="layout" value="heavy"><span>Mostly images</span></label>
+                  <label class="dx-opt"><input type="radio" name="layout" value="imageonly"><span>One big image</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-links" aria-describedby="h-links">
+                <p class="dx-q-title" id="q-links">Link shorteners or mismatched domains</p>
+                <p class="dx-q-hint" id="h-links">Such as bit.ly links, or tracking links on a domain that isn't yours.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="links" value="no" checked><span>No</span></label>
+                  <label class="dx-opt"><input type="radio" name="links" value="yes"><span>Yes</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-unsub" aria-describedby="h-unsub">
+                <p class="dx-q-title" id="q-unsub">One-click unsubscribe</p>
+                <p class="dx-q-hint" id="h-unsub">Easy to see, with click tracking off on opt-out links.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="unsub" value="yes" checked><span>Yes, tracking off</span></label>
+                  <label class="dx-opt"><input type="radio" name="unsub" value="partial"><span>Yes, tracking on or unsure</span></label>
+                  <label class="dx-opt"><input type="radio" name="unsub" value="no"><span>No, or hard to find</span></label>
+                </div>
+              </div>
+            </fieldset>
+            <fieldset class="dx-pillar">
+              <legend>Recent Symptoms</legend>
+              <p class="dx-pillar-intro">What are mailbox providers already telling you?</p>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-gmail" aria-describedby="h-gmail">
+                <p class="dx-q-title" id="q-gmail">Where Gmail puts your newsletter</p>
+                <p class="dx-q-hint" id="h-gmail">Promotions still counts as the inbox, so it costs no points.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="gmail" value="primary" checked><span>Primary</span></label>
+                  <label class="dx-opt"><input type="radio" name="gmail" value="promotions"><span>Promotions</span></label>
+                  <label class="dx-opt"><input type="radio" name="gmail" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="gmail" value="spam"><span>Spam</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-opens" aria-describedby="h-opens">
+                <p class="dx-q-title" id="q-opens">Open rate fell more than 25% recently</p>
+                <p class="dx-q-hint" id="h-opens">Compare similar campaigns sent to similar groups.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="opens" value="no" checked><span>No</span></label>
+                  <label class="dx-opt"><input type="radio" name="opens" value="unsure"><span>Not sure</span></label>
+                  <label class="dx-opt"><input type="radio" name="opens" value="yes"><span>Yes</span></label>
+                </div>
+              </div>
+              <div class="dx-q" role="radiogroup" aria-labelledby="q-throttle" aria-describedby="h-throttle">
+                <p class="dx-q-title" id="q-throttle">Outlook or Yahoo delays and blocks</p>
+                <p class="dx-q-hint" id="h-throttle">Check the bounce and deferral messages in your platform.</p>
+                <div class="dx-opts">
+                  <label class="dx-opt"><input type="radio" name="throttle" value="none" checked><span>None seen</span></label>
+                  <label class="dx-opt"><input type="radio" name="throttle" value="delays"><span>Temporary delays</span></label>
+                  <label class="dx-opt"><input type="radio" name="throttle" value="blocked"><span>Blocked or rejected</span></label>
+                </div>
+              </div>
+            </fieldset>
+            </form>
+
+            <section class="dx-dash" id="diagnostic-results" data-tier="low" aria-live="polite" aria-labelledby="results-title">
+              <h3 id="results-title">Deliverability Health Score</h3>
+              <div class="dx-score" aria-atomic="true">
+                <div class="dx-ring">
+                  <svg viewBox="0 0 124 124" aria-hidden="true"><circle class="dx-track" cx="62" cy="62" r="52"/><circle class="dx-arc" id="dxArc" cx="62" cy="62" r="52"/></svg>
+                  <strong id="dxScore">100</strong>
+                </div>
+                <div>
+                  <span class="dx-tier" id="dxTier">Low Risk</span>
+                  <p class="dx-outof">out of 100. Higher is healthier.</p>
+                </div>
+              </div>
+              <p class="dx-status" id="dxStatus">No problems flagged in these answers.</p>
+              <ul class="dx-bars" id="dxBars" aria-live="off" aria-label="Score by pillar">
+              <li data-tier="low"><div class="dx-bar-top"><span>Authentication</span><b>100%</b></div><div class="dx-bar" aria-hidden="true"><i></i></div></li>
+              <li data-tier="low"><div class="dx-bar-top"><span>Sending Infrastructure</span><b>100%</b></div><div class="dx-bar" aria-hidden="true"><i></i></div></li>
+              <li data-tier="low"><div class="dx-bar-top"><span>List Hygiene</span><b>100%</b></div><div class="dx-bar" aria-hidden="true"><i></i></div></li>
+              <li data-tier="low"><div class="dx-bar-top"><span>Content &amp; Template</span><b>100%</b></div><div class="dx-bar" aria-hidden="true"><i></i></div></li>
+              <li data-tier="low"><div class="dx-bar-top"><span>Recent Symptoms</span><b>100%</b></div><div class="dx-bar" aria-hidden="true"><i></i></div></li>
+              </ul>
+              <div class="dx-actions" aria-live="off">
+                <button type="button" class="dx-btn dx-btn-dark" id="dxCopy">Copy Diagnostic Summary</button>
+                <a href="#diagnostic-fixes">See the full checklist</a>
+              </div>
+              <p id="dxCopyStatus" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+              <div class="dx-copybox" id="dxCopyBox" aria-live="off" hidden>
+                <label for="dxCopyText">Your browser blocked copying. Copy the selected text instead.</label>
+                <textarea id="dxCopyText" readonly></textarea>
+              </div>
+            </section>
+          </div>
+
+          <div class="dx-fixes" id="diagnostic-fixes">
+            <h3 id="dxFixTitle">Keep it clean</h3>
+            <p id="dxFixIntro">Nothing is flagged. These checks help it stay that way.</p>
+            <ol class="dx-fix-list" id="dxFixList"></ol>
+          </div>
+
+          <details class="dx-method">
+            <summary>How the score works</summary>
+            <div>
+              <p>You start at 100 and lose points for each answer that raises your spam risk. A pillar's percentage is the share of its points you kept. The weights are my own judgment, not mailbox provider data. Use the score to decide what to fix first, not to predict where one email will land.</p>
+              <p>The score sets your risk tier: 80 to 100 is Low Risk, 60 to 79 is Moderate Risk, 35 to 59 is High Risk, and 0 to 34 is Critical Risk.</p>
+              <p>An answer that costs 8 or more points is Critical, 5 to 7 is High, 3 to 4 is Medium, and 1 to 2 is Advisory.</p>
+              <p>The score can't go above 59 if you've seen Gmail send your email to spam, the list was purchased or scraped, or SPF and DKIM are both missing or failing.</p>
+              <p>Everything here is based on your own answers. The tool doesn't test your domain, your IPs or where your email lands, and a "Not sure" answer costs points because it's a gap to close, not a confirmed problem.</p>
+              <div class="method-table-wrap" role="region" aria-label="Points by pillar" tabindex="0">
+              <table>
+                <thead><tr><th scope="col">Pillar</th><th scope="col">Points</th><th scope="col">Most each question can cost</th></tr></thead>
+                <tbody>
+                <tr><th scope="row">Authentication</th><td>25</td><td>SPF record (8); DKIM signature (10); DMARC policy (7)</td></tr>
+                <tr><th scope="row">Sending Infrastructure</th><td>20</td><td>Sending IP (6); Sending domain (7); Warmup (7)</td></tr>
+                <tr><th scope="row">List Hygiene</th><td>25</td><td>Mailing people inactive for more than 90 days (9); List source and unsubscribe sync (10); Bounce and complaint handling (6)</td></tr>
+                <tr><th scope="row">Content &amp; Template</th><td>12</td><td>Layout (3); Link shorteners or mismatched domains (3); One-click unsubscribe (6)</td></tr>
+                <tr><th scope="row">Recent Symptoms</th><td>18</td><td>Where Gmail puts your newsletter (8); Open rate fell more than 25% recently (5); Outlook or Yahoo delays and blocks (5)</td></tr>
+                </tbody>
+              </table>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="dx-band dx-white" id="check-yourself" aria-labelledby="check-title">
+      <div class="dx-wrap dx-split">
+        <div>
+          <h2 id="check-title">Not sure of an answer? Look here.</h2>
+          <p class="dx-lead">You can check all four causes with one of your own newsletters and your email platform's settings.</p>
+        </div>
+        <div class="dx-rows">
+          <div><h3>Authentication</h3><p>Send a newsletter to a Gmail account. Open it on a computer, click the three dots, and choose Show original. SPF, DKIM and DMARC should all say PASS, and the DKIM domain should be yours.</p></div>
+          <div><h3>Shared IP reputation</h3><p>The same screen shows the IP address that sent the email. Look it up on SpamCop. Repeat with a few more sends, because a shared pool can use a different IP each time. <a href="https://support.google.com/mail/answer/81126" target="_blank" rel="noopener">Google's sender guidelines</a> say that one sender's activity on a shared IP affects the reputation of everyone using it.</p></div>
+          <div><h3>Your list</h3><p>Count the contacts on your newsletter list with no open, click or order in the last 90 days. Then compare the list with unsubscribes in every platform you've used, including the old one.</p></div>
+          <div><h3>The email itself</h3><p>Turn images off and see whether the offer still makes sense. Then unsubscribe with a test address. It should take one click, and that address shouldn't get the next campaign.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dx-band dx-dark" id="field-data" aria-labelledby="field-title">
+      <div class="dx-wrap">
+        <h2 id="field-title">What Our First Overbolt Send Caught</h2>
+        <p class="dx-lead">On December 17, 2026, I sent the first live campaign through Overbolt, the email platform I built. The full list was about 5,000 contacts. We mailed 100 of them first.</p>
+        <dl class="dx-stats">
+          <div><dt>emails delivered about 14 minutes after launch</dt><dd>97 <small>of 100</small></dd></div>
+          <div><dt>shared IPs in the send were listed on SpamCop</dt><dd>3 <small>of 5</small></dd></div>
+          <div><dt>bounces tied to blocklists, with clean domain authentication</dt><dd>2</dd></div>
+          <div><dt>people who unsubscribed after the list export, caught before launch</dt><dd>4</dd></div>
+          <div><dt>temporary delays at Apple and Gmail, all delivered on retry</dt><dd>4</dd></div>
+        </dl>
+        <div class="dx-split dx-story">
+          <h3>The domain was clean. The shared IPs weren't.</h3>
+          <div class="dx-prose">
+            <p>We picked the 100 contacts to match the mailbox mix of the full list, including 50 at Gmail. The send ran from 9:59 to 10:05 AM ET with no send errors. In that early snapshot, 19 people had opened it, 3 had clicked, and nobody had unsubscribed or reported spam.</p>
+            <p>Three emails bounced. One went to a full inbox. The other two were rejections tied to blocklists. Our sending domain's authentication records were clean, so the problem was the shared IP addresses. The send rotated through 5 of them, and 3 were listed on SpamCop.</p>
+            <p>Before launch, a last check of the old platform found 4 people who had unsubscribed after the list was exported. We suppressed them before anything went out.</p>
+            <p>That's why I start small. A problem that shows up in 100 emails can be fixed before it reaches 5,000. <a href="/blog/built-my-own-esp/">Read the full story of the first send</a>, or see how I plan <a href="/ecommerce-email-marketing-charlotte/">email marketing for online stores</a>.</p>
+          </div>
+          <h3>How the sending was set up</h3>
+          <ul class="dx-setup">
+            <li>Email goes out from an authenticated sending subdomain, and each campaign can send replies to the main domain.</li>
+            <li>Every email has one-click unsubscribe and a preference center, with click tracking off on those links.</li>
+            <li>Lists are split into warmup waves by engagement, and the waves never overlap.</li>
+            <li>Signed webhooks report delivery results in real time, and bounces and unsubscribes are suppressed automatically.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="dx-band" id="faq" aria-labelledby="faq-title">
+      <div class="dx-wrap dx-split">
+        <h2 id="faq-title">Questions store owners ask about spam</h2>
+        <div class="dx-rows">
+          <div><h3>Why do my emails go to spam when SPF, DKIM and DMARC all pass?</h3><p>When those checks pass, they show that your domain authorized the email and that the authenticated domain matches your From address. They don't tell a provider whether people want your email, or how other senders on your IP address behave. On a shared IP pool, someone else's spam complaints can lead to your mail being rejected. In our December 17, 2026 test, the sending domain's authentication records were clean, but 3 of the 5 shared IPs were listed on SpamCop and 2 of the 100 emails bounced with rejections tied to blocklists.</p></div>
+          <div><h3>Is Gmail's Promotions tab the same as spam?</h3><p>No. Promotions is part of the Gmail inbox, and it's a normal place for a store newsletter. Spam is a separate folder that most people never check. If you're in Promotions, work on the offer and subject line. If you're in spam, work on authentication, reputation and your list.</p></div>
+          <div><h3>How long does it take to warm up a new sending domain?</h3><p>Plan on weeks, not days. There's no fixed number, because it depends on your list size and how people respond. Start with your most engaged contacts, and add the next group only when bounces, complaints and delays stay low. Our first Overbolt test went to 100 contacts from a list of about 5,000.</p></div>
+          <div><h3>Should I stop emailing subscribers who haven't engaged in 90 days?</h3><p>Yes, take them out of your regular newsletters. Send a short reactivation series first, then suppress anyone who doesn't respond. Ninety days is a working cutoff, not a mailbox provider rule, so a store with a longer buying cycle may need more time. Look at clicks and orders as well as opens, because some email apps load images automatically and count as an open.</p></div>
+          <div><h3>Why does one-click unsubscribe matter for deliverability?</h3><p>When leaving is hard, people hit the spam button instead, and spam complaints hurt your reputation. Gmail also requires one-click unsubscribe on marketing email from bulk senders, meaning those who send close to 5,000 or more messages a day to personal Gmail accounts. Turn off click tracking on opt-out links so a redirect can't get in the way.</p></div>
+          <div><h3>Do I need a dedicated IP to stay out of spam?</h3><p>Not always. A dedicated IP keeps other senders from affecting you, but you have to send enough email, often enough, to build its reputation yourself. Many smaller stores are better off on a clean shared pool. Check your current IPs against blocklists first, then ask your email platform to move you if they're listed.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dx-band dx-dark dx-cta" aria-labelledby="cta-title">
+      <div class="dx-wrap dx-split">
+        <h2 id="cta-title">Want a second look at your results?</h2>
+        <div>
+          <p>Copy your diagnostic summary and send it to me with the name of your email platform. Leave customer details out.</p>
+          <div class="dx-cta-row">
+            <a class="dx-btn dx-btn-acid" href="/#contact">Send a message <span aria-hidden="true">→</span></a>
+            <a class="dx-btn dx-btn-line" href="/ecommerce-email-marketing-charlotte/">See eCommerce email services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-logo">Robbie Hodge</div>
+    <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+    <ul class="footer-links">
+      <li><a href="/services/">Services</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </footer>
+  <!-- Overjaw lead widget -->
+  <script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+  <script src="/js/site.js" defer></script>
+  <script>
+    (function () {
+      'use strict';
+
+      // Each answer lists the points it costs. All 15 questions add up to 100.
+      var PILLARS = [
+       {
+        "name": "Authentication",
+        "qs": [
+         {
+          "id": "spf",
+          "q": "SPF record",
+          "max": 8,
+          "opts": [
+           ["pass", "Passing", 0, "", ""],
+           ["unsure", "Not sure", 4, "You don't know yet whether SPF passes.", "Send yourself a newsletter, open it in Gmail, choose Show original, and look for SPF: PASS."],
+           ["missing", "Missing or failing", 8, "SPF is missing or failing, so mailbox providers can't use it to confirm that your sending service is authorized.", "Publish one SPF record that includes your email platform. If you already have two SPF records, merge them, because more than one makes SPF fail."]
+          ]
+         },
+         {
+          "id": "dkim",
+          "q": "DKIM signature",
+          "max": 10,
+          "opts": [
+           ["own", "Passing on my domain", 0, "", ""],
+           ["unsure", "Not sure", 5, "You don't know yet whether DKIM passes, or which domain signs your email.", "In Gmail, choose Show original and look for DKIM: PASS. The domain next to it should be your store's, not your email platform's."],
+           ["esp", "Passing on my ESP's domain only", 7, "Your email is signed by your email platform's domain, so the signature doesn't match your From address.", "Add the DKIM records your platform gives you for your own domain, then turn on custom domain signing and send a test."],
+           ["missing", "Missing or failing", 10, "Your email has no DKIM signature, or the signature fails verification.", "Turn on DKIM in your email platform and publish the exact records it gives you. If it's already on, compare those records with your DNS, because a wrong or outdated key makes the check fail. Hold large sends until a test shows DKIM: PASS."]
+          ]
+         },
+         {
+          "id": "dmarc",
+          "q": "DMARC policy",
+          "max": 7,
+          "opts": [
+           ["enforced", "p=quarantine or p=reject", 0, "", ""],
+           ["monitor", "p=none", 2, "DMARC is only monitoring. It meets the basic requirement but doesn't ask providers to block email that fails.", "Read the DMARC reports, fix any real sender that fails, then move to p=quarantine and later p=reject."],
+           ["unsure", "Not sure", 4, "You don't know yet whether your domain has a DMARC record.", "Look up the TXT record at _dmarc.yourdomain.com. If nothing comes back, you don't have one."],
+           ["missing", "No record", 7, "Your domain has no DMARC record. Gmail requires one from bulk senders.", "Publish a DMARC record at p=none with a reporting address. Tighten the policy once every real sender passes."]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Sending Infrastructure",
+        "qs": [
+         {
+          "id": "ip",
+          "q": "Sending IP",
+          "max": 6,
+          "opts": [
+           ["dedicated", "Dedicated IP", 0, "", ""],
+           ["sharedclean", "Shared, checked clean", 1, "Your shared IPs looked clean when you checked, but other senders on them can change that.", "Check the sending IPs against SpamCop and other blocklists again before each large campaign."],
+           ["unchecked", "Shared, not checked", 4, "You send from a shared IP pool and haven't checked its reputation. It may be fine.", "Find the sending IPs in your email headers and look each one up on SpamCop. Repeat over several sends, because pools rotate."],
+           ["listed", "Shared, on a blocklist", 6, "At least one of your shared IPs is on a blocklist, so some of your email may be rejected even if your domain is clean.", "Send your platform the listed IPs and bounce messages, and ask for a cleaner pool. Consider a dedicated IP only if you send enough, often enough, to keep it warm."]
+          ]
+         },
+         {
+          "id": "domain",
+          "q": "Sending domain",
+          "max": 7,
+          "opts": [
+           ["custom", "My domain or subdomain", 0, "", ""],
+           ["unsure", "Not sure", 3, "You don't know yet which domain sends your newsletters.", "Open a recent newsletter and check the From, mailed-by and signed-by lines in Gmail."],
+           ["generic", "Generic ESP domain", 7, "You send through your platform's generic domain, so your own domain builds little sending reputation.", "Set up a sending subdomain such as news.yourstore.com, authenticate it, and point replies to an inbox you read."]
+          ]
+         },
+         {
+          "id": "warmup",
+          "q": "Warmup",
+          "max": 7,
+          "opts": [
+           ["waves", "Warmed up in engaged waves", 0, "", ""],
+           ["volume", "Ramped by volume only", 3, "You raised volume without starting with your most engaged contacts.", "Split the rest of the list into waves that don't overlap, most engaged first. Send the next wave only after the last one looks clean."],
+           ["cold", "Cold blast to the full list", 7, "The full list was mailed from a domain or IP with little sending history, which can look suspicious to mailbox providers.", "Stop full-list sends. Restart with a small group of recent clickers and buyers, then add the next most engaged group each time bounces and complaints stay low."]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "List Hygiene",
+        "qs": [
+         {
+          "id": "unengaged",
+          "q": "Mailing people inactive for more than 90 days",
+          "max": 9,
+          "opts": [
+           ["no", "No, suppressed", 0, "", ""],
+           ["segmented", "Segmented, mailed less", 3, "Inactive contacts still get some email, which can pull down engagement.", "Give them one short reactivation series. Suppress anyone who doesn't click or buy."],
+           ["yes", "Yes, same as everyone", 9, "You're mailing people with no opens, clicks or orders in more than 90 days. That can hurt your sending reputation.", "Take them out of regular newsletters today. Send one short reactivation series to that group, then suppress anyone who doesn't respond."]
+          ]
+         },
+         {
+          "id": "source",
+          "q": "List source and unsubscribe sync",
+          "max": 10,
+          "opts": [
+           ["clean", "Opted in and synced", 0, "", ""],
+           ["stale", "Exported or stale", 6, "An exported or old list can include people who have unsubscribed since.", "Compare the list with unsubscribes in every platform you've used, and do it again right before you send."],
+           ["purchased", "Purchased or scraped", 10, "People on a purchased or scraped list usually haven't asked for your email, so spam complaints are more likely.", "Stop mailing the list and remove those contacts. Rebuild from customers and signups who opted in."]
+          ]
+         },
+         {
+          "id": "bounce",
+          "q": "Bounce and complaint handling",
+          "max": 6,
+          "opts": [
+           ["auto", "Suppressed automatically", 0, "", ""],
+           ["manual", "Cleaned up by hand", 4, "Bounces and complaints wait for someone to remove them.", "Turn on automatic suppression, or use your platform's webhooks to suppress hard bounces, complaints and unsubscribes as they arrive."],
+           ["unknown", "Not sure", 6, "You don't know yet whether bounces and spam complaints are being suppressed.", "Find the suppression settings in your platform and confirm they're on. Then set up Google Postmaster Tools to watch your Gmail spam rate."]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Content & Template",
+        "qs": [
+         {
+          "id": "layout",
+          "q": "Layout",
+          "max": 3,
+          "opts": [
+           ["balanced", "Live text plus images", 0, "", ""],
+           ["heavy", "Mostly images", 1, "Most of your message is locked inside images.", "Move the headline, offer and button into live HTML text, and add alt text to each image."],
+           ["imageonly", "One big image", 3, "The whole email is an image, so there's little text for a filter or a person with images off to read.", "Rebuild the template with live HTML text and include a plain-text version."]
+          ]
+         },
+         {
+          "id": "links",
+          "q": "Link shorteners or mismatched domains",
+          "max": 3,
+          "opts": [
+           ["no", "No", 0, "", ""],
+           ["yes", "Yes", 3, "Your links pass through a shortener or a domain that doesn't match yours.", "Link straight to your store and set up a branded tracking domain in your email platform."]
+          ]
+         },
+         {
+          "id": "unsub",
+          "q": "One-click unsubscribe",
+          "max": 6,
+          "opts": [
+           ["yes", "Yes, tracking off", 0, "", ""],
+           ["partial", "Yes, tracking on or unsure", 2, "If click tracking is on, it may add a redirect to your opt-out link.", "Check the setting, turn off click tracking on unsubscribe and preference links, then test both."],
+           ["no", "No, or hard to find", 6, "People can't leave easily, so some may report spam instead.", "Add List-Unsubscribe and List-Unsubscribe-Post headers, plus a visible unsubscribe link in every email."]
+          ]
+         }
+        ]
+       },
+       {
+        "name": "Recent Symptoms",
+        "qs": [
+         {
+          "id": "gmail",
+          "q": "Where Gmail puts your newsletter",
+          "max": 8,
+          "opts": [
+           ["primary", "Primary", 0, "", ""],
+           ["promotions", "Promotions", 0, "", ""],
+           ["unsure", "Not sure", 3, "You don't know yet where Gmail is putting your newsletters.", "Send to a few Gmail accounts that don't usually open your email and check where it lands. Watch your spam rate in Google Postmaster Tools too."],
+           ["spam", "Spam", 8, "You've seen Gmail put your newsletters in spam. This answer alone doesn't show why.", "Pause full-list sends while you look for the cause. Check authentication first, then blocklists and list quality. When you restart, mail only recent clickers and buyers until placement recovers."]
+          ]
+         },
+         {
+          "id": "opens",
+          "q": "Open rate fell more than 25% recently",
+          "max": 5,
+          "opts": [
+           ["no", "No", 0, "", ""],
+           ["unsure", "Not sure", 2, "You don't know yet whether your open rate has dropped.", "Compare your last few newsletters by mailbox provider. A drop at just one provider can point to filtering there."],
+           ["yes", "Yes", 5, "Your open rate has dropped. Spam placement is one likely cause, but a different audience, subject line or tracking setup can also do it.", "Break the drop out by mailbox provider, then list what changed just before it: domain, platform, list, volume or template."]
+          ]
+         },
+         {
+          "id": "throttle",
+          "q": "Outlook or Yahoo delays and blocks",
+          "max": 5,
+          "opts": [
+           ["none", "None seen", 0, "", ""],
+           ["delays", "Temporary delays", 2, "You've seen Outlook or Yahoo delay some of your email. Delays can clear on their own when the email is retried.", "Confirm the delayed messages were delivered on retry. If delays keep coming back, send smaller batches."],
+           ["blocked", "Blocked or rejected", 5, "You've seen Outlook or Yahoo reject your email. Authentication, reputation and list quality are all possible causes.", "Read the full bounce message, since it often gives a reason. Fix that, then ask your platform or the provider to review the block."]
+          ]
+         }
+        ]
+       }
+      ];
+      var PRESETS = [
+        ["shared", "Shared IP ESP (Klaviyo / Mailchimp)", "An example of a store on a shared IP pool that hasn't set up its own sending domain. Change anything your account does differently.", {"spf": "pass", "dkim": "esp", "dmarc": "monitor", "ip": "unchecked", "domain": "generic", "warmup": "waves", "unengaged": "yes", "source": "clean", "bounce": "auto", "layout": "heavy", "links": "no", "unsub": "yes", "gmail": "promotions", "opens": "no", "throttle": "none"}],
+        ["newdomain", "New Custom Domain", "An example of a store that moved to a new domain and mailed everyone at once.", {"spf": "pass", "dkim": "own", "dmarc": "missing", "ip": "unchecked", "domain": "custom", "warmup": "cold", "unengaged": "yes", "source": "stale", "bounce": "manual", "layout": "balanced", "links": "no", "unsub": "yes", "gmail": "unsure", "opens": "unsure", "throttle": "delays"}],
+        ["gmaildrop", "Sudden Gmail Spam Drop", "An example of a store whose newsletters recently started going to spam in Gmail.", {"spf": "pass", "dkim": "own", "dmarc": "monitor", "ip": "listed", "domain": "custom", "warmup": "waves", "unengaged": "yes", "source": "stale", "bounce": "manual", "layout": "heavy", "links": "yes", "unsub": "partial", "gmail": "spam", "opens": "yes", "throttle": "delays"}],
+        ["clean", "Clean Baseline", "Every check passes. Change the answers that don't match your store.", {"spf": "pass", "dkim": "own", "dmarc": "enforced", "ip": "dedicated", "domain": "custom", "warmup": "waves", "unengaged": "no", "source": "clean", "bounce": "auto", "layout": "balanced", "links": "no", "unsub": "yes", "gmail": "primary", "opens": "no", "throttle": "none"}]
+      ];
+      var MAINTENANCE = [
+        ['Before every campaign', 'Send a test and confirm SPF, DKIM and DMARC still pass.'],
+        ['Before every campaign', 'Compare the list with unsubscribes in every platform you use.'],
+        ['Before large sends', 'Check your sending IPs against SpamCop and other blocklists.'],
+        ['After every campaign', 'Read bounces, complaints and delays by mailbox provider.'],
+        ['Every month', 'Move contacts who have been inactive for more than 90 days out of regular newsletters.']
+      ];
+      var TIERS = [[80, 'low', 'Low Risk'], [60, 'moderate', 'Moderate Risk'], [35, 'high', 'High Risk'], [0, 'critical', 'Critical Risk']];
+      var CAP = 59;
+      // Answers that mean "we don't know yet" get a Check, not a Fix.
+      var UNKNOWN = ['unsure', 'unknown', 'unchecked'];
+      var URL = 'https://robbiehodge.com/why-newsletters-land-in-spam/';
+
+      var $ = function (id) { return document.getElementById(id); };
+      var form = $('dxForm');
+      var presetButtons = Array.prototype.slice.call(document.querySelectorAll('.dx-preset'));
+      var activePreset = 'clean';
+      var latest = null;
+      var copyTimer;
+      // Goes up on every evaluation and copy click, so late clipboard callbacks can be ignored.
+      var renderVersion = 0;
+
+      function tierFor(score) {
+        return TIERS.filter(function (t) { return score >= t[0]; })[0];
+      }
+
+      function priorityFor(points) {
+        if (points >= 8) return 'Critical';
+        if (points >= 5) return 'High';
+        if (points >= 3) return 'Medium';
+        return 'Advisory';
+      }
+
+      function readAnswers() {
+        var answers = {};
+        form.querySelectorAll('input:checked').forEach(function (input) { answers[input.name] = input.value; });
+        return answers;
+      }
+
+      function evaluate(answers) {
+        renderVersion += 1;
+        var lost = 0;
+        var fixes = [];
+        var pillars = PILLARS.map(function (pillar) {
+          var max = 0;
+          var pillarLost = 0;
+          pillar.qs.forEach(function (q) {
+            var option = q.opts.filter(function (o) { return o[0] === answers[q.id]; })[0];
+            max += q.max;
+            pillarLost += option[2];
+            if (option[2] > 0) {
+              fixes.push({ pillar: pillar.name, question: q.q, points: option[2], priority: priorityFor(option[2]), issue: option[3], action: option[4], todo: UNKNOWN.indexOf(option[0]) === -1 ? 'Fix' : 'Check', order: fixes.length });
+            }
+          });
+          lost += pillarLost;
+          return { name: pillar.name, percent: Math.round((max - pillarLost) / max * 100) };
+        });
+        // More points always means an equal or higher priority, so this also sorts by priority.
+        fixes.sort(function (a, b) { return b.points - a.points || a.order - b.order; });
+
+        var score = 100 - lost;
+        var reasons = [];
+        if (answers.gmail === 'spam') reasons.push('you\'ve seen Gmail send your email to spam');
+        if (answers.source === 'purchased') reasons.push('the list was purchased or scraped');
+        if (answers.spf === 'missing' && answers.dkim === 'missing') reasons.push('SPF and DKIM are both missing or failing');
+        var capped = reasons.length > 0 && score > CAP;
+        if (capped) score = CAP;
+        var tier = tierFor(score);
+        return { score: score, tier: tier[1], tierName: tier[2], pillars: pillars, fixes: fixes, capped: capped, reasons: reasons };
+      }
+
+      function el(tag, className, text) {
+        var node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text) node.textContent = text;
+        return node;
+      }
+
+      function fixRow(tag, tagClass, note, title, detail, actionLabel, action) {
+        var row = el('li', 'dx-fix');
+        var rank = el('div', 'dx-fix-rank');
+        rank.appendChild(el('span', 'dx-tag dx-tag-' + tagClass, tag));
+        rank.appendChild(el('p', 'dx-points', note));
+        var cause = el('div');
+        cause.appendChild(el('h4', '', title));
+        cause.appendChild(el('p', '', detail));
+        var todo = el('p', 'dx-fix-do');
+        todo.appendChild(el('b', '', actionLabel));
+        todo.appendChild(document.createTextNode(action));
+        row.appendChild(rank);
+        row.appendChild(cause);
+        row.appendChild(todo);
+        return row;
+      }
+
+      function presetName() {
+        var match = PRESETS.filter(function (p) { return p[0] === activePreset; })[0];
+        return match ? match[1] : '';
+      }
+
+      function statusText(r) {
+        var checks = r.fixes.filter(function (f) { return f.todo === 'Check'; }).length;
+        var fixes = r.fixes.length - checks;
+        var parts = [];
+        if (fixes) parts.push(fixes + (fixes === 1 ? ' fix' : ' fixes') + ' to make');
+        if (checks) parts.push(checks + (checks === 1 ? ' unknown' : ' unknowns') + ' to check');
+        return (parts.length ? parts.join(' and ') + '. Start with: ' + r.fixes[0].question + '.' : 'No problems flagged in these answers.') +
+          (r.capped ? ' The score is capped at ' + CAP + ' because ' + r.reasons.join(' and ') + '.' : '');
+      }
+
+      function render() {
+        var r = latest = evaluate(readAnswers());
+        var count = r.fixes.length;
+
+        $('dxScore').textContent = r.score;
+        $('dxTier').textContent = r.tierName;
+        $('diagnostic-results').setAttribute('data-tier', r.tier);
+        $('dxArc').style.strokeDashoffset = (326.73 * (1 - r.score / 100)).toFixed(2);
+        $('dxStatus').textContent = statusText(r);
+
+        $('dxMini').setAttribute('data-tier', r.tier);
+        $('dxMiniScore').textContent = r.score;
+        $('dxMiniTier').textContent = r.tierName;
+
+        r.pillars.forEach(function (p, i) {
+          var row = $('dxBars').children[i];
+          row.setAttribute('data-tier', tierFor(p.percent)[1]);
+          row.querySelector('b').textContent = p.percent + '%';
+          row.querySelector('i').style.transform = 'scaleX(' + p.percent / 100 + ')';
+        });
+
+        var list = $('dxFixList');
+        list.textContent = '';
+        if (count) {
+          $('dxFixTitle').textContent = 'What to fix first';
+          $('dxFixIntro').textContent = 'The items that cost the most points are at the top. Check means you answered that you don\'t know, so it may not be a problem.';
+          r.fixes.forEach(function (f) {
+            list.appendChild(fixRow(f.priority, f.priority.toLowerCase(), 'Costs ' + f.points + (f.points === 1 ? ' point' : ' points'), f.question, f.issue, f.todo, f.action));
+          });
+        } else {
+          $('dxFixTitle').textContent = 'Keep it clean';
+          $('dxFixIntro').textContent = 'Nothing is flagged. These checks help it stay that way.';
+          MAINTENANCE.forEach(function (m) {
+            var row = el('li', 'dx-fix dx-fix-maintain');
+            var rank = el('div', 'dx-fix-rank');
+            rank.appendChild(el('span', 'dx-tag dx-tag-maintain', 'Maintain'));
+            row.appendChild(rank);
+            row.appendChild(el('h4', '', m[0]));
+            row.appendChild(el('p', 'dx-fix-do', m[1]));
+            list.appendChild(row);
+          });
+        }
+
+        presetButtons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.preset === activePreset)); });
+        var preset = PRESETS.filter(function (p) { return p[0] === activePreset; })[0];
+        $('dxPresetNote').textContent = preset ? preset[2] : 'You are scoring your own answers. Pick an example to start over.';
+        resetCopy();
+      }
+
+      function applyPreset(id) {
+        var preset = PRESETS.filter(function (p) { return p[0] === id; })[0];
+        Object.keys(preset[3]).forEach(function (name) {
+          form.querySelector('input[name="' + name + '"][value="' + preset[3][name] + '"]').checked = true;
+        });
+        activePreset = id;
+        render();
+      }
+
+      function reportText() {
+        var r = latest;
+        var lines = [
+          'Email Deliverability Diagnostic',
+          'Answers: ' + (presetName() ? presetName() + ' example' : 'My own'),
+          'Score: ' + r.score + ' out of 100 (' + r.tierName + ')'
+        ];
+        if (r.capped) lines.push('Capped at ' + CAP + ' because ' + r.reasons.join(' and ') + '.');
+        lines.push('', 'Pillar scores');
+        r.pillars.forEach(function (p) { lines.push('- ' + p.name + ': ' + p.percent + '%'); });
+        if (r.fixes.length) {
+          lines.push('', r.fixes.length > 5 ? 'Top 5 of ' + r.fixes.length + ' items' : 'What to fix or check');
+          r.fixes.slice(0, 5).forEach(function (f, i) {
+            lines.push((i + 1) + '. [' + f.priority + '] ' + f.question + ': ' + f.issue, '   ' + f.todo + ': ' + f.action);
+          });
+        } else {
+          lines.push('', 'Maintenance');
+          MAINTENANCE.forEach(function (m) { lines.push('- ' + m[0] + ': ' + m[1]); });
+        }
+        lines.push('', 'Based on self-reported answers, not a live test of your domain or inbox placement.', URL);
+        return lines.join('\n');
+      }
+
+      function resetCopy() {
+        clearTimeout(copyTimer);
+        $('dxCopy').textContent = 'Copy Diagnostic Summary';
+        $('dxCopyStatus').textContent = '';
+        $('dxCopyBox').hidden = true;
+      }
+
+      function copied() {
+        resetCopy();
+        $('dxCopy').textContent = 'Copied!';
+        $('dxCopyStatus').textContent = 'Diagnostic summary copied.';
+        copyTimer = setTimeout(resetCopy, 2500);
+      }
+
+      // Older browsers: copy from a text box. If that fails too, leave the text selected.
+      function copyFallback(text) {
+        var box = $('dxCopyBox');
+        var area = $('dxCopyText');
+        var ok = false;
+        box.hidden = false;
+        area.value = text;
+        area.focus();
+        area.select();
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        if (ok) {
+          copied();
+          $('dxCopy').focus();
+        }
+      }
+
+      form.addEventListener('change', function () {
+        activePreset = '';
+        render();
+      });
+      form.addEventListener('submit', function (e) { e.preventDefault(); });
+      presetButtons.forEach(function (b) {
+        b.addEventListener('click', function () { applyPreset(b.dataset.preset); });
+      });
+      $('dxCopy').addEventListener('click', function () {
+        var text = reportText();
+        resetCopy();
+        var version = renderVersion += 1;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(
+            function () { if (version === renderVersion) copied(); },
+            function () { if (version === renderVersion) copyFallback(text); }
+          );
+        } else {
+          copyFallback(text);
+        }
+      });
+
+      applyPreset('clean');
+    })();
+  </script>
+</body>
+</html>
