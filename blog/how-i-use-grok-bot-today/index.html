@@ -116,13 +116,13 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   .post-figure img,.post-figure video{width:100%;max-width:100%;height:auto;}
 }
 </style>
-<title>How I Run 32 Grok Bots Without Losing My Mind | Robbie Hodge</title><meta name="description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta property="og:title" content="How I Run 32 Grok Bots Without Losing My Mind"><meta property="og:description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta property="og:image" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-fleet-preview-poster.png"><meta property="og:url" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How I Run 32 Grok Bots Without Losing My Mind"><meta name="twitter:description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta name="twitter:image" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-fleet-preview-poster.png"><link rel="canonical" href="https://robbiehodge.com/blog/how-i-use-grok-bot-today/"><script type="application/ld+json">
+<title>How I Run 32 Grok Bots Without Losing My Mind | Robbie Hodge</title><meta name="description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta property="og:title" content="How I Run 32 Grok Bots Without Losing My Mind"><meta property="og:description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta property="og:image" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-splash-poster.png"><meta property="og:url" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How I Run 32 Grok Bots Without Losing My Mind"><meta name="twitter:description" content="How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way."><meta name="twitter:image" content="https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-splash-poster.png"><link rel="canonical" href="https://robbiehodge.com/blog/how-i-use-grok-bot-today/"><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "How I Run 32 Grok Bots Without Losing My Mind",
   "description": "How I structure my Grok Bot fleet with one front door, specialized roles, a shared Markdown brain, human-in-the-loop guardrails, and what broke along the way.",
-  "image": "https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-fleet-preview-poster.png",
+  "image": "https://robbiehodge.com/blog/how-i-use-grok-bot-today/images/grok-bot-splash-poster.png",
   "datePublished": "2026-12-23",
   "dateModified": "2026-12-23",
   "keywords": "Grok Bot, AI agents, automation, Grok",
@@ -215,10 +215,10 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
 
 <div class="post-body">
   <figure class="post-figure reveal">
-    <video autoplay loop muted playsinline controls poster="images/grok-bot-fleet-preview-poster.png">
-      <source src="images/grok-bot-fleet-preview.mp4" type="video/mp4">
+    <video autoplay loop muted playsinline controls poster="images/grok-bot-splash-poster.png">
+      <source src="images/grok-bot-splash.mp4" type="video/mp4">
     </video>
-    <figcaption>Animated diagram of the Grok Bot fleet, from Neo at the front door through specialist lanes and the shared Markdown brain.</figcaption>
+    <figcaption>Robbie talks to Neo, the front door, which routes work across the 32 bot fleet.</figcaption>
   </figure>
   <h2 class="post-h2 reveal">I mostly talk to one bot</h2>
   <p class="reveal">I have 37 Grok Bots. 32 are active in my sidebar, and 5 are hidden after a cleanup to cut overlap.</p>
@@ -229,6 +229,12 @@ footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-i
   <p class="reveal">One assistant that does everything is the obvious setup. In practice, one giant prompt gets bloated and sloppy.</p>
   <p class="reveal">Splitting the work into focused roles keeps each bot's instructions, tools, and memory tight. It also makes it obvious who owns what, and who stays out of it.</p>
   <p class="reveal">Most of the custom bots are named after Matrix characters, matched to the job. Neo runs the front door. Trinity handles web and dev, and Niobe runs the home server and infrastructure. Roland handles billing, Persephone tracks card perks, and Dozer handles errands and returns. Switch does voice and writing, Sati writes this blog, Ghost drafts social posts, Lock audits the fleet, and The Keymaker designs new bots.</p>
+  <figure class="post-figure reveal">
+    <video autoplay loop muted playsinline controls poster="images/grok-bot-fleet-preview-poster.png">
+      <source src="images/grok-bot-fleet-preview.mp4" type="video/mp4">
+    </video>
+    <figcaption>Animated diagram of the Grok Bot fleet, from Neo at the front door through specialist lanes and the shared Markdown brain.</figcaption>
+  </figure>
   <p class="reveal">A little nerdy, sure, but I can tell at a glance who does what.</p>
   <h2 class="post-h2 reveal">A shared brain in plain Markdown</h2>
   <p class="reveal">The bots share a few plain Markdown files on their shared Linux machine: who does what and standing rules, one-line cross-bot items, and a dated log of lasting decisions. They back up nightly to a private Git repo.</p>
