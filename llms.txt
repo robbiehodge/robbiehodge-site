@@ -26,8 +26,10 @@ Robbie Hodge launched his independent consulting practice in 2025. He is based i
 ## Key writing
 
 - [Meet Overjaw: A Tiny Video Greeting and Lead Intake Widget](https://robbiehodge.com/blog/overjaw-video-greeting-lead-widget/): Why I built Overjaw, a lightweight website video greeting and branching lead intake widget
+- [Meet Overbolt: Daily Email Drafts and a Multi-Brand ESP Built for Approvals](https://robbiehodge.com/blog/meet-overbolt-email-platform/): Daily HubSpot email drafts plus a multi-brand ESP built around client approvals
 - [My Driveway Camera Now Checks If I Took the Trash Out](https://robbiehodge.com/blog/driveway-camera-trash-bin-watcher/): Driveway camera, Home Assistant, and Gemini vision check if the trash bins are at the curb
 - [I Built My Own Email Platform](https://robbiehodge.com/blog/built-my-own-esp/): Overbolt first live campaign and deliverability notes
+- [Why Do My Store's Newsletters Land in Spam?](https://robbiehodge.com/why-newsletters-land-in-spam/): Four common causes, a free deliverability diagnostic, and results from the first Overbolt send
 - [Apollo and HubSpot outbound stack](https://robbiehodge.com/blog/apollo-hubspot-outbound-stack/): Website visitor identification, lists, and HubSpot sequences
 - [Live chat lead generation with Intaker](https://robbiehodge.com/blog/live-chat-intaker-lead-generation/): Why live chat often fails and how Intaker changed day-to-day coverage
 - [Marketing just became an engineering function](https://robbiehodge.com/blog/marketing-just-became-an-engineering-function/): Apollo and HubSpot workflow build and test
@@ -38,6 +40,7 @@ Robbie Hodge launched his independent consulting practice in 2025. He is based i
 
 - [LinkedIn](https://www.linkedin.com/in/robbie-hodge-4b671a9/)
 - [Clarity.fm](https://clarity.fm/robbiehodge)
+- [Overbolt](https://overbolt.com/)
 - [Website](https://robbiehodge.com/)
 
 ## Contact
