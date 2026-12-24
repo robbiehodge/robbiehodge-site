@@ -25,6 +25,7 @@ Robbie Hodge launched his independent consulting practice in 2025. He is based i
 
 ## Key writing
 
+- [Meet Overjaw: A Tiny Video Greeting and Lead Intake Widget](https://robbiehodge.com/blog/overjaw-video-greeting-lead-widget/): Why I built Overjaw, a lightweight website video greeting and branching lead intake widget
 - [Meet Overbolt: Daily Email Drafts and a Multi-Brand ESP Built for Approvals](https://robbiehodge.com/blog/meet-overbolt-email-platform/): Daily HubSpot email drafts plus a multi-brand ESP built around client approvals
 - [My Driveway Camera Now Checks If I Took the Trash Out](https://robbiehodge.com/blog/driveway-camera-trash-bin-watcher/): Driveway camera, Home Assistant, and Gemini vision check if the trash bins are at the curb
 - [I Built My Own Email Platform](https://robbiehodge.com/blog/built-my-own-esp/): Overbolt first live campaign and deliverability notes
