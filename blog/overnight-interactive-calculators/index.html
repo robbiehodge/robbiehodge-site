@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<!-- Apollo -->
+<script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6aa9b9d62eccc80018d566b9"})},document.head.appendChild(o)}initApollo();</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--gold:#C9A84C;--gold-light:#E8C97A;--gold-dim:#7A5E28;--gold-glow:rgba(201,168,76,0.12);--black:#060606;--dark:#0A0A08;--surface:#121210;--surface2:#181816;--border:rgba(201,168,76,0.1);--border-bright:rgba(201,168,76,0.28);--text:#F0EDE6;--text-muted:#B8B0A0;--text-mid:#D0C8B8;}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--black);color:var(--text);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden;}
+body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.032;pointer-events:none;z-index:9990;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:24px 60px;background:rgba(6,6,6,.92);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);text-decoration:none;}
+.nav-links{display:flex;gap:44px;list-style:none;}
+.nav-links a{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;transition:color .3s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);border:1px solid var(--border-bright);padding:10px 24px;text-decoration:none;transition:all .35s ease;position:relative;overflow:hidden;}
+.nav-cta::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .35s ease;z-index:-1;}
+.nav-cta:hover{color:var(--black);}
+.nav-cta:hover::before{transform:translateX(0);}
+#progressBar{position:fixed;top:0;left:0;z-index:200;height:2px;width:0%;background:linear-gradient(to right,var(--gold-dim),var(--gold));transition:width .1s linear;}
+
+/* HERO */
+.post-hero{display:flex;flex-direction:column;justify-content:flex-end;padding:150px 80px 64px;position:relative;overflow:hidden;border-bottom:1px solid var(--border);}
+.post-hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--dark) 0%,var(--black) 70%);z-index:0;}
+.post-hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,168,76,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.03) 1px,transparent 1px);background-size:60px 60px;z-index:1;mask-image:linear-gradient(to bottom,transparent 0%,black 30%,black 70%,transparent 100%);}
+.post-hero-content{position:relative;z-index:2;max-width:760px;}
+.post-tag{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;}
+.post-tag::before{content:"";display:block;width:28px;height:1px;background:var(--gold);}
+.post-title{font-family:"Cormorant Garamond",serif;font-size:clamp(36px,5vw,72px);font-weight:300;line-height:1.0;letter-spacing:-.02em;color:var(--text);margin-bottom:28px;}
+.post-title em{font-style:italic;color:var(--gold);}
+.post-meta{display:flex;gap:40px;border-top:1px solid var(--border);padding-top:28px;flex-wrap:wrap;}
+.post-meta-item{}
+.post-meta-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;}
+.post-meta-value{font-size:13px;color:var(--text-mid);}
+
+/* BODY */
+.post-body{max-width:720px;margin:0 auto;padding:80px 40px 120px;}
+.post-body p{font-size:16px;line-height:1.95;color:#C8C0B0;margin-bottom:24px;}
+.post-body p strong{color:var(--text-mid);font-weight:400;}
+.post-body p em{color:var(--text-mid);font-style:italic;}
+.post-body a{color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,168,76,0.3);transition:border-color .3s;}
+.post-body a:hover{border-color:var(--gold);}
+
+h2.post-h2{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.01em;color:var(--text);margin:64px 0 20px;}
+h2.post-h2 em{font-style:italic;color:var(--gold);}
+h3.post-h3{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,30px);font-weight:400;color:var(--text);margin:44px 0 16px;line-height:1.2;}
+
+.post-pull{border-left:2px solid var(--gold);padding:28px 36px;margin:48px 0;background:var(--surface);}
+.post-pull p{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.2vw,28px);font-weight:300;font-style:italic;color:var(--text-mid);line-height:1.5;margin:0;}
+
+.post-callout{border:1px solid var(--border);padding:32px;margin:40px 0;background:var(--surface);position:relative;}
+.post-callout::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold-dim),var(--gold),var(--gold-dim));}
+.post-callout-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
+.post-callout p{font-size:14px;line-height:1.75;color:#C0B8A8;margin:0;}
+
+.post-steps{border:1px solid var(--border);margin:40px 0;}
+.post-step{padding:24px 32px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:24px;transition:background .3s,padding-left .3s;position:relative;}
+.post-step:last-child{border-bottom:none;}
+.post-step:hover{background:var(--surface2);padding-left:40px;}
+.post-step::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);transform:scaleY(0);transform-origin:bottom;transition:transform .4s ease;}
+.post-step:hover::before{transform:scaleY(1);}
+.post-step-num{font-family:"Cormorant Garamond",serif;font-size:13px;color:var(--gold-dim);min-width:28px;padding-top:2px;}
+.post-step-content h4{font-size:13px;font-weight:500;letter-spacing:.06em;color:var(--text);margin-bottom:6px;}
+.post-step-content p{font-size:13px;color:#B8B0A0;line-height:1.65;margin:0;}
+
+.post-divider{display:flex;align-items:center;gap:20px;margin:56px 0;color:var(--gold-dim);font-size:8px;letter-spacing:.4em;}
+.post-divider::before,.post-divider::after{content:"";flex:1;height:1px;background:var(--border);}
+
+/* CTA */
+.post-cta{background:var(--surface);border:1px solid var(--border);padding:52px;text-align:center;margin-top:80px;position:relative;overflow:hidden;}
+.post-cta::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold-dim),var(--gold),var(--gold-dim));}
+.post-cta h3{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.5vw,36px);font-weight:300;color:var(--text);margin-bottom:12px;line-height:1.2;}
+.post-cta h3 em{font-style:italic;color:var(--gold);}
+.post-cta p{font-size:14px;color:#C0B8A8;margin-bottom:32px;line-height:1.7;}
+.btn-primary{background:var(--gold);color:var(--black);font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:16px 36px;text-decoration:none;font-weight:500;display:inline-block;transition:background .3s;border:none;font-family:"DM Sans",sans-serif;}
+.btn-primary:hover{background:var(--gold-light);}
+
+/* FOOTER */
+footer{padding:40px 80px;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;background:var(--dark);}
+.footer-logo{font-family:"Cormorant Garamond",serif;font-size:16px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);}
+.footer-copy{font-size:11px;color:var(--text-muted);}
+.footer-links{display:flex;gap:32px;list-style:none;}
+.footer-links a{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--text-muted);text-decoration:none;transition:color .3s;}
+.footer-links a:hover{color:var(--gold);}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:900px){
+  nav{padding:18px 24px;} .nav-links{display:none;}
+  .post-hero{padding:120px 28px 60px;}
+  .post-body{padding:60px 28px 80px;}
+  .post-meta{gap:24px;}
+  footer{flex-direction:column;gap:20px;text-align:center;padding:40px 28px;}
+  .footer-links{flex-wrap:wrap;justify-content:center;}
+  .post-cta{padding:36px 28px;}
+  .post-figure{max-width:100%;}
+  .post-figure img,.post-figure video{width:100%;max-width:100%;height:auto;}
+}
+</style>
+<title>How My Bots Built and Verified 15 Interactive Calculators Overnight | Robbie Hodge</title><meta name="description" content="Overnight on December 23 and 24, my bots built 15 new calculator and diagnostic pages for robbiehodge.com, swept millions of input combinations, and left every merge to me."><meta property="og:title" content="How My Bots Built and Verified 15 Interactive Calculators Overnight"><meta property="og:description" content="Overnight on December 23 and 24, my bots built 15 new calculator and diagnostic pages for robbiehodge.com, swept millions of input combinations, and left every merge to me."><meta property="og:image" content="https://robbiehodge.com/blog/overnight-interactive-calculators/images/calculator-pipeline-preview-poster.png"><meta property="og:url" content="https://robbiehodge.com/blog/overnight-interactive-calculators/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How My Bots Built and Verified 15 Interactive Calculators Overnight"><meta name="twitter:description" content="Overnight on December 23 and 24, my bots built 15 new calculator and diagnostic pages for robbiehodge.com, swept millions of input combinations, and left every merge to me."><meta name="twitter:image" content="https://robbiehodge.com/blog/overnight-interactive-calculators/images/calculator-pipeline-preview-poster.png"><link rel="canonical" href="https://robbiehodge.com/blog/overnight-interactive-calculators/"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How My Bots Built and Verified 15 Interactive Calculators Overnight",
+  "description": "Overnight on December 23 and 24, my bots built 15 new calculator and diagnostic pages for robbiehodge.com, swept millions of input combinations, and left every merge to me.",
+  "image": "https://robbiehodge.com/blog/overnight-interactive-calculators/images/calculator-pipeline-preview-poster.png",
+  "datePublished": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "keywords": "interactive calculators, Grok Bot, AI agents, verification",
+  "author": {
+    "@type": "Person",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Robbie Hodge",
+    "url": "https://robbiehodge.com"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://robbiehodge.com/blog/overnight-interactive-calculators/"
+  }
+}
+</script><style>
+/* lists, code, figure (Tampermonkey post) */
+.post-body ul,.post-body ol{margin:0 0 24px 22px;color:#C8C0B0;font-size:16px;line-height:1.95;}
+.post-body li{margin-bottom:8px;padding-left:4px;}
+.post-body li::marker{color:var(--gold);}
+.post-body code{font-family:monospace;font-size:14px;color:var(--gold);background:rgba(201,168,76,.08);padding:2px 6px;border-radius:3px;}
+.post-body pre{background:rgba(201,168,76,.05);border:1px solid var(--border);padding:28px 32px;margin:40px 0;overflow-x:auto;}
+.post-body pre code{font-size:13px;line-height:1.7;background:none;padding:0;border-radius:0;}
+.post-figure{margin:0 0 56px;max-width:100%;}
+.post-figure img,.post-figure video{width:100%;max-width:100%;height:auto;display:block;border:1px solid var(--border);}
+.post-figure video{aspect-ratio:16/9;object-fit:contain;background:#060606;}
+</style><style>
+/* furnace post: captions, tables */
+.post-figure figcaption{margin-top:12px;font-size:13px;line-height:1.6;color:var(--text-muted);font-style:italic}
+.post-table{margin:32px 0 40px;overflow-x:auto}
+.post-table table{width:100%;border-collapse:collapse;font-size:15px}
+.post-table th{text-align:left;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:400;padding:12px 16px;border-bottom:1px solid var(--border-bright, rgba(201,168,76,.4))}
+.post-table td{padding:12px 16px;border-bottom:1px solid var(--border);color:#C8C0B0}
+.post-table td:first-child{color:var(--gold);white-space:nowrap;width:120px}
+.post-table tr:hover td{background:rgba(201,168,76,.04)}
+.post-pull p{margin:0}
+</style>
+  <link rel="stylesheet" href="/css/site.css">
+<script defer src="/js/analytics.js"></script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zx0y1adrkt");
+</script>
+</head>
+<body>
+<div id="progressBar"></div>
+
+<nav id="nav" class="site-nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo">Robbie <span>Hodge</span></a>
+  <ul class="nav-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#results">Results</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#how">How I Work</a></li>
+    <li><a href="/blog/" class="active">Blog</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="/#contact" class="nav-cta">Work Together</a>
+    <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+  </div>
+</nav>
+<div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+  <a href="/#services">Services</a>
+  <a href="/#results">Results</a>
+  <a href="/#about">About</a>
+  <a href="/#how">How I Work</a>
+  <a href="/blog/">Blog</a>
+  <a href="/#contact" class="drawer-cta">Work Together</a>
+</div>
+<section class="post-hero">
+  <div class="post-hero-bg"></div>
+  <div class="post-hero-grid"></div>
+  <div class="post-hero-content">
+    <div class="post-tag">AI &middot; Grok Bot</div>
+    <h1 class="post-title">How My Bots Built and Verified 15 Interactive Calculators Overnight</h1>
+    <div class="post-meta">
+      <div class="post-meta-item"><div class="post-meta-label">Author</div><div class="post-meta-value">Robbie Hodge</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Published</div><div class="post-meta-value">December 24, 2026</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Read time</div><div class="post-meta-value">4 min read</div></div>
+      <div class="post-meta-item"><div class="post-meta-label">Topic</div><div class="post-meta-value">AI &middot; Grok Bot</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="post-body">
+  <figure class="post-figure reveal">
+    <video autoplay loop muted playsinline poster="/blog/overnight-interactive-calculators/images/calculator-pipeline-preview-poster.png" aria-label="Diagram of the five-stage pipeline my bots use to build calculator pages: isolated build, math sweep, headless Chrome checks, read-only Codex review, and a draft PR that I approve.">
+      <source src="/blog/overnight-interactive-calculators/images/calculator-pipeline-preview.mp4" type="video/mp4">
+    </video>
+  </figure>
+  <h2 class="post-h2 reveal">Fifteen new pages, all live</h2>
+  <p class="reveal">Overnight on December 23 and into the 24th, my bots built a run of new calculator and diagnostic pages for this site. Six of them were merged and live by early morning:</p>
+  <ul class="reveal">
+    <li><a href="https://robbiehodge.com/why-newsletters-land-in-spam/">Why do my store's newsletters land in spam?</a></li>
+    <li><a href="https://robbiehodge.com/how-to-get-repeat-customers-online-store/">How to get repeat customers for your online store</a></li>
+    <li><a href="https://robbiehodge.com/hubspot-crm-cleanup-cost/">How much does a HubSpot CRM cleanup cost?</a></li>
+    <li><a href="https://robbiehodge.com/local-service-marketing-cost-charlotte/">Local service marketing cost in Charlotte</a></li>
+    <li><a href="https://robbiehodge.com/ai-consulting-cost-charlotte/">AI consulting cost in Charlotte</a></li>
+    <li><a href="https://robbiehodge.com/law-firm-ai-training-roi-charlotte/">Law firm AI training cost in Charlotte</a></li>
+  </ul>
+  <p class="reveal">Nine more merged right after, including the <a href="https://robbiehodge.com/tools/"><code>/tools/</code> hub</a> that collects them. All 15 are live now. With five earlier tool and diagnostic pages, that makes 20 live.</p>
+  <p class="reveal">The count isn't the interesting part. What matters is how each page got checked before it reached me.</p>
+  <h2 class="post-h2 reveal">One pane, three files</h2>
+  <p class="reveal">Each page was built in a single Herdr pane running Claude Opus at high effort, against a local scratch copy of the site on the bot's computer, never on my personal machines. I <a href="https://robbiehodge.com/blog/hook-claude-chatgpt-herdr/">hooked Claude and ChatGPT into Grok Bot with Herdr</a> back in November, and this is that setup turning out a lot of pages in one night.</p>
+  <p class="reveal">Building a bunch of pages in parallel invites merge conflicts. So every page followed the same three-file pattern: one new page, plus one contextual internal link each on two existing pages. The bots checked those two pages against every open PR through the GitHub API first, so no two branches touched the same file.</p>
+  <p class="reveal">The sitemap and llms.txt were left alone on purpose so those two shared files wouldn't turn into a conflict pileup. They get updated once, in a single bundle after the pages merge. With 18 open PRs at one point, that mattered.</p>
+  <h2 class="post-h2 reveal">Checking the math</h2>
+  <p class="reveal">A calculator with a wrong number is worse than no calculator, and spot-checking a few slider positions doesn't prove much. So the bots swept the whole grid of inputs on the pages that got this treatment.</p>
+  <p class="reveal">The sweeps checked for three things: formula mismatches, rounding mismatches, and directional reversals.</p>
+  <ul class="reveal">
+    <li>Local service marketing cost: 31,487,040 calculator combinations.</li>
+    <li>AI consulting cost: 12,467,952 calculator combinations.</li>
+    <li><a href="https://robbiehodge.com/chatgpt-claude-training-cost-charlotte/">ChatGPT and Claude team training cost</a>: 449,280 calculator combinations.</li>
+    <li>Law firm AI training ROI: 300,960 calculator combinations.</li>
+  </ul>
+  <p class="reveal">Every sweep came back with 0 formula mismatches, 0 rounding mismatches, and 0 directional reversals.</p>
+  <p class="reveal">The 12-question diagnostics got the same treatment. Every question can be answered Yes, Partial, or No, which is 531,441 possible answer sets. On the AI consulting, team training, and law firm pages, all of them ran in headless Chrome.</p>
+  <h2 class="post-h2 reveal">Checking the page</h2>
+  <p class="reveal">Next came the browser. Each page loaded in headless Chrome at 1440 by 900, 390 by 844, and 320 by 720, covering desktop, phone, and a small phone.</p>
+  <p class="reveal">The checks looked for a clean load, console or page errors, broken local links, and horizontal overflow before and after interaction. They also confirmed the defaults show up with JavaScript turned off. Three screenshots from each run were inspected.</p>
+  <p class="reveal">The static side got its own pass: no em or en dashes, valid structured data (Article, WebApplication, and a six-item FAQ matching the visible FAQ word for word), canonical and social tags, analytics tags in place, sliders and number inputs agreeing with each other, and every internal link resolving.</p>
+  <h2 class="post-h2 reveal">A second model reviews</h2>
+  <p class="reveal">Then a separate read-only Codex review went over the page, round after round, until it hit 0 High and 0 Medium findings.</p>
+  <p class="reveal">That review caught things automated checks miss. On the law firm page, the second round flagged a diagnostic question that combined two separate controls, data retention and training on your data, into one question. It also flagged roadmap wording for Partial answers that was too specific. Both were fixed, and the third round came back clean.</p>
+  <h2 class="post-h2 reveal">What broke along the way</h2>
+  <p class="reveal">The AI consulting page had a rounding problem. Floating-point math drifted on some results, and negative currency showed up as $-2,480 instead of -$2,480. The fix was exact integer math with half-up rounding and clean negative formatting. That same fix carried into the team training and law firm pages.</p>
+  <p class="reveal">There was also a clipboard bug. If someone edited a value and hit copy quickly, the copy could grab a stale number. The fix was a first-in, first-out copy queue so fast edits and copy clicks always come out in order.</p>
+  <h2 class="post-h2 reveal">The last step is mine</h2>
+  <p class="reveal">Every page ends the same way. A draft PR opens, Netlify builds a preview, and the preview is checked to load cleanly on the new page and the two pages linking to it. Nothing merges or deploys until I approve it from my phone.</p>
+  <p class="reveal">It's a lot of machinery for simple-looking pages. A calculator is only useful if the number is right, and I'd rather check every input than a handful.</p>
+
+  <div class="post-cta reveal">
+    <h3>Got a problem only a blinking light can explain?</h3>
+    <p>I like the stubborn ones: old equipment, missing data, tools that don&#39;t talk to each other. If something in your business is blinking at you, let&#39;s talk.</p>
+    <a href="https://calendly.com/me-robbiehodge/30min" class="btn-primary" target="_blank" rel="noopener">Schedule a Conversation →</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-logo">Robbie Hodge</div>
+  <div class="footer-copy">&copy; 2026 Robbie Hodge &middot; Charlotte, NC</div>
+  <ul class="footer-links">
+    <li><a href="/#services">Services</a></li>
+    <li><a href="/#results">Results</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="/#how">How I Work</a></li>
+    <li><a href="/blog/">Blog</a></li>
+    <li><a href="/fractional-cmo-charlotte/">Charlotte CMO</a></li>
+    <li><a href="/ecommerce-marketing-charlotte/">eCommerce Charlotte</a></li>
+    <li><a href="/b2b-marketing-consultant-charlotte/">B2B Charlotte</a></li>
+    <li><a href="mailto:me@robbiehodge.com">Email</a></li>
+    <li><a href="https://www.linkedin.com/in/robbie-hodge-4b671a9/" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{const s=document.documentElement.scrollTop,h=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(s/h*100)+'%';});
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.07});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+
+<script src="/js/site.js" defer></script>
+<script src="/js/cal-popup.js"></script>
+
+<!-- Overjaw lead widget -->
+<script async src="https://cdn.overjaw.com/w.js" data-site="rh_8k2v9q4mzx"></script>
+</body></html>
