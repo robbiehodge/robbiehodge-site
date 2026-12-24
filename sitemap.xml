@@ -94,6 +94,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://robbiehodge.com/blog/how-i-use-grok-bot-today/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://robbiehodge.com/ecommerce-ai-charlotte/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://robbiehodge.com/ecommerce-profit-calculator/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://robbiehodge.com/work/lead-follow-up-automation/</loc><lastmod>2026-12-18</lastmod></url>
