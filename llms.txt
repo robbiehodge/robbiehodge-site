@@ -10,32 +10,87 @@ Robbie Hodge launched his independent consulting practice in 2025. He is based i
 - [Services](https://robbiehodge.com/services/): Fractional CMO, advisory, and project engagements
 - [FAQ](https://robbiehodge.com/faq/): Common questions about working with Robbie Hodge
 - [Speaking](https://robbiehodge.com/speaking/): Talks on paid search, AI workflows, and marketing-to-sales handoff
+- [Now](https://robbiehodge.com/now/): Current focus, Charlotte life, and work he is not taking on
+- [Friends](https://robbiehodge.com/friends/): People and work Robbie Hodge likes
+- [Tools](https://robbiehodge.com/tools/): Free marketing calculators, cost estimators, and diagnostics
 
 ## Core services
 
 - [Fractional CMO in Charlotte, NC](https://robbiehodge.com/fractional-cmo-charlotte/): Part-time senior marketing leadership
+- [Fractional CMO vs agency vs full-time CMO](https://robbiehodge.com/fractional-cmo-vs-agency/): Direct comparison for a $3M company, plus a cost calculator
+- [Fractional CMO for DTC ecommerce brands in Charlotte](https://robbiehodge.com/dtc-ecommerce-fractional-cmo-charlotte/): Local fractional CMO help for DTC brands and smaller online shops
 - [B2B marketing consultant in Charlotte, North Carolina](https://robbiehodge.com/b2b-marketing-consultant-charlotte/): Pipeline, HubSpot handoffs, and longer sales cycles
+- [B2B marketing for Charlotte manufacturers](https://robbiehodge.com/b2b-manufacturer-marketing-charlotte/): Positioning, technical proof, RFQ tracking, and follow-up for long sales cycles
 - [eCommerce marketing in Charlotte, NC](https://robbiehodge.com/ecommerce-marketing-charlotte/): DTC and online retail marketing
 - [eCommerce email marketing in Charlotte, NC](https://robbiehodge.com/ecommerce-email-marketing-charlotte/): Lifecycle email audits and flow maps
+- [Email marketing and automation consultant in Charlotte](https://robbiehodge.com/email-marketing-charlotte/): Campaigns, HubSpot, and sales follow-up connected to a sale
 - [HubSpot CRM consulting](https://robbiehodge.com/hubspot-crm-consulting/): HubSpot setup, cleanup, ownership, and duplicate records
 - [Digital marketing consultant in Charlotte, NC](https://robbiehodge.com/digital-marketing-consultant-charlotte/): Consulting, fractional CMO, and advisory work
 - [PPC management in Charlotte](https://robbiehodge.com/ppc-management-charlotte/): Google Ads and Microsoft Ads management
 - [YouTube marketing in Charlotte, NC](https://robbiehodge.com/youtube-marketing-charlotte/): Channel audits and search-led video plans
+- [Home services marketing in Charlotte](https://robbiehodge.com/home-services-marketing-charlotte/): Paid search, call tracking, and lead follow-up for plumbing and HVAC
+- [Marketing automation consultant in Charlotte](https://robbiehodge.com/marketing-automation-consultant-charlotte/): Lead forms, email, and HubSpot follow-up from first click to signed work
+- [Live chat and lead capture in Charlotte](https://robbiehodge.com/live-chat-lead-capture-charlotte/): Website chat, after-hours routing, and callback tracking
+- [Lead response audit](https://robbiehodge.com/lead-response-audit/): Trace what happens after a call or form and list follow-up fixes
+- [Conversion tracking setup](https://robbiehodge.com/conversion-tracking-setup/): Forms, calls, bookings, and reconciled GA4, ads, and CRM counts
+
+## AI services
+
 - [AI consulting in Charlotte](https://robbiehodge.com/ai-consulting-charlotte/): AI setup, training, and workflow rollout
+- [AI training workshops in Charlotte](https://robbiehodge.com/ai-training-charlotte/): Hands-on sessions for up to 10 people
+- [AI training and intake for Charlotte law firms](https://robbiehodge.com/ai-training-law-firms-charlotte/): Hands-on training with review and routing kept at the firm
+- [AI implementation and workflow setup in Charlotte](https://robbiehodge.com/ai-implementation-charlotte/): Build, test, and hand over one AI workflow
+- [AI automation in Charlotte](https://robbiehodge.com/ai-automation-charlotte/): Recurring workflows that pull numbers and flag exceptions
+- [AI agents for sales and support in Charlotte](https://robbiehodge.com/ai-agents-charlotte/): Draft responses from the latest record and pass exceptions to a person
+- [B2B AI marketing and sales workflows in Charlotte](https://robbiehodge.com/b2b-ai-marketing-charlotte/): Lead intake, CRM notes, follow-up drafts, and marketing briefs
+- [AI for e-commerce in Charlotte](https://robbiehodge.com/ecommerce-ai-charlotte/): Catalog copy, support replies, and email drafts with human review
+- [ChatGPT and Claude training in Charlotte](https://robbiehodge.com/chatgpt-claude-training-charlotte/): Team training on a job the team already does
+- [Small business AI consulting in Charlotte](https://robbiehodge.com/small-business-ai-charlotte/): One recurring job a small team can hand off
+- [AI readiness assessment in Charlotte](https://robbiehodge.com/ai-readiness-assessment-charlotte/): Review one process, recommend a pilot, and define how to measure it
 
-## Key writing
+## Cost guides
 
+- [Fractional CMO cost in Charlotte](https://robbiehodge.com/fractional-cmo-cost-charlotte/): Planning ranges by cadence, a monthly cost estimate, and hire comparisons
+- [AI consulting cost in Charlotte](https://robbiehodge.com/ai-consulting-cost-charlotte/): Budget ranges, a payback calculator, and a readiness diagnostic
+- [ChatGPT and Claude training cost in Charlotte](https://robbiehodge.com/chatgpt-claude-training-cost-charlotte/): Seat spend, adoption ROI, and a team training readiness diagnostic
+- [Law firm AI training ROI in Charlotte](https://robbiehodge.com/law-firm-ai-training-roi-charlotte/): Training cost, billable-hour capacity, payback, and governance readiness
+- [Local service marketing cost in Charlotte](https://robbiehodge.com/local-service-marketing-cost-charlotte/): Budget ranges, cost per booked job, and missed-lead revenue
+- [HubSpot CRM cleanup cost](https://robbiehodge.com/hubspot-crm-cleanup-cost/): Planning ranges from contacts, duplicates, and workflows
+- [Shopify email marketing cost](https://robbiehodge.com/shopify-email-marketing-cost/): Setup and monthly management planning ranges for Shopify stores
+
+## Calculators and diagnostics
+
+- [AI opportunity calculator](https://robbiehodge.com/ai-opportunity-calculator/): Weekly time recovered, annual labor value, and a first AI pilot
+- [E-commerce profit calculator](https://robbiehodge.com/ecommerce-profit-calculator/): Break-even CAC, ROAS, and profit after ads
+- [Missed lead revenue calculator](https://robbiehodge.com/missed-lead-revenue-calculator/): Monthly sales from recovering missed calls, chats, and forms
+- [Why newsletters land in spam](https://robbiehodge.com/why-newsletters-land-in-spam/): Four common causes, a free deliverability diagnostic, and first Overbolt send results
+- [How to get repeat customers for an online store](https://robbiehodge.com/how-to-get-repeat-customers-online-store/): Four common causes, second-order value, and a retention score
+- [Stop leads falling through the cracks](https://robbiehodge.com/stop-leads-falling-through-cracks/): CRM owners, same-day imports, closed-loop reports, and a handoff score
+- [Which ads bring paying customers](https://robbiehodge.com/which-ads-bring-paying-customers/): How to connect ad spend to paying customers
+
+## Work
+
+- [YouTube DTC case study](https://robbiehodge.com/work/youtube-dtc/): YouTube-powered specialty retail growth work
+- [Daily marketing automation](https://robbiehodge.com/work/daily-marketing-automation/): Ad waste calculator and a daily marketing report
+- [Lead follow-up automation](https://robbiehodge.com/work/lead-follow-up-automation/): HubSpot workflow that keeps owners in place and stops repeat follow-ups
+
+## Writing
+
+- [Blog](https://robbiehodge.com/blog/): All posts
 - [How I Run 32 Grok Bots Without Losing My Mind](https://robbiehodge.com/blog/how-i-use-grok-bot-today/): One front door, specialized Grok Bots, a shared Markdown brain, and human-in-the-loop guardrails
 - [Meet Overjaw: A Tiny Video Greeting and Lead Intake Widget](https://robbiehodge.com/blog/overjaw-video-greeting-lead-widget/): Why I built Overjaw, a lightweight website video greeting and branching lead intake widget
 - [Meet Overbolt: Daily Email Drafts and a Multi-Brand ESP Built for Approvals](https://robbiehodge.com/blog/meet-overbolt-email-platform/): Daily HubSpot email drafts plus a multi-brand ESP built around client approvals
 - [My Driveway Camera Now Checks If I Took the Trash Out](https://robbiehodge.com/blog/driveway-camera-trash-bin-watcher/): Driveway camera, Home Assistant, and Gemini vision check if the trash bins are at the curb
 - [I Built My Own Email Platform](https://robbiehodge.com/blog/built-my-own-esp/): Overbolt first live campaign and deliverability notes
-- [Why Do My Store's Newsletters Land in Spam?](https://robbiehodge.com/why-newsletters-land-in-spam/): Four common causes, a free deliverability diagnostic, and results from the first Overbolt send
 - [Apollo and HubSpot outbound stack](https://robbiehodge.com/blog/apollo-hubspot-outbound-stack/): Website visitor identification, lists, and HubSpot sequences
 - [Live chat lead generation with Intaker](https://robbiehodge.com/blog/live-chat-intaker-lead-generation/): Why live chat often fails and how Intaker changed day-to-day coverage
 - [Marketing just became an engineering function](https://robbiehodge.com/blog/marketing-just-became-an-engineering-function/): Apollo and HubSpot workflow build and test
-- [YouTube DTC case study](https://robbiehodge.com/work/youtube-dtc/): YouTube-powered specialty retail growth work
-- [Blog](https://robbiehodge.com/blog/): All posts
+- [Malicious Code Is the Best Redesign Budget You Never Asked For](https://robbiehodge.com/blog/wordpress-security-rebuild/): A WordPress malware incident that became a full site rebuild
+- [The Blinking Light That Ran My Life](https://robbiehodge.com/blog/furnace-led-watcher-grok/): A local camera watcher that counts furnace error-light flashes
+- [My Gmail Search Bar Broke](https://robbiehodge.com/blog/tampermonkey-claude-gmail-fix/): An ultrawide Gmail layout bug fixed with a userscript
+- [I Built a Sports Bar Matrix Switcher With No Hardware](https://robbiehodge.com/blog/live-tv-every-room-no-cable-box/): Home Assistant software that puts any channel on any TV
+- [I Already Pay for Claude and ChatGPT, So I Hooked Them Into Grok Bot](https://robbiehodge.com/blog/hook-claude-chatgpt-herdr/): Heavy coding routed to existing Claude and ChatGPT plans
+- [My Internet Now Fails Over to Starlink on Its Own](https://robbiehodge.com/blog/starlink-backup-internet/): Spectrum as the main connection, with Starlink Mini on standby
 
 ## Profiles
 
